@@ -1,0 +1,69 @@
+{
+  "query_id": "b977b31e",
+  "query": "What is the significance of TTI bundling and robust header compression in enhancing uplink performance in the context of interference mitigation?\n",
+  "timestamp": "2026-05-12T11:17:44.497175",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the significance of TTI bundling and robust header compression in enhancing uplink performance in the context of interference mitigation?",
+      "key_concepts": [
+        "TTI bundling",
+        "robust header compression",
+        "uplink performance",
+        "interference mitigation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3264,
+    "top_scores": [
+      0.6207,
+      0.665,
+      0.6426,
+      0.6382,
+      0.7218
+    ],
+    "top_rerank_scores": [
+      4.6601,
+      4.0196,
+      2.159,
+      2.1501,
+      1.624
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling enhances uplink link robustness and reliability, extending effective cell range for VoLTE services under poor radio conditions.",
+      "TTI Bundling improves the Signal-to-Interference-plus-Noise Ratio (SINR) at the eNodeB receiver for critical VoLTE packets, aiding in call quality and reducing packet loss."
+    ],
+    "latency_ms": 3105
+  },
+  "answer_agent": {
+    "tokens": 1991,
+    "latency_ms": 7370
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, addressing the significance of TTI bundling and ROHC in enhancing uplink performance and effectively mitigating interference."
+  },
+  "latency": {
+    "retrieval_ms": 3264,
+    "reasoning_ms": 3105,
+    "answer_ms": 7370,
+    "validation_ms": 4813,
+    "total_ms": 18564
+  }
+}

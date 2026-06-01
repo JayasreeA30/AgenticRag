@@ -1,0 +1,69 @@
+{
+  "query_id": "64924113",
+  "query": "What can lead to an overload of signaling or conflicting instructions to the user equipment (UE)?\n",
+  "timestamp": "2026-05-12T12:33:50.548104",
+  "retriever_agent": {
+    "plan": {
+      "query": "What can lead to an overload of signaling or conflicting instructions to the user equipment (UE)?",
+      "key_concepts": [
+        "overload of signaling",
+        "conflicting instructions",
+        "user equipment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3458,
+    "top_scores": [
+      0.5184,
+      0.5647,
+      0.6793,
+      0.5175,
+      0.5473
+    ],
+    "top_rerank_scores": [
+      7.7793,
+      2.7348,
+      1.337,
+      0.9169,
+      0.7541
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Combined effects of features like SON mobility optimization and ANR can lead to signaling overload or conflicting instructions to the UE.",
+      "High frequency of RRC message measurements across many UEs can overwhelm radio interface resources, leading to signaling overload.",
+      "Strong co-channel interference near international borders can trigger increased signaling, potentially leading to misidentification of signals."
+    ],
+    "latency_ms": 3471
+  },
+  "answer_agent": {
+    "tokens": 1466,
+    "latency_ms": 3785
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer comprehensively addresses the query by providing multiple factors that can lead to signaling overload and conflicting instructions to the UE, all of which are supported by the context provided."
+  },
+  "latency": {
+    "retrieval_ms": 3458,
+    "reasoning_ms": 3471,
+    "answer_ms": 3785,
+    "validation_ms": 3038,
+    "total_ms": 13756
+  }
+}

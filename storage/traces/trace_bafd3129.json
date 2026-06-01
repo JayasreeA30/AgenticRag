@@ -1,0 +1,77 @@
+{
+  "query_id": "bafd3129",
+  "timestamp": "2026-05-04T15:52:48.881895",
+  "query": "Explain the complete VoLTE architecture and its key components in a single PMN deployment.",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the complete VoLTE architecture and its key components in a single PMN deployment.",
+      "key_concepts": [
+        "VoLTE architecture",
+        "key components",
+        "single PMN deployment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 40660,
+    "top_scores": [
+      0.7758,
+      0.7021,
+      0.7005,
+      0.6861,
+      0.6672
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      1,
+      2,
+      3,
+      7,
+      10
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "The VoLTE architecture includes logical architecture, functional nodes, and interfaces required for VoLTE deployment, specifically described in sections of the guidelines.",
+      "The main functional nodes of the VoLTE architecture, as defined by 3GPP, include critical components necessary for a single PMN deployment."
+    ],
+    "reasoning": "The relevant chunks provide detailed descriptions of the VoLTE architecture, including functional nodes and associated interfaces necessary for a single PMN deployment. Chunks with lower relevance either refer to interconnect or roaming deployments, which do not pertain to the single PMN context requested in the query.",
+    "latency_ms": 29431
+  },
+  "answer_agent": {
+    "answer_preview": "The complete Voice over LTE (VoLTE) architecture for a single Public Mobile Network (PMN) deployment consists of several key components and interfaces, as defined in the guidelines. Here is a concise ",
+    "tokens": 0,
+    "latency_ms": 31157,
+    "sources": [
+      "VoLTE Service Description and Implementation Guidelines 1 | 1.2 Relationship to Standards",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3 VoLTE Implementation - Single PMN",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 5.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 4.1 General"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately captures the key components and structure of the VoLTE architecture for a single PMN deployment as supported by the source context, addressing the query effectively.",
+    "latency_ms": 27768
+  },
+  "latency": {
+    "retrieval_ms": 40660,
+    "reasoning_ms": 29431,
+    "llm_ms": 31157,
+    "validation_ms": 27768,
+    "total_ms": 158985
+  },
+  "verdict": "PASS",
+  "total_ms": 158985
+}

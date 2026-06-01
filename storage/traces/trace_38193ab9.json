@@ -1,0 +1,68 @@
+{
+  "query_id": "38193ab9",
+  "query": "How does SS-HARQ differ from standard HARQ in its operational approach, particularly concerning retransmission limits?\n",
+  "timestamp": "2026-05-12T11:49:59.161451",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does SS-HARQ differ from standard HARQ in its operational approach, particularly concerning retransmission limits?",
+      "key_concepts": [
+        "SS-HARQ",
+        "standard HARQ",
+        "retransmission limits",
+        "operational approach"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3202,
+    "top_scores": [
+      0.5204,
+      0.6481,
+      0.5942,
+      0.5927,
+      0.5224
+    ],
+    "top_rerank_scores": [
+      5.2516,
+      3.1141,
+      2.5132,
+      2.2913,
+      2.208
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "SS-HARQ combines FEC with ARQ to optimize retransmission processes compared to standard HARQ, focusing on fewer retransmissions in poor conditions.",
+      "Misconfiguration of SS-HARQ settings could lead to inferior performance, as it reduces the number of allowable retransmissions, potentially causing call drops."
+    ],
+    "latency_ms": 4102
+  },
+  "answer_agent": {
+    "tokens": 3537,
+    "latency_ms": 6759
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context and addresses the query regarding SS-HARQ and its operational approach, particularly concerning retransmission limits, without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3202,
+    "reasoning_ms": 4102,
+    "answer_ms": 6759,
+    "validation_ms": 3275,
+    "total_ms": 17342
+  }
+}

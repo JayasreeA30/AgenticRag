@@ -1,0 +1,68 @@
+{
+  "query_id": "58f1ded6",
+  "query": "Why should blanket activation of security features be avoided, and what alternatives exist?\n",
+  "timestamp": "2026-05-12T11:47:13.539238",
+  "retriever_agent": {
+    "plan": {
+      "query": "Why should blanket activation of security features be avoided, and what alternatives exist?",
+      "key_concepts": [
+        "blanket activation",
+        "security features",
+        "alternatives"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2800,
+    "top_scores": [
+      0.5377,
+      0.4949,
+      0.3881,
+      0.4219,
+      0.5179
+    ],
+    "top_rerank_scores": [
+      4.5099,
+      -1.7976,
+      -2.1938,
+      -3.1487,
+      -4.3733
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Blanket activation of security features should be avoided as it does not account for specific security needs and may be unnecessary.",
+      "Selective activation based on risk assessment or specific high-risk areas is a recommended alternative."
+    ],
+    "latency_ms": 3201
+  },
+  "answer_agent": {
+    "tokens": 1655,
+    "latency_ms": 4071
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, addressing both the reasons for avoiding blanket activation of security features and offering viable alternatives. All claims in the answer are supported by the provided context."
+  },
+  "latency": {
+    "retrieval_ms": 2800,
+    "reasoning_ms": 3201,
+    "answer_ms": 4071,
+    "validation_ms": 3083,
+    "total_ms": 13159
+  }
+}

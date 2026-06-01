@@ -1,0 +1,67 @@
+{
+  "query_id": "1eca7cd6",
+  "query": "How does the MGCF manage the codec selection process during the call signaling?\n",
+  "timestamp": "2026-05-12T00:53:43.217074",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the MGCF manage the codec selection process during the call signaling?",
+      "key_concepts": [
+        "MGCF",
+        "codec selection",
+        "call signaling"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3622,
+    "top_scores": [
+      0.6652,
+      0.6865,
+      0.626,
+      0.5995,
+      0.611
+    ],
+    "top_rerank_scores": [
+      3.6415,
+      3.1019,
+      2.7569,
+      2.1763,
+      1.4886
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The MGCF routes calls from the CS network to the VoLTE domain, initiating codec selection procedures.",
+      "The MGCF is responsible for selecting a specific voice codec based on the offer-answer exchange, confirming the media stream setup."
+    ],
+    "latency_ms": 3533
+  },
+  "answer_agent": {
+    "tokens": 2736,
+    "latency_ms": 5916
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the MGCF's role in codec selection during the call signaling process, referencing the relevant sections of the source context and addressing the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3622,
+    "reasoning_ms": 3533,
+    "answer_ms": 5916,
+    "validation_ms": 3127,
+    "total_ms": 16202
+  }
+}

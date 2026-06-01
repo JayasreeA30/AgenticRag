@@ -1,0 +1,69 @@
+{
+  "query_id": "0116c53e",
+  "query": "What issues can arise from misconfigured antenna azimuth or tilt in a network?\n",
+  "timestamp": "2026-05-12T08:47:38.744264",
+  "retriever_agent": {
+    "plan": {
+      "query": "What issues can arise from misconfigured antenna azimuth or tilt in a network?",
+      "key_concepts": [
+        "misconfigured antenna",
+        "azimuth",
+        "tilt",
+        "network issues"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3985,
+    "top_scores": [
+      0.5722,
+      0.4292,
+      0.5437,
+      0.4413,
+      0.3806
+    ],
+    "top_rerank_scores": [
+      7.0417,
+      0.1363,
+      -0.2352,
+      -0.4002,
+      -1.2264
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Incorrect antenna pointing can lead to unintended coverage patterns, excessive overlap with other cells, or coverage holes, which can exacerbate UL interference for some UEs.",
+      "Aggressive antenna tilting can reduce desired coverage for legitimate users within the cell or neighboring cells."
+    ],
+    "latency_ms": 3031
+  },
+  "answer_agent": {
+    "tokens": 2605,
+    "latency_ms": 4909
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the issues arising from misconfigured antenna azimuth or tilt as outlined in the source context. It includes relevant details about unintended coverage patterns, increased interference, coverage holes, pilot pollution, and radio link failures, all supported by the context provided. Additionally, the answer offers a mitigation strategy, further enhancing its completeness."
+  },
+  "latency": {
+    "retrieval_ms": 3985,
+    "reasoning_ms": 3031,
+    "answer_ms": 4909,
+    "validation_ms": 2359,
+    "total_ms": 14288
+  }
+}

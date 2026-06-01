@@ -1,0 +1,70 @@
+{
+  "query_id": "2aa8fb3b",
+  "query": "In what ways does the lack of reporting for ULI and Cause Codes impact VoLTE call management and performance analysis?\n",
+  "timestamp": "2026-05-12T12:26:07.157963",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways does the lack of reporting for ULI and Cause Codes impact VoLTE call management and performance analysis?",
+      "key_concepts": [
+        "lack of reporting",
+        "ULI",
+        "Cause Codes",
+        "VoLTE call management",
+        "performance analysis"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3560,
+    "top_scores": [
+      0.5669,
+      0.6283,
+      0.5223,
+      0.5189,
+      0.5953
+    ],
+    "top_rerank_scores": [
+      3.4196,
+      3.3224,
+      1.7908,
+      1.5872,
+      1.1568
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "High UL RSSI directly impacts VoLTE call drop rates, which are critical for performance analysis.",
+      "VoLTE services require consistent bandwidth and low latency, thus poor radio link quality affects call continuity and performance."
+    ],
+    "latency_ms": 3778
+  },
+  "answer_agent": {
+    "tokens": 2543,
+    "latency_ms": 6118
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the impact of the lack of reporting for ULI and Cause Codes on VoLTE call management and performance analysis, and is well-supported by the source context. The answer addresses the query effectively and provides a complete overview of the implications."
+  },
+  "latency": {
+    "retrieval_ms": 3560,
+    "reasoning_ms": 3778,
+    "answer_ms": 6118,
+    "validation_ms": 3076,
+    "total_ms": 16534
+  }
+}

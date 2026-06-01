@@ -1,0 +1,67 @@
+{
+  "query_id": "cd341760",
+  "query": "How can specific hardware issues contribute to high UL RSSI levels in a cellular network?\n",
+  "timestamp": "2026-05-12T03:00:38.864905",
+  "retriever_agent": {
+    "plan": {
+      "query": "How can specific hardware issues contribute to high UL RSSI levels in a cellular network?",
+      "key_concepts": [
+        "hardware issues",
+        "high UL RSSI levels",
+        "cellular network"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3366,
+    "top_scores": [
+      0.6892,
+      0.6926,
+      0.6562,
+      0.6292,
+      0.623
+    ],
+    "top_rerank_scores": [
+      4.7988,
+      4.0608,
+      3.2187,
+      3.1465,
+      2.9284
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "High UL RSSI can result from external interference like illegal or malfunctioning repeaters that improperly boost signals.",
+      "High UL RSSI levels indicate problems such as uplink radio link imbalance, leading to potential call drops."
+    ],
+    "latency_ms": 3734
+  },
+  "answer_agent": {
+    "tokens": 3282,
+    "latency_ms": 7569
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, addressing the query thoroughly and without unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3366,
+    "reasoning_ms": 3734,
+    "answer_ms": 7569,
+    "validation_ms": 3303,
+    "total_ms": 17975
+  }
+}

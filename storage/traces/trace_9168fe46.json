@@ -1,0 +1,68 @@
+{
+  "query_id": "9168fe46",
+  "query": "What implications do inconsistent timer settings across different eNBs have on handover processes, and what leads to failures in this context?\n",
+  "timestamp": "2026-05-12T09:16:11.043524",
+  "retriever_agent": {
+    "plan": {
+      "query": "What implications do inconsistent timer settings across different eNBs have on handover processes, and what leads to failures in this context?",
+      "key_concepts": [
+        "inconsistent timer settings",
+        "eNB",
+        "handover processes",
+        "failures"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3692,
+    "top_scores": [
+      0.5184,
+      0.4516,
+      0.5087,
+      0.5189,
+      0.4624
+    ],
+    "top_rerank_scores": [
+      5.1834,
+      3.2803,
+      2.8127,
+      2.1682,
+      2.0769
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Misconfiguration of L3 RRC procedure supervision timers can lead to an increased VoLTE drop rate, particularly E-RAB Abnormal Releases, impacting handover success.",
+      "Key timers like the DL Packet Loss Detection Window Evaluation Period are crucial for the functionality of downlink-triggered mobility and related handover procedures."
+    ],
+    "latency_ms": 4176
+  },
+  "answer_agent": {
+    "tokens": 3805,
+    "latency_ms": 6960
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the implications of inconsistent timer settings on handover processes and the causes of failures, all supported by the provided context."
+  },
+  "latency": {
+    "retrieval_ms": 3692,
+    "reasoning_ms": 4176,
+    "answer_ms": 6960,
+    "validation_ms": 3055,
+    "total_ms": 17889
+  }
+}

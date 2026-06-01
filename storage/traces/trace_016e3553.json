@@ -1,0 +1,67 @@
+{
+  "query_id": "016e3553",
+  "query": "What approaches can be taken to optimize timer settings across different environmental conditions, and why is this important for managing RRC re-establishment in various scenarios?\n",
+  "timestamp": "2026-05-12T03:06:41.863990",
+  "retriever_agent": {
+    "plan": {
+      "query": "What approaches can be taken to optimize timer settings across different environmental conditions, and why is this important for managing RRC re-establishment in various scenarios?",
+      "key_concepts": [
+        "timer settings",
+        "environmental conditions",
+        "RRC re-establishment"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4521,
+    "top_scores": [
+      0.513,
+      0.5041,
+      0.5083,
+      0.5688,
+      0.4945
+    ],
+    "top_rerank_scores": [
+      2.0355,
+      1.5426,
+      0.5466,
+      0.1708,
+      -0.0548
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Optimizing L3 RRC supervision timers helps balance allowing recovery during RF issues without delaying resource release.",
+      "Implementing different timer profiles based on environmental conditions can enhance network performance."
+    ],
+    "latency_ms": 3407
+  },
+  "answer_agent": {
+    "tokens": 3483,
+    "latency_ms": 7063
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context in detailing approaches to optimize timer settings and explains their importance for RRC re-establishment management across different conditions. There are no unsupported claims or hallucinations."
+  },
+  "latency": {
+    "retrieval_ms": 4521,
+    "reasoning_ms": 3407,
+    "answer_ms": 7063,
+    "validation_ms": 3273,
+    "total_ms": 18269
+  }
+}

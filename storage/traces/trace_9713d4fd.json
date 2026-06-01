@@ -1,0 +1,69 @@
+{
+  "query_id": "9713d4fd",
+  "query": "In what ways can environmental factors lead to excessive cell overlap and consequently raise the UL interference floor in a dense urban environment?\n",
+  "timestamp": "2026-05-12T03:00:50.781024",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways can environmental factors lead to excessive cell overlap and consequently raise the UL interference floor in a dense urban environment?",
+      "key_concepts": [
+        "environmental factors",
+        "cell overlap",
+        "UL interference floor",
+        "dense urban environment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3907,
+    "top_scores": [
+      0.5268,
+      0.5207,
+      0.5155,
+      0.4414,
+      0.464
+    ],
+    "top_rerank_scores": [
+      2.7366,
+      1.5573,
+      0.831,
+      0.5987,
+      -2.1197
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Excessive coverage overlap from neighboring cells leads to increased UL interference.",
+      "Environmental factors such as illegal repeaters or poor installation can cause external interference that contributes to high UL RSSI."
+    ],
+    "latency_ms": 4071
+  },
+  "answer_agent": {
+    "tokens": 3123,
+    "latency_ms": 6760
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided and explains how environmental factors contribute to increased UL interference in dense urban environments, with all claims supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3907,
+    "reasoning_ms": 4071,
+    "answer_ms": 6760,
+    "validation_ms": 2968,
+    "total_ms": 17714
+  }
+}

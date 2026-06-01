@@ -1,0 +1,73 @@
+{
+  "query_id": "ceb412fb",
+  "timestamp": "2026-04-30T16:02:43.170759",
+  "query": "How does RLF affect VoLTE retainability?",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does RLF affect VoLTE retainability?",
+      "key_concepts": [
+        "RLF",
+        "VoLTE",
+        "retainability"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 5335,
+    "top_scores": [
+      0.6595,
+      0.6505,
+      0.6205,
+      0.62,
+      0.616
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      3
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "RLF significantly impacts VoLTE retainability as it can increase drop rates and affect the performance of Quality of Service.",
+      "VoLTE services require stringent low latency and minimal packet loss, which can be compromised by RLF events."
+    ],
+    "reasoning": "Chunk 3 explicitly discusses the impact of RLF on VoLTE retainability, providing key insights into how RLF contributes to call drops and performance metrics, making it relevant to the query.",
+    "latency_ms": 2865
+  },
+  "answer_agent": {
+    "answer_preview": "RLF (Radio Link Failure) significantly affects VoLTE retainability through several mechanisms:\n\n- **Increased Drop Rates**: Aggressively configured RLF supervision timers can lead to premature VoLTE c",
+    "tokens": 0,
+    "latency_ms": 4661,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.12 Optimization Strategies",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.17 Best Practices",
+      "VOLTE Retainability - for RAG - V3 1 1 | 2.3 Impact of RLF and Supervision Timers on VoLTE Retainability",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.13 Recommended Fixes (Solutions)",
+      "VOLTE Retainability - for RAG - V3 1 1 | 13.3 Impact of RoHC on VoLTE Retainability"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the context regarding RLF's impact on VoLTE retainability, addressing key points and mechanisms while also being concise.",
+    "latency_ms": 2086
+  },
+  "latency": {
+    "retrieval_ms": 5335,
+    "reasoning_ms": 2865,
+    "llm_ms": 4661,
+    "validation_ms": 2086,
+    "total_ms": 19466
+  },
+  "verdict": "PASS",
+  "total_ms": 19466
+}

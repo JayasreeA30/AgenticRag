@@ -1,0 +1,67 @@
+{
+  "query_id": "5be51f23",
+  "query": "How could security measurements impact the success rates of VoLTE bearer handovers?\n",
+  "timestamp": "2026-05-12T11:00:08.638926",
+  "retriever_agent": {
+    "plan": {
+      "query": "How could security measurements impact the success rates of VoLTE bearer handovers?",
+      "key_concepts": [
+        "security measurements",
+        "success rates",
+        "VoLTE bearer handovers"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3192,
+    "top_scores": [
+      0.7884,
+      0.6609,
+      0.6182,
+      0.4814,
+      0.5631
+    ],
+    "top_rerank_scores": [
+      8.2547,
+      6.1007,
+      4.2271,
+      2.2288,
+      1.4217
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Security measurements that interfere with handover preparation or execution can lead to a decline in both intra-frequency and inter-frequency handover success rates for VoLTE bearers.",
+      "KPI for intra-LTE handovers indicates that if security measurements disrupt handover procedures, the success rate of such handovers will degrade."
+    ],
+    "latency_ms": 3310
+  },
+  "answer_agent": {
+    "tokens": 1643,
+    "latency_ms": 4910
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context and sufficiently addresses the query about how security measurements impact VoLTE bearer handovers."
+  },
+  "latency": {
+    "retrieval_ms": 3192,
+    "reasoning_ms": 3310,
+    "answer_ms": 4910,
+    "validation_ms": 2564,
+    "total_ms": 13982
+  }
+}

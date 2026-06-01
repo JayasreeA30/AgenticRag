@@ -1,0 +1,67 @@
+{
+  "query_id": "c05c3b90",
+  "query": "What does \"QoS\" stand for in telecommunications, and how is it related to its quality standards?\n",
+  "timestamp": "2026-05-12T00:26:13.367294",
+  "retriever_agent": {
+    "plan": {
+      "query": "What does \"QoS\" stand for in telecommunications, and how is it related to its quality standards?",
+      "key_concepts": [
+        "QoS",
+        "telecommunications",
+        "quality standards"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3561,
+    "top_scores": [
+      0.6,
+      0.4475,
+      0.4661,
+      0.5371,
+      0.4329
+    ],
+    "top_rerank_scores": [
+      -0.7983,
+      -1.117,
+      -1.3989,
+      -2.489,
+      -3.956
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "QoS stands for Quality of Service, which is crucial for managing service levels in telecommunications.",
+      "VoLTE utilizes different QoS Class Identifiers (QCI) such as QCI 5 for IMS signalling and QCI 1 for conversational voice, indicating how service quality standards are applied."
+    ],
+    "latency_ms": 3756
+  },
+  "answer_agent": {
+    "tokens": 3847,
+    "latency_ms": 6244
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately defines QoS, explains its importance in VoLTE, and provides detailed information about QCI and related standards. However, it could provide a clearer link between QoS and the broader quality standards without losing focus on VoLTE."
+  },
+  "latency": {
+    "retrieval_ms": 3561,
+    "reasoning_ms": 3756,
+    "answer_ms": 6244,
+    "validation_ms": 3257,
+    "total_ms": 16833
+  }
+}

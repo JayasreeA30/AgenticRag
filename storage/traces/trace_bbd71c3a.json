@@ -1,0 +1,68 @@
+{
+  "query_id": "bbd71c3a",
+  "query": "What analyses can be conducted to confirm high uplink received signal strength indicator (UL RSSI) problems related to distant UEs?\n",
+  "timestamp": "2026-05-12T11:10:30.881619",
+  "retriever_agent": {
+    "plan": {
+      "query": "What analyses can be conducted to confirm high uplink received signal strength indicator (UL RSSI) problems related to distant UEs?",
+      "key_concepts": [
+        "high UL RSSI",
+        "distant UEs",
+        "analyses",
+        "problems"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3819,
+    "top_scores": [
+      0.7024,
+      0.6649,
+      0.6655,
+      0.6834,
+      0.6768
+    ],
+    "top_rerank_scores": [
+      5.955,
+      5.1098,
+      5.0458,
+      3.9544,
+      3.3122
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "High UL RSSI can indicate issues related to distant UEs needing to transmit at high power to maintain their uplink connection.",
+      "Drive tests showing low SINR alongside high UL RSSI can confirm interference problems and affect call quality."
+    ],
+    "latency_ms": 3418
+  },
+  "answer_agent": {
+    "tokens": 2793,
+    "latency_ms": 6445
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context and supports all claims with relevant analyses to confirm high UL RSSI issues related to distant UEs."
+  },
+  "latency": {
+    "retrieval_ms": 3819,
+    "reasoning_ms": 3418,
+    "answer_ms": 6445,
+    "validation_ms": 2671,
+    "total_ms": 16360
+  }
+}

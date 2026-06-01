@@ -1,0 +1,70 @@
+{
+  "query_id": "2aba081b",
+  "query": "What steps should be taken to configure maximum retransmissions for QCI1 in a VoLTE network while ensuring proper balance between robustness and latency?\n",
+  "timestamp": "2026-05-12T11:42:33.895731",
+  "retriever_agent": {
+    "plan": {
+      "query": "What steps should be taken to configure maximum retransmissions for QCI1 in a VoLTE network while ensuring proper balance between robustness and latency?",
+      "key_concepts": [
+        "maximum retransmissions",
+        "QCI1",
+        "VoLTE network",
+        "robustness",
+        "latency"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3828,
+    "top_scores": [
+      0.657,
+      0.6065,
+      0.6491,
+      0.6439,
+      0.694
+    ],
+    "top_rerank_scores": [
+      4.8662,
+      4.5193,
+      4.5166,
+      2.3439,
+      2.1965
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "To configure maximum retransmissions for QCI1, set LNCEL:maxHarqRetxDlQci1 and LNCEL:maxHarqRetxUlQci1 to achieve 7-8 total transmissions.",
+      "It is recommended to enable SS-HARQ in a pilot cluster and test the configuration before a network-wide deployment to ensure robust VoLTE performance."
+    ],
+    "latency_ms": 3606
+  },
+  "answer_agent": {
+    "tokens": 4038,
+    "latency_ms": 7781
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the steps necessary to configure maximum retransmissions for QCI1 in a VoLTE network as outlined in the source context. All claims are supported, and the answer is complete and relevant to the query."
+  },
+  "latency": {
+    "retrieval_ms": 3828,
+    "reasoning_ms": 3606,
+    "answer_ms": 7781,
+    "validation_ms": 2765,
+    "total_ms": 17984
+  }
+}

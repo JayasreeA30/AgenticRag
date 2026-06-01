@@ -1,0 +1,70 @@
+{
+  "query_id": "f5b41a9b",
+  "query": "What considerations must be made regarding the conditional activation of TTI Bundling when prioritizing VoLTE calls, and how should resource limits be monitored?\n",
+  "timestamp": "2026-05-12T09:03:33.736855",
+  "retriever_agent": {
+    "plan": {
+      "query": "What considerations must be made regarding the conditional activation of TTI Bundling when prioritizing VoLTE calls, and how should resource limits be monitored?",
+      "key_concepts": [
+        "TTI Bundling",
+        "VoLTE calls",
+        "conditional activation",
+        "resource limits",
+        "prioritization"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3677,
+    "top_scores": [
+      0.7746,
+      0.7327,
+      0.7273,
+      0.7405,
+      0.7062
+    ],
+    "top_rerank_scores": [
+      3.1679,
+      2.4755,
+      2.2632,
+      1.7796,
+      0.6868
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling should be primarily activated for VoLTE (QCI1) to enhance voice quality.",
+      "Monitoring the number of UEs using TTI Bundling is crucial to adjust resource limits effectively and ensure VoLTE retains performance during poor coverage."
+    ],
+    "latency_ms": 3135
+  },
+  "answer_agent": {
+    "tokens": 1841,
+    "latency_ms": 6219
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context regarding the conditional activation of TTI Bundling for VoLTE calls and the monitoring of resource limits. All claims are supported by the provided sections, and the answer thoroughly addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 3677,
+    "reasoning_ms": 3135,
+    "answer_ms": 6219,
+    "validation_ms": 3002,
+    "total_ms": 16037
+  }
+}

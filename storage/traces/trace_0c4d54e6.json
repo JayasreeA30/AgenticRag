@@ -1,0 +1,68 @@
+{
+  "query_id": "0c4d54e6",
+  "query": "What are the primary functions of the ENUM database in managing subscriber sessions?\n",
+  "timestamp": "2026-05-12T00:42:04.348408",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the primary functions of the ENUM database in managing subscriber sessions?",
+      "key_concepts": [
+        "ENUM database",
+        "subscriber sessions",
+        "management",
+        "functions"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4078,
+    "top_scores": [
+      0.7212,
+      0.5334,
+      0.6084,
+      0.5429,
+      0.5822
+    ],
+    "top_rerank_scores": [
+      5.4433,
+      -0.0329,
+      -0.3374,
+      -1.068,
+      -1.6753
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The ENUM database is used for number resolution which facilitates the setup of subscriber sessions.",
+      "ENUM allows the translation of telephone numbers to SIP URIs, enabling efficient routing of IMS sessions."
+    ],
+    "latency_ms": 4260
+  },
+  "answer_agent": {
+    "tokens": 1525,
+    "latency_ms": 4720
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the primary functions of the ENUM database as detailed in the source context, addressing the query effectively without unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 4078,
+    "reasoning_ms": 4260,
+    "answer_ms": 4720,
+    "validation_ms": 3137,
+    "total_ms": 16197
+  }
+}

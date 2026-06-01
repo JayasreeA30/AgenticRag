@@ -1,0 +1,68 @@
+{
+  "query_id": "df1f86c0",
+  "query": "What is the role of MGCF and BGCF in VoLTE?",
+  "timestamp": "2026-05-11T20:52:13.792894",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of MGCF and BGCF in VoLTE?",
+      "key_concepts": [
+        "MGCF",
+        "BGCF",
+        "VoLTE"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3962,
+    "top_scores": [
+      0.5336,
+      0.5316,
+      0.5084,
+      0.53,
+      0.539
+    ],
+    "top_rerank_scores": [
+      4.9058,
+      4.3124,
+      4.058,
+      3.6256,
+      2.7435
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The BGCF determines the next hop for routing SIP messages based on SIP SDP and routing configuration data.",
+      "The MGCF is responsible for routing calls into the VoLTE domain and handling the termination of calls to and from the CS network."
+    ],
+    "latency_ms": 3661
+  },
+  "answer_agent": {
+    "tokens": 2335,
+    "latency_ms": 9789
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the roles of MGCF and BGCF in VoLTE, fully supported by the provided context with no unsupported claims. It sufficiently addresses the query and provides a complete overview."
+  },
+  "latency": {
+    "retrieval_ms": 3962,
+    "reasoning_ms": 3661,
+    "answer_ms": 9789,
+    "validation_ms": 2210,
+    "total_ms": 23212
+  }
+}

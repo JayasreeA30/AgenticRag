@@ -1,0 +1,68 @@
+{
+  "query_id": "c31484cf",
+  "query": "How can poor uplink coverage impact RRC procedures and what mitigation strategy is mentioned?\n",
+  "timestamp": "2026-05-12T13:08:29.467689",
+  "retriever_agent": {
+    "plan": {
+      "query": "How can poor uplink coverage impact RRC procedures and what mitigation strategy is mentioned?",
+      "key_concepts": [
+        "poor uplink coverage",
+        "RRC procedures",
+        "mitigation strategy"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3531,
+    "top_scores": [
+      0.5571,
+      0.5703,
+      0.4712,
+      0.499,
+      0.4758
+    ],
+    "top_rerank_scores": [
+      3.2524,
+      3.0839,
+      -1.5612,
+      -2.2617,
+      -2.4223
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Poor uplink coverage can lead to unsuccessful decoding of RRC response messages, causing RRC procedure failures.",
+      "Radio Link Failure (RLF) can be triggered by insufficient uplink coverage, which leads to RRC re-establishment processes."
+    ],
+    "latency_ms": 2912
+  },
+  "answer_agent": {
+    "tokens": 2396,
+    "latency_ms": 4181
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding the impact of poor uplink coverage on RRC procedures and includes a valid mitigation strategy, TTI Bundling, supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3531,
+    "reasoning_ms": 2912,
+    "answer_ms": 4181,
+    "validation_ms": 2369,
+    "total_ms": 13000
+  }
+}

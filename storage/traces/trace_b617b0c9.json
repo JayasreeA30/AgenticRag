@@ -1,0 +1,68 @@
+{
+  "query_id": "b617b0c9",
+  "query": "What are some of the key 3GPP specifications relevant to understanding MT-RRE's impact on VoLTE retainability?\n",
+  "timestamp": "2026-05-12T13:01:13.264736",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are some of the key 3GPP specifications relevant to understanding MT-RRE's impact on VoLTE retainability?",
+      "key_concepts": [
+        "3GPP specifications",
+        "MT-RRE",
+        "VoLTE retainability"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3523,
+    "top_scores": [
+      0.7534,
+      0.7406,
+      0.6768,
+      0.7578,
+      0.679
+    ],
+    "top_rerank_scores": [
+      7.6467,
+      1.1477,
+      0.8356,
+      0.5449,
+      0.1855
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "3GPP TS 36.331 outlines the RRC Connection Re-establishment procedure critical for understanding MT-RRE's role.",
+      "MT-RRE's functioning directly impacts VoLTE retainability, indicating its significance in maintaining call continuity."
+    ],
+    "latency_ms": 3637
+  },
+  "answer_agent": {
+    "tokens": 2037,
+    "latency_ms": 6193
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately references key 3GPP specifications relevant to MT-RRE's impact on VoLTE retainability, is supported by the source context, and addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3523,
+    "reasoning_ms": 3637,
+    "answer_ms": 6193,
+    "validation_ms": 2592,
+    "total_ms": 15948
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "query_id": "9a9b376e",
+  "query": "How can external interference impact UL radio link issues, and what methods might be used to identify its presence?\n",
+  "timestamp": "2026-05-12T12:08:10.371500",
+  "retriever_agent": {
+    "plan": {
+      "query": "How can external interference impact UL radio link issues, and what methods might be used to identify its presence?",
+      "key_concepts": [
+        "external interference",
+        "UL radio link issues",
+        "identification methods"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3441,
+    "top_scores": [
+      0.683,
+      0.6399,
+      0.6411,
+      0.6002,
+      0.581
+    ],
+    "top_rerank_scores": [
+      4.7903,
+      4.2,
+      3.0541,
+      2.7947,
+      2.7401
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "External interference can stem from unlicensed devices such as illegal repeaters and faulty equipment operating in the LTE UL band.",
+      "A spectrum analyzer is an essential tool for identifying and characterizing external interference, allowing visualization of anomalous signals."
+    ],
+    "latency_ms": 4033
+  },
+  "answer_agent": {
+    "tokens": 2816,
+    "latency_ms": 5751
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context about external interference's impact on UL radio link issues and the methods for identifying it. All claims are well-supported, and it thoroughly addresses the query with relevant details."
+  },
+  "latency": {
+    "retrieval_ms": 3441,
+    "reasoning_ms": 4033,
+    "answer_ms": 5751,
+    "validation_ms": 3071,
+    "total_ms": 16301
+  }
+}

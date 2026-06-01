@@ -1,0 +1,67 @@
+{
+  "query_id": "d2e65d76",
+  "query": "What contributes to the calculation of E-RAB Retainability for QCI=1, and how are drops categorized?\n",
+  "timestamp": "2026-05-12T10:38:12.612330",
+  "retriever_agent": {
+    "plan": {
+      "query": "What contributes to the calculation of E-RAB Retainability for QCI=1, and how are drops categorized?",
+      "key_concepts": [
+        "E-RAB Retainability",
+        "QCI=1",
+        "drops categorized"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3685,
+    "top_scores": [
+      0.6039,
+      0.6891,
+      0.6443,
+      0.6129,
+      0.6181
+    ],
+    "top_rerank_scores": [
+      4.3808,
+      4.2051,
+      4.0078,
+      3.7138,
+      3.6815
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE Retainability measures the percentage of successfully completed VoLTE calls (E-RABs for QCI 1) that are dropped or terminated due to network issues.",
+      "The VoLTE Call Drop Rate (DCR_VoLTE) is calculated as the percentage of VoLTE calls that are dropped compared to the total number of successful setups for QCI 1 E-RABs."
+    ],
+    "latency_ms": 3596
+  },
+  "answer_agent": {
+    "tokens": 2718,
+    "latency_ms": 5116
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately summarizes the context regarding the calculation of E-RAB Retainability for QCI=1 and the categorization of drops. There are no unsupported claims, and it effectively addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 3685,
+    "reasoning_ms": 3596,
+    "answer_ms": 5116,
+    "validation_ms": 2156,
+    "total_ms": 14556
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "f1d9cac9",
+  "query": "What hardware checks should be performed if high UL RSSI is observed without interference?\n",
+  "timestamp": "2026-05-12T11:38:44.521857",
+  "retriever_agent": {
+    "plan": {
+      "query": "What hardware checks should be performed if high UL RSSI is observed without interference?",
+      "key_concepts": [
+        "hardware checks",
+        "high UL RSSI",
+        "no interference"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3324,
+    "top_scores": [
+      0.6135,
+      0.6594,
+      0.5913,
+      0.6508,
+      0.5763
+    ],
+    "top_rerank_scores": [
+      6.4708,
+      3.8449,
+      3.5981,
+      3.3966,
+      3.0663
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Perform thorough hardware checks including VSWR Return Loss tests on all antenna lines and PIM testing to identify PIM sources.",
+      "Track average and peak UL RSSI trends to identify sudden increases which are not related to local traffic."
+    ],
+    "latency_ms": 3693
+  },
+  "answer_agent": {
+    "tokens": 2366,
+    "latency_ms": 4095
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 9,
+    "overall_score": 9.0,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the procedures detailed in the source context for performing hardware checks related to high UL RSSI without interference. All claims in the answer are supported by the context, and it thoroughly addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 3324,
+    "reasoning_ms": 3693,
+    "answer_ms": 4095,
+    "validation_ms": 3484,
+    "total_ms": 14600
+  }
+}

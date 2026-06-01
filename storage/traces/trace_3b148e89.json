@@ -1,0 +1,68 @@
+{
+  "query_id": "3b148e89",
+  "query": "What are the recommended strategies for managing SCell handling during VoLTE calls?\n",
+  "timestamp": "2026-05-12T11:35:33.045364",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the recommended strategies for managing SCell handling during VoLTE calls?",
+      "key_concepts": [
+        "SCell handling",
+        "VoLTE calls",
+        "management strategies"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3561,
+    "top_scores": [
+      0.6331,
+      0.6733,
+      0.6689,
+      0.5436,
+      0.6753
+    ],
+    "top_rerank_scores": [
+      6.4416,
+      6.3046,
+      6.1873,
+      5.7329,
+      5.5181
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Optimizing CA for VoLTE involves selecting the right SCell handling strategy and fine-tuning related parameters.",
+      "The behavior of SCell management during VoLTE calls is primarily controlled by specific parameters, including EUtranCellFDD.sCellHandlingAtVolteCall."
+    ],
+    "latency_ms": 3756
+  },
+  "answer_agent": {
+    "tokens": 4383,
+    "latency_ms": 9511
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the strategies for managing SCell handling during VoLTE calls as outlined in the context. All claims are supported, and it addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3561,
+    "reasoning_ms": 3756,
+    "answer_ms": 9511,
+    "validation_ms": 2971,
+    "total_ms": 19807
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "query_id": "408d1198",
+  "query": "What role does the Access Session Border Controller play in roaming scenarios?\n",
+  "timestamp": "2026-05-11T23:50:20.581010",
+  "retriever_agent": {
+    "plan": {
+      "query": "What role does the Access Session Border Controller play in roaming scenarios?",
+      "key_concepts": [
+        "Access Session Border Controller",
+        "roaming scenarios"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2840,
+    "top_scores": [
+      0.5905,
+      0.5516,
+      0.4771,
+      0.5385,
+      0.5594
+    ],
+    "top_rerank_scores": [
+      7.4614,
+      4.5624,
+      2.2166,
+      2.0643,
+      1.4588
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Access Session Border Controller (P-CSCF IMS-ALG IMS AGW) is a mandatory point of intercept in the visited network during roaming scenarios.",
+      "In roaming scenarios, signaling and media traverse the boundary between visited and home networks through network-side SBCs, which provide capabilities like topology hiding and NAT traversal."
+    ],
+    "latency_ms": 5186
+  },
+  "answer_agent": {
+    "tokens": 2140,
+    "latency_ms": 4780
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information provided in the source context, addressing the query about the role of the Access Session Border Controller in roaming scenarios and includes the necessary details and examples from the guidelines."
+  },
+  "latency": {
+    "retrieval_ms": 2840,
+    "reasoning_ms": 5186,
+    "answer_ms": 4780,
+    "validation_ms": 3263,
+    "total_ms": 16073
+  }
+}

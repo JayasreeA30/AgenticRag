@@ -1,0 +1,68 @@
+{
+  "query_id": "2a2cc80f",
+  "query": "How is the index number represented in the context of the JSON objects and what protocol does the RFC 3966 refer to?\n",
+  "timestamp": "2026-05-12T01:04:39.263942",
+  "retriever_agent": {
+    "plan": {
+      "query": "How is the index number represented in the context of the JSON objects and what protocol does the RFC 3966 refer to?",
+      "key_concepts": [
+        "index number",
+        "JSON objects",
+        "RFC 3966",
+        "protocol"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2799,
+    "top_scores": [
+      0.336,
+      0.3522,
+      0.4277,
+      0.3785,
+      0.3528
+    ],
+    "top_rerank_scores": [
+      -6.9849,
+      -8.7248,
+      -9.1497,
+      -9.5909,
+      -9.7371
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [],
+    "latency_ms": 3741
+  },
+  "answer_agent": {
+    "tokens": 1377,
+    "latency_ms": 3563
+  },
+  "validation_agent": {
+    "is_faithful": false,
+    "hallucinations": [
+      "The answer suggests that RFC 3966 is not mentioned in the context, but does not clarify how it is related to the protocols listed."
+    ],
+    "faithfulness_score": 5,
+    "relevance_score": 6,
+    "completeness_score": 5,
+    "overall_score": 5.3,
+    "verdict": "FAIL",
+    "feedback": "The response does not adequately address the lack of information on the index number representation and fails to provide context on RFC 3966."
+  },
+  "latency": {
+    "retrieval_ms": 2799,
+    "reasoning_ms": 3741,
+    "answer_ms": 3563,
+    "validation_ms": 3187,
+    "total_ms": 13294
+  }
+}

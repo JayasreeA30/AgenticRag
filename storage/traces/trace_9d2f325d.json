@@ -1,0 +1,67 @@
+{
+  "query_id": "9d2f325d",
+  "query": "In what ways does the redundancy in TTI Bundling affect the need for HARQ retransmissions?\n",
+  "timestamp": "2026-05-12T10:57:20.416860",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways does the redundancy in TTI Bundling affect the need for HARQ retransmissions?",
+      "key_concepts": [
+        "redundancy",
+        "TTI Bundling",
+        "HARQ retransmissions"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3201,
+    "top_scores": [
+      0.7144,
+      0.6667,
+      0.6651,
+      0.588,
+      0.5898
+    ],
+    "top_rerank_scores": [
+      5.9596,
+      3.3048,
+      1.3959,
+      0.8549,
+      0.7563
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling uses a bundle of 4 TTIs for a single HARQ process, extending the effective round trip time from the UE's perspective, which could influence the need for retransmissions.",
+      "In scenarios with poor uplink coverage, TTI Bundling can improve the link budget, and the 'ulTtiBundlingMaxHARQTx' parameter governs HARQ retransmissions."
+    ],
+    "latency_ms": 3483
+  },
+  "answer_agent": {
+    "tokens": 2514,
+    "latency_ms": 5134
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding how redundancy in TTI Bundling affects HARQ retransmissions. Each claim is supported by the relevant sections of the source context, and the answer comprehensively addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 3201,
+    "reasoning_ms": 3483,
+    "answer_ms": 5134,
+    "validation_ms": 2947,
+    "total_ms": 14772
+  }
+}

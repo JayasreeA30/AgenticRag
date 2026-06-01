@@ -1,0 +1,68 @@
+{
+  "query_id": "0eb51509",
+  "query": "What is a recommended strategy for implementing uplink power control adjustments in a network?\n",
+  "timestamp": "2026-05-12T10:22:58.305243",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is a recommended strategy for implementing uplink power control adjustments in a network?",
+      "key_concepts": [
+        "uplink power control",
+        "implementation strategy",
+        "network adjustments"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3982,
+    "top_scores": [
+      0.545,
+      0.5588,
+      0.571,
+      0.5996,
+      0.5781
+    ],
+    "top_rerank_scores": [
+      3.8015,
+      2.7278,
+      2.7229,
+      1.8013,
+      1.5294
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Implementing uplink power control requires a systematic approach, considering vendor-specific practices to maximize VoLTE retainability.",
+      "Uplink power control adjustments can be made by modifying specific parameters in the UL power control formula and utilizing interference management techniques."
+    ],
+    "latency_ms": 2033
+  },
+  "answer_agent": {
+    "tokens": 3081,
+    "latency_ms": 6537
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the strategies for uplink power control adjustments outlined in the context, addressing the query comprehensively with supporting claims."
+  },
+  "latency": {
+    "retrieval_ms": 3982,
+    "reasoning_ms": 2033,
+    "answer_ms": 6537,
+    "validation_ms": 1542,
+    "total_ms": 21042
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "7168575c",
+  "query": "Describe the role of the Ici/Izi interfaces in the context of an IMS network's interconnect.\n",
+  "timestamp": "2026-05-11T23:48:59.363763",
+  "retriever_agent": {
+    "plan": {
+      "query": "Describe the role of the Ici/Izi interfaces in the context of an IMS network's interconnect.",
+      "key_concepts": [
+        "Ici interface",
+        "Izi interface",
+        "IMS network",
+        "interconnect"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3454,
+    "top_scores": [
+      0.6835,
+      0.6387,
+      0.6049,
+      0.5889,
+      0.4997
+    ],
+    "top_rerank_scores": [
+      6.1289,
+      4.9327,
+      3.4052,
+      1.2256,
+      1.0621
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Ici interface connects an IBCF to another IBCF or I-CSCF within a different IMS network using SIP and SDP protocols.",
+      "The SBC (Session Border Controller) manages the Ici and Izi interfaces, ensuring compliance with bi-lateral interconnection agreements through SIP SDP checks."
+    ],
+    "latency_ms": 3562
+  },
+  "answer_agent": {
+    "tokens": 1627,
+    "latency_ms": 4373
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the roles of the Ici and Izi interfaces in an IMS network as detailed in the source context. All claims are supported, and the answer addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3454,
+    "reasoning_ms": 3562,
+    "answer_ms": 4373,
+    "validation_ms": 2975,
+    "total_ms": 14367
+  }
+}

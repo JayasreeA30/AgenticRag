@@ -1,0 +1,68 @@
+{
+  "query_id": "4370f1ee",
+  "query": "Explain RTP/RTCP role in VoLTE media transmission.",
+  "timestamp": "2026-05-11T15:41:02.954666",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain RTP/RTCP role in VoLTE media transmission.",
+      "key_concepts": [
+        "RTP",
+        "RTCP",
+        "VoLTE",
+        "media transmission"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4387,
+    "top_scores": [
+      0.4804,
+      0.5393,
+      0.494,
+      0.4759,
+      0.5986
+    ],
+    "top_rerank_scores": [
+      3.1059,
+      2.8346,
+      0.9489,
+      0.4985,
+      -1.4409
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Mb interface is the media bearer plane that uses RTP and RTCP protocols for VoLTE.",
+      "RTP and RTCP are defined under IETF RFC 3550 and are essential for media transmission over the VoLTE network."
+    ],
+    "latency_ms": 2556
+  },
+  "answer_agent": {
+    "tokens": 1951,
+    "latency_ms": 5003
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately explains the roles of RTP and RTCP in VoLTE media transmission and is well-supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 4387,
+    "reasoning_ms": 2556,
+    "answer_ms": 5003,
+    "validation_ms": 1641,
+    "total_ms": 17936
+  }
+}

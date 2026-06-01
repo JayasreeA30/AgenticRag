@@ -1,0 +1,68 @@
+{
+  "query_id": "e107a8bc",
+  "query": "What is the role of the Gm interface between UE and P-CSCF?",
+  "timestamp": "2026-05-11T15:48:34.823260",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of the Gm interface between UE and P-CSCF?",
+      "key_concepts": [
+        "Gm interface",
+        "UE",
+        "P-CSCF",
+        "role"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5624,
+    "top_scores": [
+      0.6582,
+      0.579,
+      0.5106,
+      0.5971,
+      0.5334
+    ],
+    "top_rerank_scores": [
+      8.1486,
+      5.7375,
+      5.4226,
+      5.4096,
+      4.0134
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Gm interface enables connectivity between the UE and the IMS network for registration, authentication, encryption, and session control.",
+      "The protocol used on the Gm interface is SIP SDP and is defined within 3GPP TS 24.229."
+    ],
+    "latency_ms": 3028
+  },
+  "answer_agent": {
+    "tokens": 1378,
+    "latency_ms": 2139
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information provided in the source context about the Gm interface's role, functions, and the protocol used, and it completely addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 5624,
+    "reasoning_ms": 3028,
+    "answer_ms": 2139,
+    "validation_ms": 2252,
+    "total_ms": 13048
+  }
+}

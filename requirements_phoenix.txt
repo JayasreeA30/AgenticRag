@@ -1,0 +1,13 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Phoenix UI Server — Python 3.12 ONLY
+# Create a separate venv:
+#   py -3.12 -m venv phoenix_venv
+#   phoenix_venv\Scripts\activate
+#   pip install -r requirements_phoenix.txt
+#
+# Then start the server:
+#   python -m phoenix.server.main serve
+#   → http://localhost:6006
+# ─────────────────────────────────────────────────────────────────────────────
+
+arize-phoenix

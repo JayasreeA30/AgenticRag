@@ -1,0 +1,68 @@
+{
+  "query_id": "f7187405",
+  "query": "Explain the relationship between the S1 application protocol and RRC communication reliability in the context of mobile networks.",
+  "timestamp": "2026-05-14T11:11:59.936436",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the relationship between the S1 application protocol and RRC communication reliability in the context of mobile networks.",
+      "key_concepts": [
+        "S1 application protocol",
+        "RRC communication reliability",
+        "mobile networks"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5227,
+    "top_scores": [
+      0.5339,
+      0.5577,
+      0.5483,
+      0.5447,
+      0.5412
+    ],
+    "top_rerank_scores": [
+      2.1816,
+      1.4562,
+      0.9138,
+      0.8376,
+      -0.0685
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "RRC procedures require reliable two-way communication; poor coverage can lead to unsuccessful RRC response messages.",
+      "S1AP is the application protocol that aids in the efficient communication between the EUTRAN and MME, which is critical for RRC reliability."
+    ],
+    "latency_ms": 3149
+  },
+  "answer_agent": {
+    "tokens": 2609,
+    "latency_ms": 3419
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately explains the relationship between S1AP and RRC communication reliability, supported by context, and addresses the query in a comprehensive manner."
+  },
+  "latency": {
+    "retrieval_ms": 5227,
+    "reasoning_ms": 3149,
+    "answer_ms": 3419,
+    "validation_ms": 1560,
+    "total_ms": 19409
+  }
+}

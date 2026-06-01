@@ -1,0 +1,68 @@
+{
+  "query_id": "18ee01f5",
+  "query": "Discuss the implications of codec diversity in relation to the eSRVCC handover mechanism alongside VoLTE.\n",
+  "timestamp": "2026-05-12T01:44:52.680187",
+  "retriever_agent": {
+    "plan": {
+      "query": "Discuss the implications of codec diversity in relation to the eSRVCC handover mechanism alongside VoLTE.",
+      "key_concepts": [
+        "codec diversity",
+        "eSRVCC handover mechanism",
+        "VoLTE"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3969,
+    "top_scores": [
+      0.5601,
+      0.5252,
+      0.5102,
+      0.5319,
+      0.5664
+    ],
+    "top_rerank_scores": [
+      0.483,
+      -0.5833,
+      -1.8432,
+      -2.3729,
+      -2.5182
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Codec diversity can impact the mobility of VoLTE calls, particularly during handovers.",
+      "The mandated AMR and AMR-WB codecs ensure voice quality and interoperability, which are critical during eSRVCC handovers."
+    ],
+    "latency_ms": 3795
+  },
+  "answer_agent": {
+    "tokens": 2759,
+    "latency_ms": 6276
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the implications of codec diversity in the context of eSRVCC handovers alongside VoLTE, supported by the relevant source material, and addresses the query in a complete manner."
+  },
+  "latency": {
+    "retrieval_ms": 3969,
+    "reasoning_ms": 3795,
+    "answer_ms": 6276,
+    "validation_ms": 3080,
+    "total_ms": 17127
+  }
+}

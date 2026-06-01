@@ -1,0 +1,68 @@
+{
+  "query_id": "7e30dd9c",
+  "query": "Explain the significance of the I-CSCF being a stateful proxy in the context of the signalling path and INVITE transaction.\n",
+  "timestamp": "2026-05-12T00:40:56.488989",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the significance of the I-CSCF being a stateful proxy in the context of the signalling path and INVITE transaction.",
+      "key_concepts": [
+        "I-CSCF",
+        "stateful proxy",
+        "signalling path",
+        "INVITE transaction"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3394,
+    "top_scores": [
+      0.5596,
+      0.5459,
+      0.5394,
+      0.5566,
+      0.6121
+    ],
+    "top_rerank_scores": [
+      5.2393,
+      3.3781,
+      2.5254,
+      2.1239,
+      -0.2863
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The I-CSCF is the contact point within an operator's network for all connections destined to a user of that network.",
+      "The I-CSCF interrogates the HSS to determine which suitable S-CSCF to route the request for registration, acting as a stateful proxy in managing the signalling path."
+    ],
+    "latency_ms": 4814
+  },
+  "answer_agent": {
+    "tokens": 2264,
+    "latency_ms": 4943
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately explains the significance of the I-CSCF as a stateful proxy within the context of the signaling path and INVITE transaction, with all claims supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3394,
+    "reasoning_ms": 4814,
+    "answer_ms": 4943,
+    "validation_ms": 2814,
+    "total_ms": 15968
+  }
+}

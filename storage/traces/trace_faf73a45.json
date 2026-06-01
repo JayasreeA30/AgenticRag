@@ -1,0 +1,75 @@
+{
+  "query_id": "faf73a45",
+  "timestamp": "2026-04-30T14:58:55.144495",
+  "query": "How does RLF affect VoLTE retainability?",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does RLF affect VoLTE retainability?",
+      "key_concepts": [
+        "RLF",
+        "VoLTE",
+        "retainability"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 2752,
+    "top_scores": [
+      0.6595,
+      0.6505,
+      0.6205,
+      0.62,
+      0.616
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      9,
+      10,
+      3
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "RLF directly impacts the VoLTE retainability by increasing the call drop rate.",
+      "An increase in the QCI1 E-RAB Abnormal Release Rate can indicate VoLTE retainability issues linked to RLF occurrences."
+    ],
+    "reasoning": "Chunks 3, 9, and 10 specifically address the relationship between RLF and VoLTE retainability, highlighting the impact of RLF on performance metrics such as call drop rates and E-RAB release rates, which are critical to understanding retainability issues.",
+    "latency_ms": 4252
+  },
+  "answer_agent": {
+    "answer_preview": "Radio Link Failures (RLF) significantly affect VoLTE retainability in the following ways:\n\n- **Increased Call Drop Rate**: RLF directly leads to a higher likelihood of VoLTE call drops. This occurs be",
+    "tokens": 0,
+    "latency_ms": 4195,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.12 Optimization Strategies",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.17 Best Practices",
+      "VOLTE Retainability - for RAG - V3 1 1 | 2.3 Impact of RLF and Supervision Timers on VoLTE Retainability",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.13 Recommended Fixes (Solutions)",
+      "VOLTE Retainability - for RAG - V3 1 1 | 13.3 Impact of RoHC on VoLTE Retainability"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the context regarding how Radio Link Failures (RLF) affect VoLTE retainability, incorporating all key points mentioned in the source context.",
+    "latency_ms": 2149
+  },
+  "latency": {
+    "retrieval_ms": 2752,
+    "reasoning_ms": 4252,
+    "llm_ms": 4195,
+    "validation_ms": 2149,
+    "total_ms": 13363
+  },
+  "verdict": "PASS",
+  "total_ms": 13363
+}

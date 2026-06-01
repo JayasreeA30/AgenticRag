@@ -1,0 +1,69 @@
+{
+  "query_id": "e6cfe7a1",
+  "query": "What are the steps involved in the process when a UE initiates an attach to the eNodeB for VoLTE service?\n",
+  "timestamp": "2026-05-11T23:24:58.943741",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the steps involved in the process when a UE initiates an attach to the eNodeB for VoLTE service?",
+      "key_concepts": [
+        "UE attach",
+        "eNodeB",
+        "VoLTE service",
+        "process steps"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5938,
+    "top_scores": [
+      0.5871,
+      0.5868,
+      0.5624,
+      0.5586,
+      0.5727
+    ],
+    "top_rerank_scores": [
+      5.4539,
+      5.194,
+      5.1062,
+      2.1923,
+      0.953
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "A VoLTE UE initiates the normal attach procedure as defined in 3GPP TS 23.401 section 5.3.2.",
+      "The process involves performing an LTE Attach followed by IMS registration if the network supports VoLTE."
+    ],
+    "latency_ms": 2988
+  },
+  "answer_agent": {
+    "tokens": 3125,
+    "latency_ms": 5500
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the steps involved in the attach procedure for VoLTE UE, aligns well with the source context, and includes relevant details without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 5938,
+    "reasoning_ms": 2988,
+    "answer_ms": 5500,
+    "validation_ms": 2145,
+    "total_ms": 16580
+  }
+}

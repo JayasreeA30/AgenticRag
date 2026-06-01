@@ -1,0 +1,77 @@
+{
+  "query_id": "333ebb57",
+  "timestamp": "2026-04-30T10:56:39.094421",
+  "query": "What is QCI 1 and why is it important for VoLTE?",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is QCI 1 and why is it important for VoLTE?",
+      "key_concepts": [
+        "QCI 1",
+        "VoLTE importance"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 2690,
+    "top_scores": [
+      0.6413,
+      0.6409,
+      0.6036,
+      0.5844,
+      0.5757
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      1,
+      2,
+      3,
+      8,
+      10
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "QCI 1 relates to the dedicated radio bearers used for VoLTE calls and is crucial for ensuring high retainability of voice calls.",
+      "A high VoLTE retainability rate indicates that VoLTE calls are completed normally without being dropped, reflecting the network's efficiency."
+    ],
+    "reasoning": "The relevant chunks provide essential information about QCI 1's role in VoLTE, specifically its impact on call retainability and the importance of maintaining dedicated radio bearers for successful voice transmissions.",
+    "latency_ms": 2466
+  },
+  "answer_agent": {
+    "answer_preview": "**QCI 1 (Quality of Service Class Identifier 1) and Its Importance for VoLTE**\n\n- **Definition of QCI 1**: \n  - QCI 1 specifically refers to the Quality of Service parameters assigned for conversation",
+    "tokens": 0,
+    "latency_ms": 4238,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.12.2.3. QCI-Specific TTI Bundling Configuration:",
+      "VOLTE Retainability - for RAG - V3 1 1 | 1. VoLTE Retainability: The Basics",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.14.1.2. E-RAB Retainability for QCI1:",
+      "VOLTE Retainability - for RAG - V3 1 1 | 8.6.2 Ericsson",
+      "VOLTE Retainability - for RAG - V3 1 1 | 12.12.1 Ericsson"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the importance of QCI 1 in VoLTE as outlined in the context. All claims are supported, and the answer addresses the query sufficiently.",
+    "latency_ms": 1813
+  },
+  "latency": {
+    "retrieval_ms": 2690,
+    "reasoning_ms": 2466,
+    "llm_ms": 4238,
+    "validation_ms": 1813,
+    "total_ms": 11233
+  },
+  "verdict": "PASS",
+  "total_ms": 11233
+}

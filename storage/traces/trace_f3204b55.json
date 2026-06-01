@@ -1,0 +1,67 @@
+{
+  "query_id": "f3204b55",
+  "query": "What are the implications of TTI bundling on physical layer procedures, and why is this important for its effectiveness?\n",
+  "timestamp": "2026-05-12T12:56:26.508362",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the implications of TTI bundling on physical layer procedures, and why is this important for its effectiveness?",
+      "key_concepts": [
+        "TTI bundling",
+        "physical layer procedures",
+        "effectiveness"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3084,
+    "top_scores": [
+      0.6143,
+      0.6063,
+      0.5679,
+      0.58,
+      0.6107
+    ],
+    "top_rerank_scores": [
+      6.3998,
+      2.5016,
+      1.9937,
+      1.5646,
+      1.2702
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 highlights the relationship between physical layer procedures and TTI bundling, mentioning that the effectiveness of TTI bundling relies on proper execution at the physical layer.",
+      "Chunk 3 indicates that TTI bundling plays a crucial role in maintaining service continuity during handovers, especially under poor conditions."
+    ],
+    "latency_ms": 4145
+  },
+  "answer_agent": {
+    "tokens": 2215,
+    "latency_ms": 7393
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 8.5,
+    "verdict": "PASS",
+    "feedback": "The generated answer effectively summarizes the implications of TTI bundling on physical layer procedures, referencing the source context accurately and addressing the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3084,
+    "reasoning_ms": 4145,
+    "answer_ms": 7393,
+    "validation_ms": 2702,
+    "total_ms": 17327
+  }
+}

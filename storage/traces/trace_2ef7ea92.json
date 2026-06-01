@@ -1,0 +1,68 @@
+{
+  "query_id": "2ef7ea92",
+  "query": "How does the Cx interface support IMS registration?",
+  "timestamp": "2026-05-11T19:38:49.737352",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the Cx interface support IMS registration?",
+      "key_concepts": [
+        "Cx interface",
+        "IMS registration",
+        "support"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5611,
+    "top_scores": [
+      0.622,
+      0.4847,
+      0.4557,
+      0.4812,
+      0.5686
+    ],
+    "top_rerank_scores": [
+      8.2938,
+      1.4617,
+      0.0653,
+      0.0104,
+      -0.459
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Cx interface connects the I S-CSCF to the HSS, enabling IMS registration and the transfer of subscriber data.",
+      "The I-CSCF interrogates the HSS during IMS registration to find an appropriate S-CSCF for routing the registration request."
+    ],
+    "latency_ms": 2304
+  },
+  "answer_agent": {
+    "tokens": 1785,
+    "latency_ms": 4372
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information in the context regarding the Cx interface's role in IMS registration, including connections, interrogation processes, and protocol utilization."
+  },
+  "latency": {
+    "retrieval_ms": 5611,
+    "reasoning_ms": 2304,
+    "answer_ms": 4372,
+    "validation_ms": 2875,
+    "total_ms": 15181
+  }
+}

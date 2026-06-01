@@ -1,0 +1,70 @@
+{
+  "query_id": "9b61a054",
+  "query": "How is the default bearer established for the roaming VoLTE UE when it is attached to the visited network?\n",
+  "timestamp": "2026-05-12T01:00:14.530370",
+  "retriever_agent": {
+    "plan": {
+      "query": "How is the default bearer established for the roaming VoLTE UE when it is attached to the visited network?",
+      "key_concepts": [
+        "default bearer",
+        "roaming",
+        "VoLTE UE",
+        "visited network",
+        "attachment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2901,
+    "top_scores": [
+      0.6606,
+      0.7452,
+      0.697,
+      0.7027,
+      0.7159
+    ],
+    "top_rerank_scores": [
+      7.9175,
+      7.319,
+      6.3718,
+      6.3619,
+      6.1502
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The UE initiates an attach to the eNodeB as in the single network scenario.",
+      "Message flows related to the SIP signalling and Diameter Rx and Gx signalling are specified for the roaming scenario."
+    ],
+    "latency_ms": 3750
+  },
+  "answer_agent": {
+    "tokens": 2261,
+    "latency_ms": 8239
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately captures the steps involved in establishing the default bearer for a roaming VoLTE UE as described in the source context. All claims are supported, and the answer comprehensively addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 2901,
+    "reasoning_ms": 3750,
+    "answer_ms": 8239,
+    "validation_ms": 3480,
+    "total_ms": 18373
+  }
+}

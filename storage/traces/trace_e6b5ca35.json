@@ -1,0 +1,68 @@
+{
+  "query_id": "e6b5ca35",
+  "query": "What are the potential negative impacts of frequently adjusting RLF supervision timers?\n",
+  "timestamp": "2026-05-12T10:33:46.797200",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the potential negative impacts of frequently adjusting RLF supervision timers?",
+      "key_concepts": [
+        "negative impacts",
+        "RLF supervision timers",
+        "adjusting timers"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3564,
+    "top_scores": [
+      0.702,
+      0.61,
+      0.5807,
+      0.5611,
+      0.6568
+    ],
+    "top_rerank_scores": [
+      7.4197,
+      7.3415,
+      5.394,
+      5.1917,
+      4.1142
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Adjusting RLF supervision timers can lead to unintended side effects, such as increased VoLTE call drops if settings are too aggressive.",
+      "Frequent RLF re-establishment cycles can increase power consumption compared to maintaining a stable connection."
+    ],
+    "latency_ms": 2222
+  },
+  "answer_agent": {
+    "tokens": 3346,
+    "latency_ms": 5214
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the negative impacts of frequently adjusting RLF supervision timers, as outlined in the source context. Each claim is supported by specific sections, and the answer addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3564,
+    "reasoning_ms": 2222,
+    "answer_ms": 5214,
+    "validation_ms": 2198,
+    "total_ms": 13203
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "query_id": "20911d64",
+  "query": "Describe the trade-offs involved in enabling TTI Bundling and SPS for VoLTE in relation to UL interference and performance.\n",
+  "timestamp": "2026-05-12T11:31:19.158083",
+  "retriever_agent": {
+    "plan": {
+      "query": "Describe the trade-offs involved in enabling TTI Bundling and SPS for VoLTE in relation to UL interference and performance.",
+      "key_concepts": [
+        "TTI Bundling",
+        "SPS",
+        "VoLTE",
+        "UL interference",
+        "performance trade-offs"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3531,
+    "top_scores": [
+      0.7392,
+      0.7447,
+      0.7051,
+      0.7757,
+      0.7149
+    ],
+    "top_rerank_scores": [
+      5.2092,
+      4.3242,
+      4.1732,
+      4.117,
+      3.1738
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling, when enabled along with SPS, enhances the robustness of VoLTE transmissions, especially in poor radio conditions.",
+      "Using SPS provides timely resource allocation for voice packets, with TTI Bundling further improving reliability under adverse conditions."
+    ],
+    "latency_ms": 4428
+  },
+  "answer_agent": {
+    "tokens": 1866,
+    "latency_ms": 5013
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the trade-offs and benefits of enabling TTI Bundling and SPS for VoLTE based on the provided context. It is well-supported, addresses the query effectively, and covers the necessary details."
+  },
+  "latency": {
+    "retrieval_ms": 3531,
+    "reasoning_ms": 4428,
+    "answer_ms": 5013,
+    "validation_ms": 3074,
+    "total_ms": 16051
+  }
+}

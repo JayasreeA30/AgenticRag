@@ -1,0 +1,68 @@
+{
+  "query_id": "7786aa7c",
+  "query": "What is the primary limitation of the initial deployments of VoLTE regarding interconnectivity?\n",
+  "timestamp": "2026-05-12T00:22:24.238302",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the primary limitation of the initial deployments of VoLTE regarding interconnectivity?",
+      "key_concepts": [
+        "limitation",
+        "initial deployments",
+        "VoLTE",
+        "interconnectivity"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3922,
+    "top_scores": [
+      0.6332,
+      0.7053,
+      0.6412,
+      0.5828,
+      0.6013
+    ],
+    "top_rerank_scores": [
+      2.3915,
+      -1.8679,
+      -2.1826,
+      -2.3198,
+      -2.5475
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The initial deployments of VoLTE will likely be self-contained within a single MNO's domain, with no inter-operator VoLTE interconnect or roaming capability."
+    ],
+    "latency_ms": 4508
+  },
+  "answer_agent": {
+    "tokens": 2315,
+    "latency_ms": 4169
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 9,
+    "overall_score": 9.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the limitations of initial VoLTE deployments as described in the source context, specifically regarding their self-contained nature and lack of inter-operator connectivity."
+  },
+  "latency": {
+    "retrieval_ms": 3922,
+    "reasoning_ms": 4508,
+    "answer_ms": 4169,
+    "validation_ms": 2735,
+    "total_ms": 15337
+  }
+}

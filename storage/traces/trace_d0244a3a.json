@@ -1,0 +1,76 @@
+{
+  "query_id": "d0244a3a",
+  "timestamp": "2026-05-04T12:19:26.937111",
+  "query": "Explain the concept of default bearer and its role in VoLTE",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the concept of default bearer and its role in VoLTE",
+      "key_concepts": [
+        "default bearer",
+        "VoLTE",
+        "role"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 40025,
+    "top_scores": [
+      0.5897,
+      0.5519,
+      0.5392,
+      0.5349,
+      0.534
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      9,
+      2,
+      5
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "The IMS signalling for VoLTE is carried over the default bearer.",
+      "A dedicated bearer is established dynamically for voice traffic after the default bearer is created."
+    ],
+    "reasoning": "Chunks 2, 5, and 9 directly explain the establishment and role of the default bearer in VoLTE signaling, while the others either focus on unrelated processes or do not provide relevant information on the default bearer's concept.",
+    "latency_ms": 27773
+  },
+  "answer_agent": {
+    "answer_preview": "The concept of the default bearer in VoLTE (Voice over LTE) systems is critical for establishing and managing voice calls. Here’s an overview of its role:\n\n- **Default Bearer**: \n  - The default beare",
+    "tokens": 0,
+    "latency_ms": 30342,
+    "sources": [
+      "VoLTE Service Description and Implementation Guidelines 1 | 200 OK",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.3.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 200 OK",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.5.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.4.1 General"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The answer accurately explains the default bearer's role in VoLTE based on the context. It includes necessary details about call establishment and management. However, it could benefit from further elaboration on specific aspects mentioned in the source document.",
+    "latency_ms": 28558
+  },
+  "latency": {
+    "retrieval_ms": 40025,
+    "reasoning_ms": 27773,
+    "llm_ms": 30342,
+    "validation_ms": 28558,
+    "total_ms": 156857
+  },
+  "verdict": "PASS",
+  "total_ms": 156857
+}

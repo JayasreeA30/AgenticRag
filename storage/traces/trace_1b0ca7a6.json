@@ -1,0 +1,70 @@
+{
+  "query_id": "1b0ca7a6",
+  "query": "How should the ttiBundlingSwitchThres and ttiBundlingSwitchThresHyst parameters be tuned to enhance stability and performance?\n",
+  "timestamp": "2026-05-12T09:02:30.352575",
+  "retriever_agent": {
+    "plan": {
+      "query": "How should the ttiBundlingSwitchThres and ttiBundlingSwitchThresHyst parameters be tuned to enhance stability and performance?",
+      "key_concepts": [
+        "ttiBundlingSwitchThres",
+        "ttiBundlingSwitchThresHyst",
+        "tuning",
+        "stability",
+        "performance"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3855,
+    "top_scores": [
+      0.5514,
+      0.6828,
+      0.5784,
+      0.6245,
+      0.6459
+    ],
+    "top_rerank_scores": [
+      4.6344,
+      3.7058,
+      3.0087,
+      2.6442,
+      1.2683
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Begin tuning ttiBundlingSwitchThres based on cell edge SINR characteristics and recommended default values.",
+      "Set ttiBundlingSwitchThresHyst to 2-4 dB to prevent ping-pong effects and ensure stability."
+    ],
+    "latency_ms": 3551
+  },
+  "answer_agent": {
+    "tokens": 1565,
+    "latency_ms": 3587
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context regarding the tuning of the specified parameters and addresses the query effectively. All claims are supported, and there are no hallucinations."
+  },
+  "latency": {
+    "retrieval_ms": 3855,
+    "reasoning_ms": 3551,
+    "answer_ms": 3587,
+    "validation_ms": 2841,
+    "total_ms": 13839
+  }
+}

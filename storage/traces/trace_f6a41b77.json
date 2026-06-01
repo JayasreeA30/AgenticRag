@@ -1,0 +1,69 @@
+{
+  "query_id": "f6a41b77",
+  "query": "What is the purpose of the T310 timer in the context of VoLTE, and how can high uplink (UL) RSSI affect its performance?",
+  "timestamp": "2026-05-12T03:23:10.166908",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the purpose of the T310 timer in the context of VoLTE, and how can high uplink (UL) RSSI affect its performance?",
+      "key_concepts": [
+        "T310 timer",
+        "VoLTE",
+        "high uplink RSSI",
+        "performance"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3776,
+    "top_scores": [
+      0.7011,
+      0.6799,
+      0.7158,
+      0.6383,
+      0.6081
+    ],
+    "top_rerank_scores": [
+      6.9169,
+      6.3774,
+      4.0151,
+      2.148,
+      2.137
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The T310 timer is initiated by the UE upon detecting N310 consecutive 'out-of-sync' indications, which is critical for detecting radio link failures.",
+      "High uplink (UL) RSSI can lead to call drops due to the expiry of critical timers like T310, especially if these timers are set too aggressively, not allowing enough recovery time."
+    ],
+    "latency_ms": 4222
+  },
+  "answer_agent": {
+    "tokens": 4191,
+    "latency_ms": 5845
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding the T310 timer's purpose and the impact of high UL RSSI, addressing the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3776,
+    "reasoning_ms": 4222,
+    "answer_ms": 5845,
+    "validation_ms": 3066,
+    "total_ms": 16913
+  }
+}

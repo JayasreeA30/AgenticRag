@@ -1,0 +1,68 @@
+{
+  "query_id": "748d053d",
+  "query": "What is the role of the IBCFs in the roaming scenario described for VoLTE?\n",
+  "timestamp": "2026-05-12T02:37:26.069395",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of the IBCFs in the roaming scenario described for VoLTE?",
+      "key_concepts": [
+        "IBCFs",
+        "roaming",
+        "VoLTE"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4252,
+    "top_scores": [
+      0.566,
+      0.6451,
+      0.5809,
+      0.6024,
+      0.6405
+    ],
+    "top_rerank_scores": [
+      5.1036,
+      4.2246,
+      3.5742,
+      3.1589,
+      2.6777
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "IBCF ensures that duplex media can be conveyed via the TrGWs during roaming VoLTE calls, with voice traffic sent over the dedicated bearer.",
+      "In the roaming scenario, the Mw reference point is conveyed via the IBCFs between the P-CSCF in the visited network and the S-CSCF in the home network."
+    ],
+    "latency_ms": 4519
+  },
+  "answer_agent": {
+    "tokens": 2871,
+    "latency_ms": 5727
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately summarizes the role of IBCFs in the roaming scenario for VoLTE, providing detailed functions and referencing appropriate sections of the source context. It addresses the query effectively and presents complete information."
+  },
+  "latency": {
+    "retrieval_ms": 4252,
+    "reasoning_ms": 4519,
+    "answer_ms": 5727,
+    "validation_ms": 3072,
+    "total_ms": 17578
+  }
+}

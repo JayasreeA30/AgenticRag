@@ -1,0 +1,68 @@
+{
+  "query_id": "621506fd",
+  "query": "What is the role of VoLTE in relation to 3GPP specifications and GSMA Permanent Reference Documents?\n",
+  "timestamp": "2026-05-11T23:02:22.384374",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of VoLTE in relation to 3GPP specifications and GSMA Permanent Reference Documents?",
+      "key_concepts": [
+        "VoLTE",
+        "3GPP specifications",
+        "GSMA Permanent Reference Documents"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5260,
+    "top_scores": [
+      0.7477,
+      0.7563,
+      0.786,
+      0.7551,
+      0.7411
+    ],
+    "top_rerank_scores": [
+      4.7507,
+      4.5701,
+      4.2885,
+      1.7861,
+      0.2474
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE is based on publically available 3GPP specifications, particularly 3GPP Release 8, which forms the basis for the VoLTE profile.",
+      "VoLTE basic call flows adhere to the specifications established by 3GPP for E-UTRAN EPC, IMS, and PCC."
+    ],
+    "latency_ms": 2343
+  },
+  "answer_agent": {
+    "tokens": 1709,
+    "latency_ms": 4935
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the role of VoLTE in relation to 3GPP specifications and GSMA PRDs, with all claims supported by the provided context. It addresses the query fully and clearly explains both foundational aspects and compliance guidelines."
+  },
+  "latency": {
+    "retrieval_ms": 5260,
+    "reasoning_ms": 2343,
+    "answer_ms": 4935,
+    "validation_ms": 2114,
+    "total_ms": 14664
+  }
+}

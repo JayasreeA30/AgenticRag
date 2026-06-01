@@ -1,0 +1,67 @@
+{
+  "query_id": "cea101dc",
+  "query": "How does the VoLTE architecture incorporate interconnect deployment, and what interfaces are included?\n",
+  "timestamp": "2026-05-12T01:23:11.008572",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the VoLTE architecture incorporate interconnect deployment, and what interfaces are included?",
+      "key_concepts": [
+        "VoLTE architecture",
+        "interconnect deployment",
+        "interfaces"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4570,
+    "top_scores": [
+      0.8171,
+      0.7064,
+      0.629,
+      0.657,
+      0.6213
+    ],
+    "top_rerank_scores": [
+      5.7471,
+      5.4068,
+      5.3833,
+      4.9415,
+      4.5206
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The VoLTE architecture for an interconnect deployment includes various components such as eNodeB, user equipment, and different interfaces like S1-M and S6a.",
+      "The document outlines definitions and relationships of the logical architecture, functional node descriptions, and interfaces required for VoLTE deployment."
+    ],
+    "latency_ms": 13940
+  },
+  "answer_agent": {
+    "tokens": 1915,
+    "latency_ms": 8186
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, covering the key components and interfaces of the VoLTE architecture for interconnect deployment as described. It addresses the query effectively and includes necessary details."
+  },
+  "latency": {
+    "retrieval_ms": 4570,
+    "reasoning_ms": 13940,
+    "answer_ms": 8186,
+    "validation_ms": 4611,
+    "total_ms": 31314
+  }
+}

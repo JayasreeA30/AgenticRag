@@ -1,0 +1,68 @@
+{
+  "query_id": "c72248d6",
+  "query": "How does an operator utilize an internal ENUM registry in conjunction with external sources for routing purposes?\n",
+  "timestamp": "2026-05-12T00:43:05.116566",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does an operator utilize an internal ENUM registry in conjunction with external sources for routing purposes?",
+      "key_concepts": [
+        "operator",
+        "internal ENUM registry",
+        "external sources",
+        "routing"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3571,
+    "top_scores": [
+      0.7447,
+      0.719,
+      0.5994,
+      0.6588,
+      0.6579
+    ],
+    "top_rerank_scores": [
+      6.3037,
+      5.7633,
+      5.6412,
+      4.6537,
+      1.5261
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Operators establish internal ENUM registries that contain records of subscribers and frequently dialed external numbers.",
+      "The internal ENUM registry works in conjunction with an external registry system to resolve numbers when necessary."
+    ],
+    "latency_ms": 4335
+  },
+  "answer_agent": {
+    "tokens": 1753,
+    "latency_ms": 5504
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately summarizes how an operator utilizes an internal ENUM registry alongside external sources for routing. All claims are supported by the provided context, addressing the query thoroughly."
+  },
+  "latency": {
+    "retrieval_ms": 3571,
+    "reasoning_ms": 4335,
+    "answer_ms": 5504,
+    "validation_ms": 2727,
+    "total_ms": 16140
+  }
+}

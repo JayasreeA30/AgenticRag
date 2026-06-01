@@ -1,0 +1,68 @@
+{
+  "query_id": "6d354d6b",
+  "query": "What advancements in SRVCC functionality are highlighted, and how do they contribute to call handovers?\n",
+  "timestamp": "2026-05-11T23:38:37.351097",
+  "retriever_agent": {
+    "plan": {
+      "query": "What advancements in SRVCC functionality are highlighted, and how do they contribute to call handovers?",
+      "key_concepts": [
+        "SRVCC",
+        "advancements",
+        "call handovers"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5343,
+    "top_scores": [
+      0.641,
+      0.4991,
+      0.3848,
+      0.4038,
+      0.3901
+    ],
+    "top_rerank_scores": [
+      4.0967,
+      -1.5983,
+      -1.9467,
+      -2.9705,
+      -4.5296
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Enhanced SRVCC functionality defined in 3GPP Release 10 supports handovers during mid-call features like calls on hold or in a call waiting state.",
+      "SRVCC procedures enable seamless handovers between LTE and GSM/UMTS coverage, contributing to improved call continuity."
+    ],
+    "latency_ms": 3483
+  },
+  "answer_agent": {
+    "tokens": 2079,
+    "latency_ms": 4033
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the advancements in SRVCC as described in the source context, including details about mid-call features, seamless handovers, and minimization of voice interruption delays."
+  },
+  "latency": {
+    "retrieval_ms": 5343,
+    "reasoning_ms": 3483,
+    "answer_ms": 4033,
+    "validation_ms": 2860,
+    "total_ms": 15733
+  }
+}

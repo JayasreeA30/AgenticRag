@@ -1,0 +1,67 @@
+{
+  "query_id": "55f2dbcc",
+  "query": "What role does the S1 Application Protocol (S1AP) play in the context of VoLTE as indicated in the specifications?\n",
+  "timestamp": "2026-05-12T12:57:24.023945",
+  "retriever_agent": {
+    "plan": {
+      "query": "What role does the S1 Application Protocol (S1AP) play in the context of VoLTE as indicated in the specifications?",
+      "key_concepts": [
+        "S1 Application Protocol",
+        "VoLTE",
+        "specifications"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3270,
+    "top_scores": [
+      0.716,
+      0.5988,
+      0.5959,
+      0.5911,
+      0.6088
+    ],
+    "top_rerank_scores": [
+      2.3762,
+      -0.0724,
+      -0.8076,
+      -1.4655,
+      -1.913
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "S1AP is the application protocol that facilitates communication between the EUTRAN and the Mobility Management Entity (MME).",
+      "S1AP is defined in 3GPP TS 36.413 and plays a critical role in controlling VoLTE service functionalities."
+    ],
+    "latency_ms": 3363
+  },
+  "answer_agent": {
+    "tokens": 1291,
+    "latency_ms": 4789
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the role of S1AP in the context of VoLTE as specified in the source. It clearly addresses the query and includes relevant details, making it complete and relevant."
+  },
+  "latency": {
+    "retrieval_ms": 3270,
+    "reasoning_ms": 3363,
+    "answer_ms": 4789,
+    "validation_ms": 3027,
+    "total_ms": 14452
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "6ad1d75c",
+  "query": "How does the VoLTE architecture incorporate the Gm and Ut interfaces in a single PMN deployment?\n",
+  "timestamp": "2026-05-12T00:23:56.197574",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the VoLTE architecture incorporate the Gm and Ut interfaces in a single PMN deployment?",
+      "key_concepts": [
+        "VoLTE architecture",
+        "Gm interface",
+        "Ut interface",
+        "PMN deployment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3739,
+    "top_scores": [
+      0.8581,
+      0.8269,
+      0.7071,
+      0.6468,
+      0.6535
+    ],
+    "top_rerank_scores": [
+      7.9563,
+      6.2142,
+      4.2832,
+      3.8082,
+      2.5394
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Gm interface (UE to P-CSCF) is included in the Intra-PMN VoLTE deployment.",
+      "The Ut interface (UE to VoLTE AS) is included in the VoLTE architecture for single PMN deployment."
+    ],
+    "latency_ms": 3953
+  },
+  "answer_agent": {
+    "tokens": 2025,
+    "latency_ms": 3626
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context, supporting all claims about the Gm and Ut interfaces in the VoLTE architecture. It addresses the query effectively and provides a complete summary."
+  },
+  "latency": {
+    "retrieval_ms": 3739,
+    "reasoning_ms": 3953,
+    "answer_ms": 3626,
+    "validation_ms": 3312,
+    "total_ms": 14634
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "query_id": "f5306192",
+  "query": "What are the specific counters mentioned for TTI bundling for both Ericsson and Nokia?\n",
+  "timestamp": "2026-05-12T12:45:14.326375",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the specific counters mentioned for TTI bundling for both Ericsson and Nokia?",
+      "key_concepts": [
+        "TTI bundling",
+        "counters",
+        "Ericsson",
+        "Nokia"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3156,
+    "top_scores": [
+      0.7165,
+      0.7781,
+      0.5875,
+      0.7008,
+      0.5692
+    ],
+    "top_rerank_scores": [
+      6.0797,
+      5.4204,
+      4.4834,
+      4.2758,
+      4.0046
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Nokia TTI bundling counter: UL_SINR_PUSCH_TTI_BUND.",
+      "Ericsson TTI bundling counters: pmActiveTtiBundlingUe and correspondingly pmMacHarqUlAckBundled, pmMacHarqUlNackBundled."
+    ],
+    "latency_ms": 3412
+  },
+  "answer_agent": {
+    "tokens": 1817,
+    "latency_ms": 4919
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately lists the specific counters for TTI bundling for both Ericsson and Nokia as mentioned in the context. All claims in the answer are supported by the sources, and there are no unsupported claims. It addresses the query fully."
+  },
+  "latency": {
+    "retrieval_ms": 3156,
+    "reasoning_ms": 3412,
+    "answer_ms": 4919,
+    "validation_ms": 4150,
+    "total_ms": 15641
+  }
+}

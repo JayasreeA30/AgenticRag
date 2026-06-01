@@ -1,0 +1,67 @@
+{
+  "query_id": "2b114f89",
+  "query": "What is the primary role of the Gm interface in the context of connectivity with the IMS network?\n",
+  "timestamp": "2026-05-12T00:55:54.491337",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the primary role of the Gm interface in the context of connectivity with the IMS network?",
+      "key_concepts": [
+        "Gm interface",
+        "IMS network",
+        "connectivity"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3757,
+    "top_scores": [
+      0.6368,
+      0.5448,
+      0.5415,
+      0.5056,
+      0.5696
+    ],
+    "top_rerank_scores": [
+      5.8335,
+      1.4243,
+      -0.2434,
+      -0.4007,
+      -1.5727
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Gm interface is between the UE and the P-CSCF and enables connectivity between the UE and the IMS network.",
+      "It facilitates registration, authentication, encryption, and session control using the SIP SDP protocol."
+    ],
+    "latency_ms": 3353
+  },
+  "answer_agent": {
+    "tokens": 1352,
+    "latency_ms": 3819
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 9,
+    "overall_score": 9.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the primary role of the Gm interface as supported by the source context, addressing all key functions and protocols involved."
+  },
+  "latency": {
+    "retrieval_ms": 3757,
+    "reasoning_ms": 3353,
+    "answer_ms": 3819,
+    "validation_ms": 2776,
+    "total_ms": 13710
+  }
+}

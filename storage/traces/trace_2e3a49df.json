@@ -1,0 +1,65 @@
+{
+  "query_id": "2e3a49df",
+  "query": "Did the driver experienced a 5G force during the race ?",
+  "timestamp": "2026-05-13T15:55:45.957114",
+  "retriever_agent": {
+    "plan": {
+      "query": "Did the driver experienced a 5G force during the race ?",
+      "key_concepts": [
+        "driver",
+        "5G force",
+        "race"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 6325,
+    "top_scores": [
+      0.2163,
+      0.2128,
+      0.2422,
+      0.2096,
+      0.2147
+    ],
+    "top_rerank_scores": [
+      -11.1074,
+      -11.1181,
+      -11.1931,
+      -11.1932,
+      -11.2084
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [],
+    "latency_ms": 1834
+  },
+  "answer_agent": {
+    "tokens": 2568,
+    "latency_ms": 2629
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects that the context provided does not contain information related to a driver experiencing a 5G force during a race. It appropriately addresses the query and confirms the absence of relevant information in the context."
+  },
+  "latency": {
+    "retrieval_ms": 6325,
+    "reasoning_ms": 1834,
+    "answer_ms": 2629,
+    "validation_ms": 2684,
+    "total_ms": 22129
+  }
+}

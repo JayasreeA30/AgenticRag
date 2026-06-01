@@ -1,0 +1,72 @@
+{
+  "query_id": "03b4a1c6",
+  "query": "How does the Quality Class Identifier (QCI) for conversational voice services differ from that for real-time gaming services in terms of priority and packet loss rate?\n",
+  "timestamp": "2026-05-12T02:34:13.855685",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the Quality Class Identifier (QCI) for conversational voice services differ from that for real-time gaming services in terms of priority and packet loss rate?",
+      "key_concepts": [
+        "Quality Class Identifier",
+        "conversational voice services",
+        "real-time gaming services",
+        "priority",
+        "packet loss rate"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5412,
+    "top_scores": [
+      0.6298,
+      0.595,
+      0.591,
+      0.5574,
+      0.5569
+    ],
+    "top_rerank_scores": [
+      1.9379,
+      -0.2002,
+      -1.9837,
+      -2.2449,
+      -2.4166
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "QCI 1 is utilized for conversational voice services, while QCI 5 is used for real-time gaming services.",
+      "The performance statistics indicate a higher uplink block error rate for QCI 1 bearers, suggesting higher packet loss rates associated with voice services compared to gaming."
+    ],
+    "latency_ms": 3976
+  },
+  "answer_agent": {
+    "tokens": 3512,
+    "latency_ms": 5841
+  },
+  "validation_agent": {
+    "is_faithful": false,
+    "hallucinations": [
+      "The claim that QCI 1 bearers experience a higher uplink block error rate (UL BLER) suggesting conversational voice services are associated with higher packet loss rates compared to real-time gaming services is unsupported. The context does not confirm this comparison."
+    ],
+    "faithfulness_score": 5,
+    "relevance_score": 8,
+    "completeness_score": 7,
+    "overall_score": 6.7,
+    "verdict": "FAIL",
+    "feedback": "The generated answer correctly addresses the query and contains accurate information about QCI values and priorities, but it includes an unsupported comparison regarding packet loss rates which affects its overall faithfulness."
+  },
+  "latency": {
+    "retrieval_ms": 5412,
+    "reasoning_ms": 3976,
+    "answer_ms": 5841,
+    "validation_ms": 6869,
+    "total_ms": 22103
+  }
+}

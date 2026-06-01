@@ -1,0 +1,68 @@
+{
+  "query_id": "04687052",
+  "query": "In what ways can the provisions for control plane procedures be adapted for bilateral agreements, and how does this relate to the capabilities of SBCs?\n",
+  "timestamp": "2026-05-11T23:53:01.272827",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways can the provisions for control plane procedures be adapted for bilateral agreements, and how does this relate to the capabilities of SBCs?",
+      "key_concepts": [
+        "control plane procedures",
+        "bilateral agreements",
+        "SBC capabilities"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4143,
+    "top_scores": [
+      0.6591,
+      0.453,
+      0.4005,
+      0.4902,
+      0.498
+    ],
+    "top_rerank_scores": [
+      2.8788,
+      -2.4756,
+      -2.8722,
+      -3.2037,
+      -3.3463
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The IBCF manages control plane procedures and can modify them for bilateral interconnection agreements.",
+      "SBCs can modify SIP signalling headers, which is relevant for adapting control plane procedures."
+    ],
+    "latency_ms": 4053
+  },
+  "answer_agent": {
+    "tokens": 2068,
+    "latency_ms": 4023
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the claims supported by the source context regarding the adaptation of control plane procedures for bilateral agreements and the role of SBCs. All claims are substantiated and relevant to the query."
+  },
+  "latency": {
+    "retrieval_ms": 4143,
+    "reasoning_ms": 4053,
+    "answer_ms": 4023,
+    "validation_ms": 3420,
+    "total_ms": 15644
+  }
+}

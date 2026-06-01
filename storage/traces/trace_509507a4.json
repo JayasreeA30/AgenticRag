@@ -1,0 +1,67 @@
+{
+  "query_id": "509507a4",
+  "query": "Explain the relationship between the S1 application protocol and RRC communication reliability in the context of mobile networks.\n",
+  "timestamp": "2026-05-12T13:09:27.062816",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the relationship between the S1 application protocol and RRC communication reliability in the context of mobile networks.",
+      "key_concepts": [
+        "S1 application protocol",
+        "RRC communication reliability",
+        "mobile networks"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3031,
+    "top_scores": [
+      0.5339,
+      0.5577,
+      0.5483,
+      0.5447,
+      0.5412
+    ],
+    "top_rerank_scores": [
+      2.1816,
+      1.4562,
+      0.9138,
+      0.8376,
+      -0.0685
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "RRC procedures require reliable two-way communication, and poor coverage can lead to failed message exchanges.",
+      "The S1AP is the communication protocol that plays a role in the interaction between the E-UTRAN and MME, supporting RRC message handling."
+    ],
+    "latency_ms": 3487
+  },
+  "answer_agent": {
+    "tokens": 2602,
+    "latency_ms": 5914
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately explains the relationship between S1AP and RRC communication reliability, supported by relevant context. It discusses key points and remains focused on the query."
+  },
+  "latency": {
+    "retrieval_ms": 3031,
+    "reasoning_ms": 3487,
+    "answer_ms": 5914,
+    "validation_ms": 2949,
+    "total_ms": 15384
+  }
+}

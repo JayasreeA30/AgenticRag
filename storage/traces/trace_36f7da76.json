@@ -1,0 +1,82 @@
+{
+  "query_id": "36f7da76",
+  "timestamp": "2026-05-04T23:45:01.912757",
+  "query": "Explain IMS authentication mechanisms:\nISIM-based authentication\nUSIM-based authentication",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain IMS authentication mechanisms:\nISIM-based authentication\nUSIM-based authentication",
+      "key_concepts": [
+        "IMS authentication mechanisms",
+        "ISIM-based authentication",
+        "USIM-based authentication"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 5,
+    "latency_ms": 7464,
+    "top_scores": [
+      0.6168,
+      0.4891,
+      0.5823,
+      0.527,
+      0.5028
+    ],
+    "top_rerank_scores": [
+      3.8802,
+      -1.365,
+      -3.0962,
+      -3.6395,
+      -3.9668
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      1,
+      3
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "IMS authentication for VoLTE UE involves procedures defined in standards such as 3GPP TS 23.228.",
+      "Specific authentication mechanisms include ISIM-based and USIM-based approaches as referenced in the relevant sections."
+    ],
+    "reasoning": "Chunks 1 and 3 are directly relevant as they discuss IMS registration and authentication procedures required for VoLTE, aligning with the query about ISIM and USIM mechanisms. Chunks 2, 4, and 5 are more general and do not contain specific mentions of the authentication mechanisms requested.",
+    "latency_ms": 2969
+  },
+  "answer_agent": {
+    "answer_preview": "### IMS Authentication Mechanisms\n\nIn the context of VoLTE (Voice over LTE), IMS (IP Multimedia Subsystem) authentication mechanisms are crucial for ensuring secure communication. The two primary auth",
+    "tokens": 2343,
+    "latency_ms": 6612,
+    "sources": [
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.1.3.2 VoLTE UE Initial IMS Registration",
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.1.4 IMS",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.1.3.2 VoLTE UE Initial IMS Registration",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.4.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.1.4.1 P-CSCF (Proxy Call Session Control Function)"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the authentication mechanisms in IMS as described in the source context, including detailed processes for ISIM and USIM-based authentication. It addresses the query completely and is relevant to the topic.",
+    "latency_ms": 5401
+  },
+  "latency": {
+    "retrieval_ms": 7464,
+    "reasoning_ms": 2969,
+    "answer_ms": 6612,
+    "validation_ms": 5401,
+    "total_ms": 22510
+  },
+  "verdict": "PASS",
+  "total_ms": 22510
+}

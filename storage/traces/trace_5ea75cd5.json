@@ -1,0 +1,68 @@
+{
+  "query_id": "5ea75cd5",
+  "query": "What information does a VoLTE UE include in a SIP REGISTER message during the IMS registration process?\n",
+  "timestamp": "2026-05-11T23:59:07.890610",
+  "retriever_agent": {
+    "plan": {
+      "query": "What information does a VoLTE UE include in a SIP REGISTER message during the IMS registration process?",
+      "key_concepts": [
+        "VoLTE",
+        "UE",
+        "SIP REGISTER message",
+        "IMS registration"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4612,
+    "top_scores": [
+      0.7327,
+      0.7307,
+      0.7315,
+      0.7201,
+      0.7298
+    ],
+    "top_rerank_scores": [
+      6.0074,
+      5.9427,
+      4.5169,
+      4.4919,
+      4.3211
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The VoLTE UE initiates a SIP REGISTER message towards the P-CSCF including the Public User Identity and Private User Identity.",
+      "When performing IMS registration, the VoLTE UE executes procedures as defined in 3GPP TS 23.228, which may involve additional details from GSMA PRD IR.92."
+    ],
+    "latency_ms": 4530
+  },
+  "answer_agent": {
+    "tokens": 2694,
+    "latency_ms": 5129
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately presents the information contained in the source context regarding the SIP REGISTER message used by a VoLTE UE during the IMS registration process. All claims made are supported by the relevant standards and details from the context."
+  },
+  "latency": {
+    "retrieval_ms": 4612,
+    "reasoning_ms": 4530,
+    "answer_ms": 5129,
+    "validation_ms": 2984,
+    "total_ms": 17264
+  }
+}

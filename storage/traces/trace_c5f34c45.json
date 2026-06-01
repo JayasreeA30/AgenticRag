@@ -1,0 +1,67 @@
+{
+  "query_id": "c5f34c45",
+  "query": "How does the ENUM lookup process contribute to routing calls in IMS networks?\n",
+  "timestamp": "2026-05-12T02:11:49.313932",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the ENUM lookup process contribute to routing calls in IMS networks?",
+      "key_concepts": [
+        "ENUM lookup",
+        "routing calls",
+        "IMS networks"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4164,
+    "top_scores": [
+      0.7305,
+      0.6414,
+      0.6959,
+      0.6775,
+      0.6816
+    ],
+    "top_rerank_scores": [
+      5.2986,
+      3.5948,
+      3.3505,
+      3.1607,
+      2.7109
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The ENUM lookup facilitates the translation between E.164 numbers and SIP-URIs, crucial for routing calls in IMS networks.",
+      "ENUM enables routing of various IP services using telephone numbers, making it a vital part of the call routing process."
+    ],
+    "latency_ms": 2889
+  },
+  "answer_agent": {
+    "tokens": 2379,
+    "latency_ms": 4709
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding the ENUM lookup process in IMS networks, supported by claims present in the source material. It thoroughly addresses the query, providing detailed explanations without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 4164,
+    "reasoning_ms": 2889,
+    "answer_ms": 4709,
+    "validation_ms": 2048,
+    "total_ms": 13815
+  }
+}

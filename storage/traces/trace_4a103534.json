@@ -1,0 +1,68 @@
+{
+  "query_id": "4a103534",
+  "query": "What is the role of the Gm interface between UE and P-CSCF?",
+  "timestamp": "2026-05-11T15:53:01.029869",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of the Gm interface between UE and P-CSCF?",
+      "key_concepts": [
+        "Gm interface",
+        "UE",
+        "P-CSCF",
+        "role"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4580,
+    "top_scores": [
+      0.6582,
+      0.579,
+      0.5106,
+      0.5971,
+      0.5334
+    ],
+    "top_rerank_scores": [
+      8.1486,
+      5.7375,
+      5.4226,
+      5.4096,
+      4.0134
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Gm interface enables connectivity between the UE and the IMS network for registration, authentication, encryption, and session control.",
+      "The Gm interface is critical for session signalling as it connects the UE to the P-CSCF within the IMS framework."
+    ],
+    "latency_ms": 2937
+  },
+  "answer_agent": {
+    "tokens": 1392,
+    "latency_ms": 2314
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information in the source context, addressing the role and functions of the Gm interface between the UE and P-CSCF in VoLTE. All claims are supported, and there are no unsupported statements."
+  },
+  "latency": {
+    "retrieval_ms": 4580,
+    "reasoning_ms": 2937,
+    "answer_ms": 2314,
+    "validation_ms": 2498,
+    "total_ms": 16571
+  }
+}

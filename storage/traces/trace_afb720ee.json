@@ -1,0 +1,68 @@
+{
+  "query_id": "afb720ee",
+  "query": "What parameters can be used to tailor uplink link adaptation for VoLTE?\n",
+  "timestamp": "2026-05-12T12:03:54.167556",
+  "retriever_agent": {
+    "plan": {
+      "query": "What parameters can be used to tailor uplink link adaptation for VoLTE?",
+      "key_concepts": [
+        "uplink link adaptation",
+        "VoLTE",
+        "parameters"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3680,
+    "top_scores": [
+      0.6412,
+      0.7597,
+      0.6131,
+      0.6292,
+      0.6156
+    ],
+    "top_rerank_scores": [
+      8.0801,
+      7.9239,
+      5.4996,
+      4.9666,
+      4.7179
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Parameters such as ulMcsUpperLimitQci1, ulMcsLowerLimitQci1, and initialUlBlerTargetQci1 are utilized to tailor uplink link adaptation for VoLTE.",
+      "Optimizing uplink link adaptation involves tuning specific MCS selection and resource allocation parameters, as well as utilizing vendor-specific features like QCI differentiation."
+    ],
+    "latency_ms": 4045
+  },
+  "answer_agent": {
+    "tokens": 2791,
+    "latency_ms": 7334
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer effectively covers the parameters used for uplink link adaptation in VoLTE as outlined in the context. Each claim is supported by specific references, and the answer adequately addresses the query with relevant details."
+  },
+  "latency": {
+    "retrieval_ms": 3680,
+    "reasoning_ms": 4045,
+    "answer_ms": 7334,
+    "validation_ms": 2971,
+    "total_ms": 18035
+  }
+}

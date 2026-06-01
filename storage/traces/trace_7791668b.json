@@ -1,0 +1,68 @@
+{
+  "query_id": "7791668b",
+  "query": "What parameter configurations are involved in disabling DRX for VoLTE with QCI 1?\n",
+  "timestamp": "2026-05-12T09:08:57.243437",
+  "retriever_agent": {
+    "plan": {
+      "query": "What parameter configurations are involved in disabling DRX for VoLTE with QCI 1?",
+      "key_concepts": [
+        "parameter configurations",
+        "disabling DRX",
+        "VoLTE",
+        "QCI 1"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 10669,
+    "top_scores": [
+      0.7867,
+      0.8101,
+      0.8097,
+      0.7216,
+      0.7032
+    ],
+    "top_rerank_scores": [
+      9.3251,
+      7.8231,
+      6.317,
+      6.1476,
+      6.0793
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Disabling DRX for VoLTE (QCI 1) requires defining a DRX profile that indicates 'no DRX' and applying it to bearers with QCI 1.",
+      "Nokia and Ericsson allow tailoring DRX parameters per QCI, enabling specific configurations to disable DRX functionality."
+    ],
+    "latency_ms": 15540
+  },
+  "answer_agent": {
+    "tokens": 2603,
+    "latency_ms": 8301
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, supports its claims with relevant sections, and addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 10669,
+    "reasoning_ms": 15540,
+    "answer_ms": 8301,
+    "validation_ms": 2969,
+    "total_ms": 37484
+  }
+}

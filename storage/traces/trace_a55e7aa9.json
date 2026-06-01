@@ -1,0 +1,68 @@
+{
+  "query_id": "a55e7aa9",
+  "query": "How do the IMS Roaming & Interworking Guidelines contribute to the VoLTE ecosystem?\n",
+  "timestamp": "2026-05-11T23:03:54.765044",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the IMS Roaming & Interworking Guidelines contribute to the VoLTE ecosystem?",
+      "key_concepts": [
+        "IMS Roaming",
+        "Interworking Guidelines",
+        "VoLTE ecosystem"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5312,
+    "top_scores": [
+      0.6062,
+      0.6129,
+      0.5941,
+      0.5766,
+      0.5721
+    ],
+    "top_rerank_scores": [
+      1.1838,
+      -0.0916,
+      -1.3625,
+      -1.3788,
+      -1.6707
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 describes the call clearing process for roaming VoLTE UEs using the IMS network, emphasizing its role in handling voice traffic.",
+      "Chunk 2 explains the standardization of IMS service centralization and continuity, which ensures consistent service delivery across different access technologies."
+    ],
+    "latency_ms": 2830
+  },
+  "answer_agent": {
+    "tokens": 1653,
+    "latency_ms": 3663
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, addressing the contributions of the IMS Roaming & Interworking Guidelines to the VoLTE ecosystem without introducing unsupported claims. It covers call clearing processes, service centralization, and the importance of roaming agreements comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 5312,
+    "reasoning_ms": 2830,
+    "answer_ms": 3663,
+    "validation_ms": 3383,
+    "total_ms": 15198
+  }
+}

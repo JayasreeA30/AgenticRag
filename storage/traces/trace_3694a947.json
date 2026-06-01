@@ -1,0 +1,66 @@
+{
+  "query_id": "3694a947",
+  "query": "What might lead to an increase in failures for the RRC Connection Reconfiguration procedure?\n",
+  "timestamp": "2026-05-12T10:48:30.312797",
+  "retriever_agent": {
+    "plan": {
+      "query": "What might lead to an increase in failures for the RRC Connection Reconfiguration procedure?",
+      "key_concepts": [
+        "RRC Connection Reconfiguration",
+        "increased failures"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3001,
+    "top_scores": [
+      0.6945,
+      0.6051,
+      0.6134,
+      0.6308,
+      0.603
+    ],
+    "top_rerank_scores": [
+      8.7017,
+      6.9546,
+      6.6801,
+      5.7705,
+      4.7039
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "An increase in failures for the RRC Connection Reconfiguration procedure may be caused by UE non-response (T304 expiry) or radio link failures shortly after reconfigurations.",
+      "Misconfiguration of L3 RRC procedure supervision timers can lead to increased RRC Connection Reconfiguration failure rates, particularly when the system is under high load."
+    ],
+    "latency_ms": 3859
+  },
+  "answer_agent": {
+    "tokens": 1994,
+    "latency_ms": 6755
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, covering all relevant factors that can lead to increased failures in the RRC Connection Reconfiguration procedure. Each claim is supported by specific sections of the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3001,
+    "reasoning_ms": 3859,
+    "answer_ms": 6755,
+    "validation_ms": 3687,
+    "total_ms": 17305
+  }
+}

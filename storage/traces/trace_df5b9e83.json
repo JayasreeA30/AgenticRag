@@ -1,0 +1,68 @@
+{
+  "query_id": "df5b9e83",
+  "query": "How do the parameters for SCell management interact with VoLTE calls, particularly in terms of maintaining data services?\n",
+  "timestamp": "2026-05-12T11:26:28.671037",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the parameters for SCell management interact with VoLTE calls, particularly in terms of maintaining data services?",
+      "key_concepts": [
+        "SCell management",
+        "VoLTE calls",
+        "data services"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3347,
+    "top_scores": [
+      0.7483,
+      0.7084,
+      0.6904,
+      0.693,
+      0.6418
+    ],
+    "top_rerank_scores": [
+      5.6692,
+      4.3673,
+      4.123,
+      4.0945,
+      3.8651
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The primary parameters controlling SCell behavior during VoLTE calls include 'sCellHandlingAtVolteCall' for both FDD and TDD from Ericsson.",
+      "The effectiveness of SCell management during VoLTE calls can be affected by incorrect parameter settings, leading to issues such as SCells not being deactivated as expected."
+    ],
+    "latency_ms": 3688
+  },
+  "answer_agent": {
+    "tokens": 4173,
+    "latency_ms": 6550
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately conveys the interactions of SCell management parameters with VoLTE calls, as supported by the source context. All claims are well-supported with relevant details and examples, addressing the query effectively."
+  },
+  "latency": {
+    "retrieval_ms": 3347,
+    "reasoning_ms": 3688,
+    "answer_ms": 6550,
+    "validation_ms": 2558,
+    "total_ms": 22989
+  }
+}

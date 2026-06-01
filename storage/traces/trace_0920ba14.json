@@ -1,0 +1,68 @@
+{
+  "query_id": "0920ba14",
+  "query": "How can specific hardware issues contribute to high UL RSSI levels in a cellular network?\n",
+  "timestamp": "2026-05-12T03:12:57.356194",
+  "retriever_agent": {
+    "plan": {
+      "query": "How can specific hardware issues contribute to high UL RSSI levels in a cellular network?",
+      "key_concepts": [
+        "hardware issues",
+        "high UL RSSI levels",
+        "cellular network"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4205,
+    "top_scores": [
+      0.6892,
+      0.6926,
+      0.6562,
+      0.6292,
+      0.623
+    ],
+    "top_rerank_scores": [
+      4.7988,
+      4.0608,
+      3.2187,
+      3.1465,
+      2.9284
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "High UL RSSI can result from external interference caused by illegal or malfunctioning repeaters that introduce noise into the network.",
+      "High UL RSSI can lead to uplink radio link imbalance, causing call drops even when downlink signals are strong."
+    ],
+    "latency_ms": 4041
+  },
+  "answer_agent": {
+    "tokens": 3244,
+    "latency_ms": 5832
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately outlines the specific hardware issues contributing to high UL RSSI levels in a cellular network and is well-supported by the provided context. It addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 4205,
+    "reasoning_ms": 4041,
+    "answer_ms": 5832,
+    "validation_ms": 3099,
+    "total_ms": 17183
+  }
+}

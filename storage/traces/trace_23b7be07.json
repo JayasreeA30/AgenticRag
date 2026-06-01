@@ -1,0 +1,68 @@
+{
+  "query_id": "23b7be07",
+  "query": "How is media separated from signaling in VoLTE?",
+  "timestamp": "2026-05-11T15:47:02.138313",
+  "retriever_agent": {
+    "plan": {
+      "query": "How is media separated from signaling in VoLTE?",
+      "key_concepts": [
+        "media separation",
+        "signaling",
+        "VoLTE"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 6574,
+    "top_scores": [
+      0.5069,
+      0.491,
+      0.4753,
+      0.4787,
+      0.4848
+    ],
+    "top_rerank_scores": [
+      -1.7555,
+      -2.3225,
+      -2.4729,
+      -3.809,
+      -4.5818
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "In VoLTE, the IMS signaling is sent over the default bearer, while a new dedicated bearer is established for voice traffic.",
+      "Media flows are managed through the P-GW and IBCF, which ensures media separation from signaling during call establishment."
+    ],
+    "latency_ms": 2929
+  },
+  "answer_agent": {
+    "tokens": 1802,
+    "latency_ms": 4632
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes how media is separated from signaling in VoLTE, supported by the provided source contexts and addressing the query effectively."
+  },
+  "latency": {
+    "retrieval_ms": 6574,
+    "reasoning_ms": 2929,
+    "answer_ms": 4632,
+    "validation_ms": 2119,
+    "total_ms": 20843
+  }
+}

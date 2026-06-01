@@ -1,0 +1,66 @@
+{
+  "query_id": "78fe3c05",
+  "query": "What is the S1 application protocol, and which components does it connect?\n",
+  "timestamp": "2026-05-12T13:04:11.821218",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the S1 application protocol, and which components does it connect?",
+      "key_concepts": [
+        "S1 application protocol",
+        "components"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3322,
+    "top_scores": [
+      0.6202,
+      0.512,
+      0.5245,
+      0.5526,
+      0.5391
+    ],
+    "top_rerank_scores": [
+      7.1427,
+      4.4559,
+      3.2433,
+      -0.0952,
+      -0.2207
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "S1AP is the S1 application protocol that connects the EUTRAN and MME.",
+      "S1-MME is the control plane interface; S1-U is the user plane interface connecting EUTRAN to S-GW."
+    ],
+    "latency_ms": 3363
+  },
+  "answer_agent": {
+    "tokens": 1421,
+    "latency_ms": 5139
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the role and connections of the S1 application protocol as per the source context, covering the definition, involved components, and their interfaces comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3322,
+    "reasoning_ms": 3363,
+    "answer_ms": 5139,
+    "validation_ms": 2837,
+    "total_ms": 14663
+  }
+}

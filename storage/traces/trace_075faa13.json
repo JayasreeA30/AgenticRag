@@ -1,0 +1,67 @@
+{
+  "query_id": "075faa13",
+  "query": "What are some suggested strategies for managing RRC timer settings to improve network performance?\n",
+  "timestamp": "2026-05-12T09:13:01.851941",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are some suggested strategies for managing RRC timer settings to improve network performance?",
+      "key_concepts": [
+        "RRC timer settings",
+        "network performance",
+        "management strategies"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3105,
+    "top_scores": [
+      0.5055,
+      0.5322,
+      0.5669,
+      0.5127,
+      0.509
+    ],
+    "top_rerank_scores": [
+      4.4841,
+      4.2793,
+      3.9756,
+      3.9136,
+      2.5626
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Optimizing RLF supervision timers requires a data-driven approach to enhance VoLTE retainability.",
+      "L3 RRC procedure supervision timers must balance between being long enough for recovery and not masking persistent problems."
+    ],
+    "latency_ms": 4528
+  },
+  "answer_agent": {
+    "tokens": 3731,
+    "latency_ms": 6124
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, citing appropriate strategies for managing RRC timer settings without introducing unsupported claims. It thoroughly addresses the query and presents a comprehensive set of suggested strategies."
+  },
+  "latency": {
+    "retrieval_ms": 3105,
+    "reasoning_ms": 4528,
+    "answer_ms": 6124,
+    "validation_ms": 3183,
+    "total_ms": 16949
+  }
+}

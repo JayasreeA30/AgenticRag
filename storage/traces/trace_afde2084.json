@@ -1,0 +1,68 @@
+{
+  "query_id": "afde2084",
+  "query": "How does TTI Bundling enhance the probability of successful packet decoding?\n",
+  "timestamp": "2026-05-12T12:28:05.089045",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does TTI Bundling enhance the probability of successful packet decoding?",
+      "key_concepts": [
+        "TTI Bundling",
+        "packet decoding",
+        "successful transmission"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2715,
+    "top_scores": [
+      0.6647,
+      0.5861,
+      0.5732,
+      0.6197,
+      0.5731
+    ],
+    "top_rerank_scores": [
+      7.5801,
+      5.9726,
+      5.1643,
+      3.5356,
+      2.4134
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling allows the transmission of the same transport block in multiple TTIs to improve decoding chances.",
+      "The bundling of multiple TTIs enhances uplink robustness, enabling successful packet decoding even in poor radio conditions."
+    ],
+    "latency_ms": 3334
+  },
+  "answer_agent": {
+    "tokens": 1971,
+    "latency_ms": 5316
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately represents the mechanisms through which TTI Bundling enhances the probability of successful packet decoding, as supported by the source context. It addresses the query effectively and provides a complete explanation."
+  },
+  "latency": {
+    "retrieval_ms": 2715,
+    "reasoning_ms": 3334,
+    "answer_ms": 5316,
+    "validation_ms": 2628,
+    "total_ms": 13996
+  }
+}

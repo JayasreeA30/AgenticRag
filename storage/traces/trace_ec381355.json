@@ -1,0 +1,68 @@
+{
+  "query_id": "ec381355",
+  "query": "What is the purpose of utilizing ENUM in network communications?",
+  "timestamp": "2026-05-11T23:09:31.798284",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the purpose of utilizing ENUM in network communications?",
+      "key_concepts": [
+        "ENUM",
+        "network communications",
+        "utilization purpose"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 7941,
+    "top_scores": [
+      0.7242,
+      0.6641,
+      0.6283,
+      0.6251,
+      0.7072
+    ],
+    "top_rerank_scores": [
+      4.589,
+      4.3233,
+      4.1402,
+      3.5047,
+      3.4521
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "ENUM is an open standard to enable routing of IP IMS services using telephone numbers.",
+      "ENUM translates E.164 numbers to SIP-URI and IP addresses, facilitating call routing between peer IMS networks."
+    ],
+    "latency_ms": 3692
+  },
+  "answer_agent": {
+    "tokens": 1847,
+    "latency_ms": 6664
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the purpose and functions of ENUM as described in the source context, covering key aspects such as routing, interoperability, number resolution, and centralized management."
+  },
+  "latency": {
+    "retrieval_ms": 7941,
+    "reasoning_ms": 3692,
+    "answer_ms": 6664,
+    "validation_ms": 6752,
+    "total_ms": 25053
+  }
+}

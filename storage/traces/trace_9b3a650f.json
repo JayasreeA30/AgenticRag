@@ -1,0 +1,67 @@
+{
+  "query_id": "9b3a650f",
+  "query": "How does the process of Number Resolution utilize the E.164 standard and ENUM?\n",
+  "timestamp": "2026-05-12T02:22:40.121814",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the process of Number Resolution utilize the E.164 standard and ENUM?",
+      "key_concepts": [
+        "Number Resolution",
+        "E.164 standard",
+        "ENUM"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3989,
+    "top_scores": [
+      0.7099,
+      0.6956,
+      0.5204,
+      0.5601,
+      0.4415
+    ],
+    "top_rerank_scores": [
+      7.4593,
+      5.8084,
+      4.4816,
+      3.4702,
+      3.049
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Number Resolution involves converting an E.164 number into a routable address, taking into account Number Portability.",
+      "ENUM is a technology that facilitates the mapping of E.164 numbers to SIP-URI and IP addresses, enabling efficient number resolution."
+    ],
+    "latency_ms": 5679
+  },
+  "answer_agent": {
+    "tokens": 1827,
+    "latency_ms": 10314
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes how Number Resolution leverages the E.164 standard and ENUM, with all claims appropriately supported by the context. The answer addresses the query comprehensively and includes relevant details."
+  },
+  "latency": {
+    "retrieval_ms": 3989,
+    "reasoning_ms": 5679,
+    "answer_ms": 10314,
+    "validation_ms": 3233,
+    "total_ms": 23219
+  }
+}

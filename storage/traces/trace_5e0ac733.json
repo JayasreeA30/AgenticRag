@@ -1,0 +1,68 @@
+{
+  "query_id": "5e0ac733",
+  "query": "How does interconnecting two MNO's VoLTE deployments differ from an Intra-PMN deployment?\n",
+  "timestamp": "2026-05-12T00:36:25.412002",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does interconnecting two MNO's VoLTE deployments differ from an Intra-PMN deployment?",
+      "key_concepts": [
+        "interconnecting MNOs",
+        "VoLTE deployments",
+        "Intra-PMN deployment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3417,
+    "top_scores": [
+      0.6745,
+      0.5829,
+      0.6894,
+      0.5772,
+      0.5432
+    ],
+    "top_rerank_scores": [
+      3.8103,
+      3.3273,
+      3.131,
+      3.0275,
+      2.11
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "In a single MNO's VoLTE deployment, the initial implementations do not involve inter-operator capabilities, serving only its own subscribers.",
+      "Interconnecting different MNOs' VoLTE deployments involves establishing connections via a Network-to-Network Interface (NNI) while users remain registered in their respective home networks."
+    ],
+    "latency_ms": 4131
+  },
+  "answer_agent": {
+    "tokens": 1666,
+    "latency_ms": 4181
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the differences between interconnecting MNOs' VoLTE deployments and Intra-PMN deployments as supported by the source context. It details the scope, connection methods, and user registration accurately, ensuring comprehensive coverage of the topic."
+  },
+  "latency": {
+    "retrieval_ms": 3417,
+    "reasoning_ms": 4131,
+    "answer_ms": 4181,
+    "validation_ms": 2846,
+    "total_ms": 14579
+  }
+}

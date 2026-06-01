@@ -1,0 +1,68 @@
+{
+  "query_id": "1d167bc1",
+  "query": "How does the monitoring of KPIs contribute to understanding the effectiveness of both UL RSSI and SS-HARQ tuning?\n",
+  "timestamp": "2026-05-12T09:25:43.995943",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the monitoring of KPIs contribute to understanding the effectiveness of both UL RSSI and SS-HARQ tuning?",
+      "key_concepts": [
+        "KPI monitoring",
+        "UL RSSI",
+        "SS-HARQ tuning",
+        "effectiveness"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3474,
+    "top_scores": [
+      0.6246,
+      0.6935,
+      0.6784,
+      0.5714,
+      0.5597
+    ],
+    "top_rerank_scores": [
+      4.7314,
+      4.3625,
+      3.551,
+      2.049,
+      1.6266
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Monitoring KPIs is crucial for assessing the impact of UL RSSI and verifying the effectiveness of optimization actions.",
+      "Monitoring KPIs is essential to evaluate the impact of SS-HARQ tuning."
+    ],
+    "latency_ms": 3729
+  },
+  "answer_agent": {
+    "tokens": 1543,
+    "latency_ms": 5911
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information provided in the source context, addressing how KPI monitoring contributes to UL RSSI and SS-HARQ tuning effectiveness without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3474,
+    "reasoning_ms": 3729,
+    "answer_ms": 5911,
+    "validation_ms": 2905,
+    "total_ms": 16023
+  }
+}

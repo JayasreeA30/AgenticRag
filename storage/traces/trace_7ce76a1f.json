@@ -1,0 +1,70 @@
+{
+  "query_id": "7ce76a1f",
+  "query": "How do the IBCFs modify the SIP headers and manage media resources during the SIP INVITE process in a roaming scenario?\n",
+  "timestamp": "2026-05-12T01:51:55.377451",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the IBCFs modify the SIP headers and manage media resources during the SIP INVITE process in a roaming scenario?",
+      "key_concepts": [
+        "IBCFs",
+        "SIP headers",
+        "media resources",
+        "SIP INVITE",
+        "roaming scenario"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4172,
+    "top_scores": [
+      0.6883,
+      0.6962,
+      0.6139,
+      0.5606,
+      0.6079
+    ],
+    "top_rerank_scores": [
+      5.831,
+      5.6586,
+      5.4058,
+      4.0786,
+      3.9144
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The IBCF follows procedures in 3GPP TS 29.165 for call establishment and can modify SIP headers during the INVITE process.",
+      "The IBCF allocates media resources for the call through the TrGW over the Ix reference point."
+    ],
+    "latency_ms": 4256
+  },
+  "answer_agent": {
+    "tokens": 3813,
+    "latency_ms": 7580
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, where it details the IBCFs' role in modifying SIP headers and managing media resources during the SIP INVITE process in roaming. All claims are supported by the context, with appropriate sections cited."
+  },
+  "latency": {
+    "retrieval_ms": 4172,
+    "reasoning_ms": 4256,
+    "answer_ms": 7580,
+    "validation_ms": 3248,
+    "total_ms": 19259
+  }
+}

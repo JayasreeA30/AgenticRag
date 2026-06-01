@@ -1,0 +1,67 @@
+{
+  "query_id": "4afa5d31",
+  "query": "What is a recommended strategy for implementing uplink power control adjustments in a network?",
+  "timestamp": "2026-05-12T10:23:54.931866",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is a recommended strategy for implementing uplink power control adjustments in a network?",
+      "key_concepts": [
+        "uplink power control",
+        "adjustments",
+        "network strategy"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4007,
+    "top_scores": [
+      0.545,
+      0.5588,
+      0.571,
+      0.5996,
+      0.5781
+    ],
+    "top_rerank_scores": [
+      3.8015,
+      2.7278,
+      2.7229,
+      1.8013,
+      1.5294
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Best practices for uplink power control adjustments include enabling vendor-specific differentiation.",
+      "Modification of parameters related to UL power control formula is crucial for optimizing uplink power control."
+    ],
+    "latency_ms": 2085
+  },
+  "answer_agent": {
+    "tokens": 3019,
+    "latency_ms": 5424
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer is well-supported by the context, addressing the query effectively with detailed strategies for uplink power control adjustments in a network. It accurately reflects the recommended practices outlined in the source material."
+  },
+  "latency": {
+    "retrieval_ms": 4007,
+    "reasoning_ms": 2085,
+    "answer_ms": 5424,
+    "validation_ms": 1608,
+    "total_ms": 13132
+  }
+}

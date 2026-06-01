@@ -1,0 +1,68 @@
+{
+  "query_id": "8bd082a1",
+  "query": "How do monitoring KPIs and underlying counters facilitate the diagnosis of uplink performance issues?\n",
+  "timestamp": "2026-05-12T12:11:50.771543",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do monitoring KPIs and underlying counters facilitate the diagnosis of uplink performance issues?",
+      "key_concepts": [
+        "monitoring KPIs",
+        "underlying counters",
+        "diagnosis",
+        "uplink performance issues"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3235,
+    "top_scores": [
+      0.7314,
+      0.6249,
+      0.6451,
+      0.5994,
+      0.5746
+    ],
+    "top_rerank_scores": [
+      5.5765,
+      3.8929,
+      3.7545,
+      0.8671,
+      0.0794
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Monitoring KPIs is essential for diagnosing uplink performance issues related to high UL RSSI and for verifying optimization actions.",
+      "A combination of user-perceived symptoms, network performance statistics (KPIs counters), and configuration audits is vital to detect uplink performance issues."
+    ],
+    "latency_ms": 3492
+  },
+  "answer_agent": {
+    "tokens": 1775,
+    "latency_ms": 6452
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects claims and information supported by the source context, addressing the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3235,
+    "reasoning_ms": 3492,
+    "answer_ms": 6452,
+    "validation_ms": 2866,
+    "total_ms": 16061
+  }
+}

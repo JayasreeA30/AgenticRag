@@ -1,0 +1,68 @@
+{
+  "query_id": "f97e59d8",
+  "query": "How do Ericsson systems utilize DRX profiles to manage DRX for QCI 1?\n",
+  "timestamp": "2026-05-12T09:10:51.091465",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do Ericsson systems utilize DRX profiles to manage DRX for QCI 1?",
+      "key_concepts": [
+        "Ericsson systems",
+        "DRX profiles",
+        "manage DRX",
+        "QCI 1"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3203,
+    "top_scores": [
+      0.7963,
+      0.7874,
+      0.6576,
+      0.5666,
+      0.5658
+    ],
+    "top_rerank_scores": [
+      8.1286,
+      8.0389,
+      5.8776,
+      5.1609,
+      4.6864
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Ericsson systems use DRX profiles tailored per QCI, allowing configuration to disable DRX if needed.",
+      "The ability to disable DRX for QCI 1 is a key configuration aspect, enabling QCI-based DRX profiling in Ericsson's architecture."
+    ],
+    "latency_ms": 3689
+  },
+  "answer_agent": {
+    "tokens": 3076,
+    "latency_ms": 4803
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided and addresses the query about how Ericsson systems utilize DRX profiles for QCI 1."
+  },
+  "latency": {
+    "retrieval_ms": 3203,
+    "reasoning_ms": 3689,
+    "answer_ms": 4803,
+    "validation_ms": 2981,
+    "total_ms": 14679
+  }
+}

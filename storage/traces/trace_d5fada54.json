@@ -1,0 +1,68 @@
+{
+  "query_id": "d5fada54",
+  "query": "How do LTE-Uu and S1AP facilitate communication in a mobile network?\n",
+  "timestamp": "2026-05-12T00:04:26.903775",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do LTE-Uu and S1AP facilitate communication in a mobile network?",
+      "key_concepts": [
+        "LTE-Uu",
+        "S1AP",
+        "communication",
+        "mobile network"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3649,
+    "top_scores": [
+      0.4753,
+      0.4881,
+      0.5419,
+      0.5765,
+      0.4968
+    ],
+    "top_rerank_scores": [
+      0.6534,
+      -0.4623,
+      -0.8742,
+      -1.3056,
+      -2.4098
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "LTE-Uu is the radio interface between the eNodeB and the User Equipment, essential for mobile communication.",
+      "S1AP is the application protocol that facilitates communication between the EUTRAN and MME in the mobile network."
+    ],
+    "latency_ms": 3805
+  },
+  "answer_agent": {
+    "tokens": 2428,
+    "latency_ms": 5768
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the roles of LTE-Uu and S1AP in a mobile network, supported by the source context without any unsupported claims. It effectively addresses the query and provides a comprehensive overview."
+  },
+  "latency": {
+    "retrieval_ms": 3649,
+    "reasoning_ms": 3805,
+    "answer_ms": 5768,
+    "validation_ms": 3012,
+    "total_ms": 16237
+  }
+}

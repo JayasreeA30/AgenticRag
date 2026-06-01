@@ -1,0 +1,70 @@
+{
+  "query_id": "16111191",
+  "query": "How do the roles of MSISDN and the Maximum Transmission Unit (MTU) relate to the functionality of telecommunications as described in the data?\n",
+  "timestamp": "2026-05-11T23:57:48.665323",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the roles of MSISDN and the Maximum Transmission Unit (MTU) relate to the functionality of telecommunications as described in the data?",
+      "key_concepts": [
+        "MSISDN",
+        "Maximum Transmission Unit",
+        "MTU",
+        "telecommunications",
+        "functionality"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3693,
+    "top_scores": [
+      0.5084,
+      0.4399,
+      0.4842,
+      0.4485,
+      0.4549
+    ],
+    "top_rerank_scores": [
+      -6.1142,
+      -7.0182,
+      -7.0952,
+      -7.2474,
+      -8.5294
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "MSISDN is represented as a Tel-URI and is involved in SIP communication parameters.",
+      "MTU is discussed in the context of S1 interface issues affecting user equipment context retrieval."
+    ],
+    "latency_ms": 3640
+  },
+  "answer_agent": {
+    "tokens": 2011,
+    "latency_ms": 6562
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately describes the roles of MSISDN and MTU in the context of VoLTE, and all claims are well-supported by the provided context."
+  },
+  "latency": {
+    "retrieval_ms": 3693,
+    "reasoning_ms": 3640,
+    "answer_ms": 6562,
+    "validation_ms": 2734,
+    "total_ms": 16634
+  }
+}

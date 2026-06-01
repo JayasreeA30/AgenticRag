@@ -1,0 +1,70 @@
+{
+  "query_id": "9a497f88",
+  "query": "How does setting the upper and lower MCS limits for VoLTE affect uplink performance, and what are the recommended adjustments?\n",
+  "timestamp": "2026-05-12T12:04:48.738585",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does setting the upper and lower MCS limits for VoLTE affect uplink performance, and what are the recommended adjustments?",
+      "key_concepts": [
+        "upper MCS limits",
+        "lower MCS limits",
+        "VoLTE",
+        "uplink performance",
+        "recommended adjustments"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4198,
+    "top_scores": [
+      0.6456,
+      0.7537,
+      0.7278,
+      0.6598,
+      0.651
+    ],
+    "top_rerank_scores": [
+      5.4386,
+      4.4379,
+      2.9642,
+      2.1581,
+      1.7137
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Robust Uplink Link Adaptation significantly affects VoLTE retainability by constraining the MCS range, improving transmission reliability.",
+      "Using lower MCS values for VoLTE can reduce uplink cell capacity, limiting the number of concurrent VoLTE users."
+    ],
+    "latency_ms": 3974
+  },
+  "answer_agent": {
+    "tokens": 3857,
+    "latency_ms": 8228
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, making no unsupported claims. It thoroughly discusses the effects on uplink performance and suggests recommended adjustments, aligning well with the source material."
+  },
+  "latency": {
+    "retrieval_ms": 4198,
+    "reasoning_ms": 3974,
+    "answer_ms": 8228,
+    "validation_ms": 3175,
+    "total_ms": 19579
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "a9af8932",
+  "query": "How does interworking between IMS and CS network happen?",
+  "timestamp": "2026-05-11T18:04:31.577449",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does interworking between IMS and CS network happen?",
+      "key_concepts": [
+        "interworking",
+        "IMS",
+        "CS network"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3316,
+    "top_scores": [
+      0.5407,
+      0.5935,
+      0.5453,
+      0.5058,
+      0.5438
+    ],
+    "top_rerank_scores": [
+      5.7941,
+      4.4167,
+      4.0829,
+      3.7106,
+      2.3508
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 explains that interworking of VoLTE services within IMS and CS voice calls follows 3GPP specifications.",
+      "Chunk 2 details the role of the MGCF IMS-MGW in controlling the media plane interworking with CS networks, including the use of BICC ISUP SIP-I."
+    ],
+    "latency_ms": 2739
+  },
+  "answer_agent": {
+    "tokens": 1765,
+    "latency_ms": 4739
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the interworking between IMS and CS networks according to the provided context, referencing relevant 3GPP specifications and detailing the roles of MGCF and IMS-MGW appropriately."
+  },
+  "latency": {
+    "retrieval_ms": 3316,
+    "reasoning_ms": 2739,
+    "answer_ms": 4739,
+    "validation_ms": 2145,
+    "total_ms": 17111
+  }
+}

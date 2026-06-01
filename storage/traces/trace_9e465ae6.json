@@ -1,0 +1,68 @@
+{
+  "query_id": "9e465ae6",
+  "query": "What is the role of the ttiBundlingSwitchThres parameter in the context of TTI Bundling feature activation?\n",
+  "timestamp": "2026-05-12T09:01:23.326668",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of the ttiBundlingSwitchThres parameter in the context of TTI Bundling feature activation?",
+      "key_concepts": [
+        "ttiBundlingSwitchThres",
+        "TTI Bundling",
+        "feature activation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4431,
+    "top_scores": [
+      0.6659,
+      0.7512,
+      0.671,
+      0.7085,
+      0.6236
+    ],
+    "top_rerank_scores": [
+      5.2673,
+      4.7278,
+      4.4227,
+      2.662,
+      2.4836
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The ttiBundlingSwitchThres parameter defines the uplink SINR threshold that triggers the activation of TTI Bundling for a UE, preventing rapid activation and deactivation.",
+      "The ttiBundlingSwitchThres is crucial to avoid ping-pong effects and ensure that TTI Bundling operates effectively under varying radio conditions."
+    ],
+    "latency_ms": 3233
+  },
+  "answer_agent": {
+    "tokens": 2216,
+    "latency_ms": 6560
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately explains the role of the ttiBundlingSwitchThres parameter supported by the source context, covering its definition, purpose, impact of threshold settings, and its role in avoiding ping-pong effects. The generated answer is complete in addressing the query."
+  },
+  "latency": {
+    "retrieval_ms": 4431,
+    "reasoning_ms": 3233,
+    "answer_ms": 6560,
+    "validation_ms": 2053,
+    "total_ms": 16281
+  }
+}

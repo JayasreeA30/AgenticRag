@@ -1,0 +1,68 @@
+{
+  "query_id": "97857993",
+  "query": "\n",
+  "timestamp": "2026-05-12T10:57:03.406554",
+  "retriever_agent": {
+    "plan": {
+      "query": "Available collections: [\"volte_service_description_and_implementation_guidelines_1\", \"volte_retainability_for_rag_v3_1_1\"]",
+      "key_concepts": [
+        "VoLTE service",
+        "implementation guidelines",
+        "retainability"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3841,
+    "top_scores": [
+      0.1562,
+      0.1653,
+      0.1546,
+      0.1578,
+      0.1713
+    ],
+    "top_rerank_scores": [
+      -1.0383,
+      -1.1529,
+      -1.9812,
+      -2.113,
+      -2.5651
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 discusses SIP Notify related to VoLTE services.",
+      "Chunk 2 describes the 200 OK (INVITE) message within VoLTE communications."
+    ],
+    "latency_ms": 2957
+  },
+  "answer_agent": {
+    "tokens": 984,
+    "latency_ms": 4500
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, providing correct claims supported by the cited sections. It thoroughly addresses the query regarding VoLTE SIP messaging components."
+  },
+  "latency": {
+    "retrieval_ms": 3841,
+    "reasoning_ms": 2957,
+    "answer_ms": 4500,
+    "validation_ms": 5219,
+    "total_ms": 16522
+  }
+}

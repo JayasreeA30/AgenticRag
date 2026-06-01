@@ -1,0 +1,70 @@
+{
+  "query_id": "e2c3f52a",
+  "query": "Explain how VoLTE can maintain consistency of supplementary service settings between CS and IMS networks.\n",
+  "timestamp": "2026-05-12T02:07:19.935100",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain how VoLTE can maintain consistency of supplementary service settings between CS and IMS networks.",
+      "key_concepts": [
+        "VoLTE",
+        "consistency",
+        "supplementary service settings",
+        "CS network",
+        "IMS network"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4770,
+    "top_scores": [
+      0.7226,
+      0.5896,
+      0.5802,
+      0.5791,
+      0.6072
+    ],
+    "top_rerank_scores": [
+      6.4918,
+      2.6943,
+      -1.5396,
+      -1.725,
+      -1.9689
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "3GPP standardizes principles for centralization and continuity of services in IMS to provide consistency for end users across access technologies.",
+      "The VoLTE UE must perform LTE Attach followed by IMS registration to ensure availability for VoLTE services."
+    ],
+    "latency_ms": 2764
+  },
+  "answer_agent": {
+    "tokens": 2063,
+    "latency_ms": 3272
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the mechanisms for maintaining consistency of supplementary service settings between CS and IMS networks as described in the source context."
+  },
+  "latency": {
+    "retrieval_ms": 4770,
+    "reasoning_ms": 2764,
+    "answer_ms": 3272,
+    "validation_ms": 1946,
+    "total_ms": 12757
+  }
+}

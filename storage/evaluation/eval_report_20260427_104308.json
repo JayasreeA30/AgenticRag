@@ -1,0 +1,153 @@
+{
+  "timestamp": "20260427_104308",
+  "model": "gpt-4o-mini-2-Intern",
+  "top_k": 5,
+  "total_questions": 5,
+  "avg_faithfulness": 9.8,
+  "avg_relevance": 10.0,
+  "avg_completeness": 9.0,
+  "avg_overall": 9.6,
+  "avg_retrieval_score": 0.6697,
+  "results": [
+    {
+      "question": "What is VoLTE retainability?",
+      "expected_answer": "VoLTE retainability measures the percentage of VoLTE calls that, once successfully connected, are completed normally by users hanging up as opposed to being dropped due to network issues.",
+      "generated_answer": "VoLTE retainability refers to the ability of VoLTE services to maintain a stable connection during calls, particularly in the face of network changes such as handovers or re-establishments. It involves ensuring that call drops are minimized and that the service remains reliable. This concept is discussed in sections 5.5.2.3, 5.12.1.5, and 5.11, which address the importance of proper configuration, optimization strategies, and identification of root causes related to VoLTE retainability issues.",
+      "sources": [
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.13 Recommended Fixes (Solutions)",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.5.2.3. ttiBundlingHyst (or ulQualHystTtiBundling):",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.12.1.5. Review ttiBundlingAfterHO and ttiBundlingAfterReest:",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.11. Probable Root Causes and Confirmation Methods",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.9. Possible Issues Related to TTI Bundling"
+      ],
+      "retrieval_scores": [
+        0.7058,
+        0.6558,
+        0.6489,
+        0.6417,
+        0.627
+      ],
+      "avg_retrieval_score": 0.6558,
+      "chunks_retrieved": 5,
+      "faithfulness": 9,
+      "relevance": 10,
+      "completeness": 8,
+      "overall": 9.0,
+      "faithfulness_reason": "The answer accurately describes VoLTE retainability and references relevant sections, though it does not explicitly mention the percentage measure of call completion.",
+      "relevance_reason": "The answer directly addresses the question about VoLTE retainability.",
+      "completeness_reason": "The answer covers key aspects of VoLTE retainability but could include more detail on specific metrics or examples of issues."
+    },
+    {
+      "question": "What is QCI 1 and why is it important for VoLTE?",
+      "expected_answer": "QCI 1 is the QoS Class Identifier for conversational voice in LTE networks. It is the bearer used for VoLTE calls and is critical for measuring retainability.",
+      "generated_answer": "QCI 1 (QoS Class Identifier 1) is specifically defined for conversational voice in LTE and 5G networks, ensuring low delay and a guaranteed bit rate, which are essential for high-quality voice calls. It is crucial for VoLTE because it directly impacts the retainability of voice calls, measuring the percentage of successfully completed VoLTE calls versus those that are dropped. A high retainability percentage is vital for customer satisfaction, making QCI 1 a key focus for optimizing VoLTE performance. \n\nThis information is derived from section [2] \"VoLTE Retainability: The Basics.\"",
+      "sources": [
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.12.2.3. QCI-Specific TTI Bundling Configuration:",
+        "VOLTE Retainability - for RAG - V3 1 1 | 1. VoLTE Retainability: The Basics",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.14.1.2. E-RAB Retainability for QCI1:",
+        "VOLTE Retainability - for RAG - V3 1 1 | 8.6.2 Ericsson",
+        "VOLTE Retainability - for RAG - V3 1 1 | 12.12.1 Ericsson"
+      ],
+      "retrieval_scores": [
+        0.6413,
+        0.6409,
+        0.6036,
+        0.5844,
+        0.5757
+      ],
+      "avg_retrieval_score": 0.6092,
+      "chunks_retrieved": 5,
+      "faithfulness": 10,
+      "relevance": 10,
+      "completeness": 9,
+      "overall": 9.7,
+      "faithfulness_reason": "All claims in the answer are supported by the context provided, particularly from section [2].",
+      "relevance_reason": "The answer directly addresses the question about QCI 1 and its importance for VoLTE.",
+      "completeness_reason": "The answer covers the key points about QCI 1 and its role in VoLTE retainability, but could briefly mention TTI Bundling for a more comprehensive view."
+    },
+    {
+      "question": "What causes abnormal E-RAB releases in VoLTE?",
+      "expected_answer": "Abnormal E-RAB releases can be caused by radio link failures, handover failures, UE context loss, or network congestion.",
+      "generated_answer": "Abnormal E-RAB releases in VoLTE can be caused by several factors, including:\n\n1. **eNodeB Initiated Releases**: Abnormal releases initiated by the eNodeB (pmErabRelAbnormalEnbQci1).\n2. **MME Initiated Releases**: Abnormal releases initiated by the MME (pmErabRelAbnormalMmeQci1).\n3. **UE Lost**: Abnormal releases due to the UE being lost (pmErabRelAbnormalEnbActUeLostQci1).\n4. **E-UTRAN Generated Reasons**: Abnormal releases due to E-UTRAN generated reasons (pmFlexErabRelMMEActEutraQCI1).\n\nThis information is derived from sections [3] and [5].",
+      "sources": [
+        "VOLTE Retainability - for RAG - V3 1 1 | 14.8.1 Increased VoLTE Call Drop Rate",
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.11 Probable Root Causes and Confirmation Methods",
+        "VOLTE Retainability - for RAG - V3 1 1 | 15.15.1. Ericsson",
+        "VOLTE Retainability - for RAG - V3 1 1 | 10.15.1 Ericsson",
+        "VOLTE Retainability - for RAG - V3 1 1 | 12.15.1 Ericsson"
+      ],
+      "retrieval_scores": [
+        0.6617,
+        0.5832,
+        0.5765,
+        0.5622,
+        0.5596
+      ],
+      "avg_retrieval_score": 0.5886,
+      "chunks_retrieved": 5,
+      "faithfulness": 10,
+      "relevance": 10,
+      "completeness": 10,
+      "overall": 10.0,
+      "faithfulness_reason": "All claims in the answer are directly supported by the retrieved context.",
+      "relevance_reason": "The answer directly addresses the question about the causes of abnormal E-RAB releases in VoLTE.",
+      "completeness_reason": "The answer covers all key points mentioned in the context regarding the causes of abnormal E-RAB releases."
+    },
+    {
+      "question": "What is TTI bundling and how does it affect VoLTE?",
+      "expected_answer": "TTI bundling is a feature that combines multiple Transmission Time Intervals to improve uplink coverage for VoLTE calls in poor signal conditions.",
+      "generated_answer": "TTI bundling is a feature in VoLTE systems that enhances the network's capability to sustain active VoLTE calls without unexpected interruptions. It plays a significant role in improving VoLTE retainability, which refers to the network's ability to maintain an active VoLTE call without abnormal termination. This information is derived from section 5.3, \"Impact of TTI Bundling on VoLTE Retainability.\"",
+      "sources": [
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.16. Best Practices",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.3. Impact of TTI Bundling on VoLTE Retainability",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.9. Possible Issues Related to TTI Bundling",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.6. Key Features Interacting with TTI Bundling",
+        "VOLTE Retainability - for RAG - V3 1 1 | 5.12.2.3. QCI-Specific TTI Bundling Configuration:"
+      ],
+      "retrieval_scores": [
+        0.7802,
+        0.7657,
+        0.7648,
+        0.7466,
+        0.7219
+      ],
+      "avg_retrieval_score": 0.7558,
+      "chunks_retrieved": 5,
+      "faithfulness": 10,
+      "relevance": 10,
+      "completeness": 8,
+      "overall": 9.3,
+      "faithfulness_reason": "The answer accurately reflects the context regarding TTI bundling's role in VoLTE retainability without introducing any unsupported claims.",
+      "relevance_reason": "The answer directly addresses the question about TTI bundling and its effect on VoLTE.",
+      "completeness_reason": "While the answer covers the main point about TTI bundling's impact on VoLTE retainability, it does not mention the interaction with other RAN features or specific configurations that could provide a more comprehensive understanding."
+    },
+    {
+      "question": "What is the recommended fix for VoLTE retainability issues related to RRC re-establishment?",
+      "expected_answer": "The recommended fix involves configuring RRC re-establishment parameters to handle multi-target scenarios and prevent unnecessary call drops.",
+      "generated_answer": "The recommended fix for VoLTE retainability issues related to RRC re-establishment is to ensure that the parameters linked to Multi-Target RRC Connection Re-establishment (MT-RRE), such as LNCEL and actRrcReEst, are correctly configured and enabled. This includes checking that actMultiTargetRrcReEst is active. \n\nThis information comes from section [3] \"7.10.2.2 Verify Parameter Settings.\"",
+      "sources": [
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.17 Best Practices",
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.12 Optimization Strategies",
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.10.2.2 Verify Parameter Settings:",
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.11 Probable Root Causes and Confirmation Methods",
+        "VOLTE Retainability - for RAG - V3 1 1 | 7.6 Key Features for MT-RRE"
+      ],
+      "retrieval_scores": [
+        0.7856,
+        0.7721,
+        0.7135,
+        0.7134,
+        0.7097
+      ],
+      "avg_retrieval_score": 0.7389,
+      "chunks_retrieved": 5,
+      "faithfulness": 10,
+      "relevance": 10,
+      "completeness": 10,
+      "overall": 10.0,
+      "faithfulness_reason": "The answer accurately reflects the context regarding the configuration of parameters for MT-RRE.",
+      "relevance_reason": "The answer directly addresses the question about the recommended fix for VoLTE retainability issues.",
+      "completeness_reason": "The answer covers all key points related to the necessary parameter settings for resolving the issue."
+    }
+  ]
+}

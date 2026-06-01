@@ -1,0 +1,74 @@
+{
+  "query_id": "0f87fec2",
+  "timestamp": "2026-04-29T17:48:02.912132",
+  "query": "What is VoLTE retainability?",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is VoLTE retainability?",
+      "key_concepts": [
+        "VoLTE",
+        "retainability"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 3587,
+    "top_scores": [
+      0.7058,
+      0.6558,
+      0.6489,
+      0.6417,
+      0.627
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      8,
+      10,
+      6
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE Retainability measures the percentage of VoLTE calls that are completed normally without being dropped.",
+      "TTI Bundling enhances VoLTE retainability by maintaining active calls without abnormal termination."
+    ],
+    "reasoning": "Chunks 8 and 10 provide definitions and explanations relevant to VoLTE retainability, while chunk 6 discusses optimization strategies specifically aimed at improving retainability.",
+    "latency_ms": 2248
+  },
+  "answer_agent": {
+    "answer_preview": "VoLTE retainability refers to the ability to successfully complete VoLTE calls without them being dropped, quantified as the percentage of calls that are completed normally. Key aspects influencing Vo",
+    "tokens": 0,
+    "latency_ms": 3274,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.13 Recommended Fixes (Solutions)",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.5.2.3. ttiBundlingHyst (or ulQualHystTtiBundling):",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.12.1.5. Review ttiBundlingAfterHO and ttiBundlingAfterReest:",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.11. Probable Root Causes and Confirmation Methods",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.9. Possible Issues Related to TTI Bundling"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately describes VoLTE retainability, referencing relevant aspects and sources. Minor improvements could further enhance the completeness of explanations.",
+    "latency_ms": 2138
+  },
+  "latency": {
+    "retrieval_ms": 3587,
+    "reasoning_ms": 2248,
+    "llm_ms": 3274,
+    "validation_ms": 2138,
+    "total_ms": 14544
+  },
+  "verdict": "PASS",
+  "total_ms": 14544
+}

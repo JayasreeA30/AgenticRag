@@ -1,0 +1,67 @@
+{
+  "query_id": "f0cdf13b",
+  "query": "What are some potential issues that can arise when DRX is enabled for VoLTE?\n",
+  "timestamp": "2026-05-12T08:38:07.440569",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are some potential issues that can arise when DRX is enabled for VoLTE?",
+      "key_concepts": [
+        "DRX",
+        "VoLTE",
+        "potential issues"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4759,
+    "top_scores": [
+      0.6488,
+      0.6595,
+      0.6632,
+      0.7027,
+      0.7112
+    ],
+    "top_rerank_scores": [
+      7.4376,
+      6.3045,
+      5.416,
+      4.4181,
+      3.8552
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "ICDRX can lead to missed downlink scheduling grants due to the UE being in a sleep cycle.",
+      "Enabled DRX can cause increased call drop rates, one-way audio, and audio muting during VoLTE calls."
+    ],
+    "latency_ms": 3604
+  },
+  "answer_agent": {
+    "tokens": 2969,
+    "latency_ms": 4708
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the issues associated with enabling DRX for VoLTE, directly supported by the context provided. It addresses the query thoroughly and includes relevant details for each claim."
+  },
+  "latency": {
+    "retrieval_ms": 4759,
+    "reasoning_ms": 3604,
+    "answer_ms": 4708,
+    "validation_ms": 2465,
+    "total_ms": 22303
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "666e540c",
+  "query": "What type of proxy is the I-CSCF described as, and what is its role during the INVITE transaction?\n",
+  "timestamp": "2026-05-12T00:38:40.970737",
+  "retriever_agent": {
+    "plan": {
+      "query": "What type of proxy is the I-CSCF described as, and what is its role during the INVITE transaction?",
+      "key_concepts": [
+        "I-CSCF",
+        "proxy type",
+        "INVITE transaction",
+        "role"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3473,
+    "top_scores": [
+      0.5651,
+      0.561,
+      0.5928,
+      0.6079,
+      0.5341
+    ],
+    "top_rerank_scores": [
+      5.215,
+      2.2409,
+      1.1912,
+      0.6542,
+      -0.512
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The I-CSCF is the contact point within an operator's network for all connections destined to a user of that network.",
+      "During the INVITE transaction, the I-CSCF interrogates the HSS to determine which suitable S-CSCF to route the request."
+    ],
+    "latency_ms": 3058
+  },
+  "answer_agent": {
+    "tokens": 1511,
+    "latency_ms": 3924
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately describes the I-CSCF as a stateful proxy and its roles during the INVITE transaction, supported by the provided context."
+  },
+  "latency": {
+    "retrieval_ms": 3473,
+    "reasoning_ms": 3058,
+    "answer_ms": 3924,
+    "validation_ms": 3194,
+    "total_ms": 13651
+  }
+}

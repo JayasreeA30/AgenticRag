@@ -1,0 +1,67 @@
+{
+  "query_id": "7d6c98ba",
+  "query": "What are the aspects defined for VoLTE deployment within a single MNO's domain?\n",
+  "timestamp": "2026-05-12T00:34:03.687640",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the aspects defined for VoLTE deployment within a single MNO's domain?",
+      "key_concepts": [
+        "VoLTE deployment",
+        "MNO domain",
+        "aspects"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3203,
+    "top_scores": [
+      0.7492,
+      0.7025,
+      0.5474,
+      0.5653,
+      0.5869
+    ],
+    "top_rerank_scores": [
+      7.1286,
+      6.1654,
+      -3.225,
+      -4.6901,
+      -4.8373
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The VoLTE architecture and functional nodes are defined specifically for deployment within a single MNO's domain.",
+      "Initial VoLTE deployments are expected to be self-contained, serving only the MNO's own subscribers without interconnect or roaming capabilities."
+    ],
+    "latency_ms": 3816
+  },
+  "answer_agent": {
+    "tokens": 2523,
+    "latency_ms": 5022
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the aspects of VoLTE deployment as defined in the source context, with all claims supported and relevant to the query."
+  },
+  "latency": {
+    "retrieval_ms": 3203,
+    "reasoning_ms": 3816,
+    "answer_ms": 5022,
+    "validation_ms": 2765,
+    "total_ms": 14809
+  }
+}

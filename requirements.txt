@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# VoLTE RAG Pipeline — Complete Requirements
+# Python 3.14 (Windows) compatible
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Document loading & cleaning ───────────────────────────────────────────────
+pdfplumber                              # cleaner.py — PDF text + table bbox extraction
+python-docx                             # cleaner.py — DOCX paragraph extraction
+python-multipart                        # upload_routes.py — multipart form uploads
+
+# ── Chunking ──────────────────────────────────────────────────────────────────
+tiktoken                                # chunker.py — accurate token counting
+                                        # (optional — falls back to word estimate)
+
+# ── Embeddings & Vector DB ───────────────────────────────────────────────────
+sentence-transformers                   # embedder.py, retriever.py, app.py
+                                        #   all-MiniLM-L6-v2 (embedding)
+                                        #   ms-marco-MiniLM-L-6-v2 (re-ranking)
+chromadb                                # embedder.py, retriever.py — local vector DB
+
+# ── Azure LLM & Auth ─────────────────────────────────────────────────────────
+openai                                  # all LLM scripts — AzureOpenAI client
+httpx                                   # all LLM scripts — SSL bypass for Ericsson cert
+azure-identity                          # all LLM scripts — AzureCliCredential
+
+# ── Multi-agent framework ─────────────────────────────────────────────────────
+autogen-agentchat                       # workflow.py — Microsoft AutoGen agents
+autogen-ext[openai]                     # workflow.py — AutoGen Azure OpenAI client
+
+# ── Web UI ────────────────────────────────────────────────────────────────────
+streamlit                               # app.py — Streamlit chat interface
+
+# ── Observability (Phoenix tracing) ──────────────────────────────────────────
+arize-phoenix-otel                      # phoenix_setup.py — Phoenix OTEL tracing
+opentelemetry-sdk                       # phoenix_setup.py — OTEL core SDK
+opentelemetry-exporter-otlp-proto-http  # phoenix_setup.py — send spans to Phoenix
+openinference-instrumentation           # phoenix_setup.py — OpenInference conventions
+                                        #   (required by arize-phoenix-otel internally)
+
+# ── API server (optional) ─────────────────────────────────────────────────────
+fastapi                                 # upload_routes.py — REST API for file uploads
+uvicorn                                 # app/main.py — ASGI server for FastAPI
+
+# ─────────────────────────────────────────────────────────────────────────────
+# NOT included here — Phoenix UI server requires Python 3.12
+# Use requirements_phoenix.txt in a separate venv:
+#   py -3.12 -m venv phoenix_venv
+#   phoenix_venv\Scripts\activate
+#   pip install -r requirements_phoenix.txt
+# ─────────────────────────────────────────────────────────────────────────────

@@ -1,0 +1,70 @@
+{
+  "query_id": "076fc601",
+  "query": "In what ways did the updates from version 1.0 to version 1.1 address VoLTE service guidelines, and what roles do the approval authority and editor company play?\n",
+  "timestamp": "2026-05-12T13:03:13.909996",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways did the updates from version 1.0 to version 1.1 address VoLTE service guidelines, and what roles do the approval authority and editor company play?",
+      "key_concepts": [
+        "VoLTE updates",
+        "version 1.0 to 1.1",
+        "service guidelines",
+        "approval authority",
+        "editor company"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2899,
+    "top_scores": [
+      0.5772,
+      0.5289,
+      0.6023,
+      0.5291,
+      0.5614
+    ],
+    "top_rerank_scores": [
+      -0.8899,
+      -4.0499,
+      -8.5397,
+      -8.5397,
+      -8.8557
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Version 1.1 of the VoLTE Service Description and Implementation Guidelines includes updates that clarify the service guidelines.",
+      "The guidelines are based on 3GPP specifications, indicating a relationship with regulatory standards."
+    ],
+    "latency_ms": 4327
+  },
+  "answer_agent": {
+    "tokens": 1246,
+    "latency_ms": 4539
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, addressing the query regarding updates from version 1.0 to version 1.1 and the roles of the approval authority and editor company effectively."
+  },
+  "latency": {
+    "retrieval_ms": 2899,
+    "reasoning_ms": 4327,
+    "answer_ms": 4539,
+    "validation_ms": 2834,
+    "total_ms": 14602
+  }
+}

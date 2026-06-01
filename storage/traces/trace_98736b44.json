@@ -1,0 +1,68 @@
+{
+  "query_id": "98736b44",
+  "query": "In what ways does SS-HARQ contribute to the retainability of VoLTE calls in challenging radio conditions?\n",
+  "timestamp": "2026-05-12T11:50:58.605749",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways does SS-HARQ contribute to the retainability of VoLTE calls in challenging radio conditions?",
+      "key_concepts": [
+        "SS-HARQ",
+        "retainability",
+        "VoLTE calls",
+        "challenging radio conditions"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3504,
+    "top_scores": [
+      0.7587,
+      0.7116,
+      0.6521,
+      0.7869,
+      0.7685
+    ],
+    "top_rerank_scores": [
+      7.0632,
+      6.068,
+      5.8567,
+      5.7566,
+      5.3192
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "SS-HARQ activation significantly reduces the probability of VoLTE call drops caused by Radio Link Failures (RLF).",
+      "Improper tuning of SS-HARQ can lead to increased call drops and reduced VoLTE retainability."
+    ],
+    "latency_ms": 3957
+  },
+  "answer_agent": {
+    "tokens": 3485,
+    "latency_ms": 8497
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the claims and mechanisms described in the source context regarding SS-HARQ's contribution to VoLTE retainability. All key points are well-supported, addressing the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3504,
+    "reasoning_ms": 3957,
+    "answer_ms": 8497,
+    "validation_ms": 2867,
+    "total_ms": 18829
+  }
+}

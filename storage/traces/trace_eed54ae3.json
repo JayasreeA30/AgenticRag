@@ -1,0 +1,70 @@
+{
+  "query_id": "eed54ae3",
+  "query": "How do the timer settings and configurations on both the UE side and network side contribute to the RRC re-establishment process?\n",
+  "timestamp": "2026-05-12T02:54:21.394147",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the timer settings and configurations on both the UE side and network side contribute to the RRC re-establishment process?",
+      "key_concepts": [
+        "timer settings",
+        "configurations",
+        "UE side",
+        "network side",
+        "RRC re-establishment process"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4006,
+    "top_scores": [
+      0.8064,
+      0.6747,
+      0.666,
+      0.613,
+      0.6008
+    ],
+    "top_rerank_scores": [
+      5.582,
+      3.9423,
+      3.2003,
+      2.496,
+      2.4925
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Timer T311 is initiated by the UE during the RRC connection re-establishment and defines when the procedure times out if not connected.",
+      "Timer T304 supervises the RRC Connection Reconfiguration process and starts upon receiving an RRCConnectionReconfiguration message."
+    ],
+    "latency_ms": 3927
+  },
+  "answer_agent": {
+    "tokens": 3643,
+    "latency_ms": 7471
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately describes the role of UE and network timers in the RRC re-establishment process, supported by the provided context. It addresses the query well and covers the necessary timer details and implications."
+  },
+  "latency": {
+    "retrieval_ms": 4006,
+    "reasoning_ms": 3927,
+    "answer_ms": 7471,
+    "validation_ms": 3689,
+    "total_ms": 19099
+  }
+}

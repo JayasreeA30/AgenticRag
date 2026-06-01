@@ -1,0 +1,69 @@
+{
+  "query_id": "fe89dc65",
+  "query": "Describe the sequence of events that occur from the initiation of the call teardown by the Peer IMS Network to the final confirmation of call release.\n",
+  "timestamp": "2026-05-11T23:43:36.358047",
+  "retriever_agent": {
+    "plan": {
+      "query": "Describe the sequence of events that occur from the initiation of the call teardown by the Peer IMS Network to the final confirmation of call release.",
+      "key_concepts": [
+        "call teardown",
+        "Peer IMS Network",
+        "call release",
+        "sequence of events"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5087,
+    "top_scores": [
+      0.699,
+      0.6584,
+      0.6292,
+      0.6481,
+      0.618
+    ],
+    "top_rerank_scores": [
+      6.6574,
+      5.9875,
+      5.9477,
+      5.3018,
+      3.6261
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Peer IMS Network initiates the call teardown by sending a SIP BYE to the IBCF.",
+      "The IBCF releases resources and forwards the SIP BYE to the S-CSCF."
+    ],
+    "latency_ms": 3479
+  },
+  "answer_agent": {
+    "tokens": 1796,
+    "latency_ms": 5834
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the sequence of events for call teardown as outlined in the source context, covering all essential steps from initiation to final confirmation without unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 5087,
+    "reasoning_ms": 3479,
+    "answer_ms": 5834,
+    "validation_ms": 3478,
+    "total_ms": 17886
+  }
+}

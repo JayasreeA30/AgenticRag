@@ -1,0 +1,68 @@
+{
+  "query_id": "8e13fc62",
+  "query": "Discuss how local number portability regulations might influence the management of an ENUM registry by an operator.\n",
+  "timestamp": "2026-05-12T00:44:18.034667",
+  "retriever_agent": {
+    "plan": {
+      "query": "Discuss how local number portability regulations might influence the management of an ENUM registry by an operator.",
+      "key_concepts": [
+        "local number portability",
+        "ENUM registry management",
+        "operator regulations"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3211,
+    "top_scores": [
+      0.7179,
+      0.5322,
+      0.7313,
+      0.6323,
+      0.4713
+    ],
+    "top_rerank_scores": [
+      4.4029,
+      2.8437,
+      1.6284,
+      0.7301,
+      -0.3431
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Operators need to apply different strategies and regulations to their ENUM approach depending on routing scenarios.",
+      "An operator may establish an ENUM registry for internal use, which includes subscriber records and a cache of frequently dialled external numbers."
+    ],
+    "latency_ms": 3310
+  },
+  "answer_agent": {
+    "tokens": 1774,
+    "latency_ms": 6043
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer effectively discusses the influence of LNP regulations on managing an ENUM registry, supporting all claims with information obtained from the context. It successfully addresses the query and is complete."
+  },
+  "latency": {
+    "retrieval_ms": 3211,
+    "reasoning_ms": 3310,
+    "answer_ms": 6043,
+    "validation_ms": 2957,
+    "total_ms": 15527
+  }
+}

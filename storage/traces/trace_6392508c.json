@@ -1,0 +1,67 @@
+{
+  "query_id": "6392508c",
+  "query": "What are some common sources of external interference that can impact uplink (UL) RSSI?\n",
+  "timestamp": "2026-05-12T03:00:28.743519",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are some common sources of external interference that can impact uplink (UL) RSSI?",
+      "key_concepts": [
+        "external interference",
+        "uplink RSSI"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3959,
+    "top_scores": [
+      0.6933,
+      0.6924,
+      0.7234,
+      0.6803,
+      0.7044
+    ],
+    "top_rerank_scores": [
+      5.5888,
+      4.8782,
+      4.5726,
+      4.1881,
+      4.0743
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "External interference can originate from illegal or malfunctioning repeaters and boosters that affect UL band performance.",
+      "Common sources of interference include faulty cable TV amplifiers, industrial RF heating equipment, and jammers, as identified through spectrum analysis."
+    ],
+    "latency_ms": 3842
+  },
+  "answer_agent": {
+    "tokens": 2698,
+    "latency_ms": 4092
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, addressing the query by identifying common sources of external interference impacting uplink RSSI, with relevant examples supported by the source material."
+  },
+  "latency": {
+    "retrieval_ms": 3959,
+    "reasoning_ms": 3842,
+    "answer_ms": 4092,
+    "validation_ms": 3044,
+    "total_ms": 14941
+  }
+}

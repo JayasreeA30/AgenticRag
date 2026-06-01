@@ -1,0 +1,66 @@
+{
+  "query_id": "d92d6044",
+  "query": "How does the use of a single ENUM Server facilitate inter-operator look-up?\n",
+  "timestamp": "2026-05-11T23:13:35.882744",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the use of a single ENUM Server facilitate inter-operator look-up?",
+      "key_concepts": [
+        "ENUM Server",
+        "inter-operator look-up"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5872,
+    "top_scores": [
+      0.6554,
+      0.5782,
+      0.5686,
+      0.6319,
+      0.4543
+    ],
+    "top_rerank_scores": [
+      4.5487,
+      1.9684,
+      1.6118,
+      -0.6315,
+      -0.7696
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "A single ENUM Server enables the translation of E.164 numbers to SIP URIs across different networks, facilitating call routing in a streamlined manner.",
+      "Centralizing ENUM data helps manage the mapping of destination addresses to destination networks, which is essential for inter-operator look-ups."
+    ],
+    "latency_ms": 1950
+  },
+  "answer_agent": {
+    "tokens": 2211,
+    "latency_ms": 4106
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information in the source context. Each claim is supported by the context, addressing how a single ENUM Server facilitates inter-operator look-up through translation of numbers, centralized data management, efficient address mapping, and accessibility across networks. The answer is complete and relevant."
+  },
+  "latency": {
+    "retrieval_ms": 5872,
+    "reasoning_ms": 1950,
+    "answer_ms": 4106,
+    "validation_ms": 2548,
+    "total_ms": 14483
+  }
+}

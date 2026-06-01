@@ -1,0 +1,67 @@
+{
+  "query_id": "b8b0f802",
+  "query": "Discuss the significance of QCI 1 in VoLTE retainability and its impact on customer satisfaction.\n",
+  "timestamp": "2026-05-12T02:45:30.807882",
+  "retriever_agent": {
+    "plan": {
+      "query": "Discuss the significance of QCI 1 in VoLTE retainability and its impact on customer satisfaction.",
+      "key_concepts": [
+        "QCI 1",
+        "VoLTE retainability",
+        "customer satisfaction"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3347,
+    "top_scores": [
+      0.7736,
+      0.6808,
+      0.6098,
+      0.7021,
+      0.6724
+    ],
+    "top_rerank_scores": [
+      5.7659,
+      3.1319,
+      2.9627,
+      2.9313,
+      2.6871
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE Retainability measures the percentage of calls completed normally for QCI 1, indicating the quality of service and customer satisfaction.",
+      "The VoLTE Call Drop Rate (cdr) for QCI 1 is crucial as it represents a direct measure of how many calls are dropped due to network issues, impacting user experience."
+    ],
+    "latency_ms": 4012
+  },
+  "answer_agent": {
+    "tokens": 2703,
+    "latency_ms": 5764
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the significance of QCI 1 in VoLTE retainability, supported by the provided context. It touches on key performance indicators and the impact of call drop rates on customer satisfaction. However, a slight improvement in elaboration could enhance completeness."
+  },
+  "latency": {
+    "retrieval_ms": 3347,
+    "reasoning_ms": 4012,
+    "answer_ms": 5764,
+    "validation_ms": 3161,
+    "total_ms": 23262
+  }
+}

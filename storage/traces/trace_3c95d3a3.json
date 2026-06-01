@@ -1,0 +1,68 @@
+{
+  "query_id": "3c95d3a3",
+  "query": "What is the consequence of not receiving User Location Information and Cause Codes when a VoLTE call is dropped?\n",
+  "timestamp": "2026-05-12T12:23:48.076353",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the consequence of not receiving User Location Information and Cause Codes when a VoLTE call is dropped?",
+      "key_concepts": [
+        "User Location Information",
+        "Cause Codes",
+        "VoLTE call drop",
+        "consequence"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3039,
+    "top_scores": [
+      0.6662,
+      0.5624,
+      0.5716,
+      0.6018,
+      0.5573
+    ],
+    "top_rerank_scores": [
+      5.5962,
+      2.46,
+      1.3891,
+      1.0497,
+      0.5285
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "User Location Information and Cause Codes are not reported when a VoLTE call drops, leading to potential difficulties in diagnosing the reasons for the drop."
+    ],
+    "latency_ms": 3111
+  },
+  "answer_agent": {
+    "tokens": 2528,
+    "latency_ms": 3028
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the consequences of not receiving User Location Information and Cause Codes for VoLTE call drops, supported by the source context, and addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3039,
+    "reasoning_ms": 3111,
+    "answer_ms": 3028,
+    "validation_ms": 2685,
+    "total_ms": 11866
+  }
+}

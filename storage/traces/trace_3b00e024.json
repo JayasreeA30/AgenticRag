@@ -1,0 +1,68 @@
+{
+  "query_id": "3b00e024",
+  "query": "How do the technical specifications impact the behavior of TTI Bundling and its configuration?\n",
+  "timestamp": "2026-05-12T10:55:51.865394",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the technical specifications impact the behavior of TTI Bundling and its configuration?",
+      "key_concepts": [
+        "technical specifications",
+        "TTI Bundling",
+        "configuration behavior"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3617,
+    "top_scores": [
+      0.6673,
+      0.7103,
+      0.6569,
+      0.6369,
+      0.6744
+    ],
+    "top_rerank_scores": [
+      5.3119,
+      3.1665,
+      3.0659,
+      3.0078,
+      2.917
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling is defined and affected by 3GPP technical specifications, particularly TS 36.321.",
+      "Proper configuration of TTI Bundling parameters is essential to avoid negative side effects like increased uplink resource consumption."
+    ],
+    "latency_ms": 3667
+  },
+  "answer_agent": {
+    "tokens": 2034,
+    "latency_ms": 5618
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context and addresses the query about the impact of technical specifications on TTI Bundling behavior and configuration. It covers definition, configuration, potential side effects, and necessary alignment with DRX settings, effectively answering the user's question."
+  },
+  "latency": {
+    "retrieval_ms": 3617,
+    "reasoning_ms": 3667,
+    "answer_ms": 5618,
+    "validation_ms": 4196,
+    "total_ms": 17102
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "3a614d59",
+  "query": "What roles do network side SBCs perform in the context of roaming scenarios?\n",
+  "timestamp": "2026-05-12T02:14:12.441636",
+  "retriever_agent": {
+    "plan": {
+      "query": "What roles do network side SBCs perform in the context of roaming scenarios?",
+      "key_concepts": [
+        "network side SBCs",
+        "roaming scenarios",
+        "roles"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4306,
+    "top_scores": [
+      0.7073,
+      0.5706,
+      0.5666,
+      0.4987,
+      0.5873
+    ],
+    "top_rerank_scores": [
+      8.152,
+      0.9075,
+      -0.4831,
+      -0.9665,
+      -1.0138
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Network side SBCs perform the role of an IMS IBCF TrGW in roaming scenarios, which allows both signaling and media to traverse the network boundary.",
+      "SBCs provide capabilities such as topology hiding, firewall security, and NAT traversal during roaming."
+    ],
+    "latency_ms": 2916
+  },
+  "answer_agent": {
+    "tokens": 2387,
+    "latency_ms": 3542
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately represents the roles of network side SBCs in roaming scenarios as presented in the source context. All claims are supported and relevant to the query."
+  },
+  "latency": {
+    "retrieval_ms": 4306,
+    "reasoning_ms": 2916,
+    "answer_ms": 3542,
+    "validation_ms": 1926,
+    "total_ms": 12695
+  }
+}

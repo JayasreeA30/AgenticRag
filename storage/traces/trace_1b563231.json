@@ -1,0 +1,66 @@
+{
+  "query_id": "1b563231",
+  "query": "What role does the E.164 numbering standard play for VoLTE subscribers?\n",
+  "timestamp": "2026-05-12T02:21:23.151714",
+  "retriever_agent": {
+    "plan": {
+      "query": "What role does the E.164 numbering standard play for VoLTE subscribers?",
+      "key_concepts": [
+        "E.164 numbering standard",
+        "VoLTE subscribers"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3639,
+    "top_scores": [
+      0.7475,
+      0.5628,
+      0.5475,
+      0.5687,
+      0.5962
+    ],
+    "top_rerank_scores": [
+      6.7871,
+      4.006,
+      -10.6597,
+      -10.6628,
+      -11.0699
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE subscribers are allocated and identified by an E.164 telephone number.",
+      "The E.164 numbering standard provides a standardized interoperable numbering system for network operators."
+    ],
+    "latency_ms": 2363
+  },
+  "answer_agent": {
+    "tokens": 1103,
+    "latency_ms": 2905
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the role of the E.164 numbering standard for VoLTE subscribers as supported by the context, addressing the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3639,
+    "reasoning_ms": 2363,
+    "answer_ms": 2905,
+    "validation_ms": 2057,
+    "total_ms": 10968
+  }
+}

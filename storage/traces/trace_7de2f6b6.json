@@ -1,0 +1,76 @@
+{
+  "query_id": "7de2f6b6",
+  "timestamp": "2026-04-30T15:05:23.254479",
+  "query": "explain in detail about the Volte, and how RLF affects Volte retainability ?",
+  "retriever_agent": {
+    "plan": {
+      "query": "explain in detail about the Volte, and how RLF affects Volte retainability ?",
+      "key_concepts": [
+        "Volte",
+        "RLF",
+        "retainability"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 2697,
+    "top_scores": [
+      0.6451,
+      0.6166,
+      0.6089,
+      0.6056,
+      0.6025
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      8,
+      2,
+      6
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE services operate on a dedicated bearer with Quality of Service Class Identifier 1 (QCI 1), which ensures low latency and minimal packet loss.",
+      "VoLTE retainability is quantifiable through metrics such as call drop rates, which are influenced by RRC re-establishment issues related to RLF."
+    ],
+    "reasoning": "Chunks 2, 6, and 8 specifically discuss the impact of RLF on VoLTE retainability, providing critical information about the operational requirements and issues associated with VoLTE calls, whereas the other chunks do not focus on the relationship between RLF and VoLTE retainability.",
+    "latency_ms": 2968
+  },
+  "answer_agent": {
+    "answer_preview": "**VoLTE and Its Retainability Affected by RLF**\n\n**Voice over LTE (VoLTE):**\n- **Definition**: VoLTE is a technology that allows voice calls to be made over the LTE network rather than traditional cir",
+    "tokens": 0,
+    "latency_ms": 6349,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.13 Recommended Fixes (Solutions)",
+      "VOLTE Retainability - for RAG - V3 1 1 | 2.3 Impact of RLF and Supervision Timers on VoLTE Retainability",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.12 Optimization Strategies",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.17 Best Practices",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.5.2.3. ttiBundlingHyst (or ulQualHystTtiBundling):"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer thoroughly addresses the query about VoLTE and the impact of RLF on its retainability. It aligns well with the provided context and does not present any unsupported claims.",
+    "latency_ms": 2151
+  },
+  "latency": {
+    "retrieval_ms": 2697,
+    "reasoning_ms": 2968,
+    "llm_ms": 6349,
+    "validation_ms": 2151,
+    "total_ms": 14174
+  },
+  "verdict": "PASS",
+  "total_ms": 14174
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "04db576d",
+  "query": "Explain the role of configuration management audits in improving VoLTE service performance.\n",
+  "timestamp": "2026-05-12T09:07:07.768582",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the role of configuration management audits in improving VoLTE service performance.",
+      "key_concepts": [
+        "configuration management audits",
+        "VoLTE service performance",
+        "improvement"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3406,
+    "top_scores": [
+      0.5737,
+      0.5169,
+      0.5218,
+      0.5372,
+      0.5277
+    ],
+    "top_rerank_scores": [
+      2.759,
+      -0.6895,
+      -0.9732,
+      -1.4146,
+      -2.4414
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Regular audits are necessary for performance reviews on SS-HARQ settings to assess their impact on VoLTE service performance.",
+      "Post-configuration changes, it is crucial to monitor VoLTE KPIs and feature-specific counters for assessing the impact and ensuring stability."
+    ],
+    "latency_ms": 3169
+  },
+  "answer_agent": {
+    "tokens": 2020,
+    "latency_ms": 4808
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the importance of configuration management audits in enhancing VoLTE service performance, supported by the source context. It addresses the query thoroughly, with no unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3406,
+    "reasoning_ms": 3169,
+    "answer_ms": 4808,
+    "validation_ms": 2768,
+    "total_ms": 14158
+  }
+}

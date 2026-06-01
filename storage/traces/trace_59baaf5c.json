@@ -1,0 +1,68 @@
+{
+  "query_id": "59baaf5c",
+  "query": "What components are involved in the VoLTE logic architecture according to the described principles?\n",
+  "timestamp": "2026-05-12T01:21:33.567420",
+  "retriever_agent": {
+    "plan": {
+      "query": "What components are involved in the VoLTE logic architecture according to the described principles?",
+      "key_concepts": [
+        "VoLTE",
+        "logic architecture",
+        "components",
+        "principles"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3028,
+    "top_scores": [
+      0.5965,
+      0.6231,
+      0.5524,
+      0.5712,
+      0.5827
+    ],
+    "top_rerank_scores": [
+      1.9936,
+      1.7836,
+      -0.2233,
+      -4.3426,
+      -8.9448
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 describes the main interfaces of the VoLTE architecture as defined by 3GPP.",
+      "Chunk 2 outlines the main functional nodes of the VoLTE architecture as specified by 3GPP."
+    ],
+    "latency_ms": 3725
+  },
+  "answer_agent": {
+    "tokens": 1698,
+    "latency_ms": 4810
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately lists the main functional nodes and primary interfaces of the VoLTE architecture as defined by 3GPP, which aligns with the source context provided. The answer fully addresses the query with supporting details from the document."
+  },
+  "latency": {
+    "retrieval_ms": 3028,
+    "reasoning_ms": 3725,
+    "answer_ms": 4810,
+    "validation_ms": 5163,
+    "total_ms": 16730
+  }
+}

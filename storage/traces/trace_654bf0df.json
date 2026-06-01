@@ -1,0 +1,77 @@
+{
+  "query_id": "654bf0df",
+  "timestamp": "2026-05-04T16:39:15.386609",
+  "query": "Explain the concept of default bearer and its role in VoLTE.",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the concept of default bearer and its role in VoLTE.",
+      "key_concepts": [
+        "default bearer",
+        "VoLTE",
+        "role"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 5874,
+    "top_scores": [
+      0.5846,
+      0.548,
+      0.5353,
+      0.5299,
+      0.5285
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      2,
+      10,
+      4,
+      5
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "IMS Signalling is sent over the default bearer.",
+      "A dedicated bearer is dynamically established for voice traffic in VoLTE."
+    ],
+    "reasoning": "Chunks 2, 4, 5, and 10 directly discuss the role of the default bearer in VoLTE, particularly its use for IMS Signalling and its relationship with dedicated bearers for voice traffic. The other chunks, while relevant to VoLTE or bearers, do not specifically address the concept of default bearer sufficiently.",
+    "latency_ms": 2462
+  },
+  "answer_agent": {
+    "answer_preview": "The concept of a default bearer in VoLTE (Voice over LTE) is integral to the signaling processes of call establishment and call clearing. Here’s a concise overview of its role:\n\n- **Definition**: The ",
+    "tokens": 0,
+    "latency_ms": 3592,
+    "sources": [
+      "VoLTE Service Description and Implementation Guidelines 1 | 200 OK",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.3.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 200 OK",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.5.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.4.1 General"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "brief explanation",
+    "latency_ms": 1740
+  },
+  "latency": {
+    "retrieval_ms": 5874,
+    "reasoning_ms": 2462,
+    "llm_ms": 3592,
+    "validation_ms": 1740,
+    "total_ms": 13701
+  },
+  "verdict": "PASS",
+  "total_ms": 13701
+}

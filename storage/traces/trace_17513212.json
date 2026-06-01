@@ -1,0 +1,67 @@
+{
+  "query_id": "17513212",
+  "query": "In what ways can aggressive network timers affect the retrieval of UE context during the MT-RRE process?\n",
+  "timestamp": "2026-05-12T11:58:50.473446",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways can aggressive network timers affect the retrieval of UE context during the MT-RRE process?",
+      "key_concepts": [
+        "aggressive network timers",
+        "retrieval of UE context",
+        "MT-RRE process"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3295,
+    "top_scores": [
+      0.634,
+      0.6976,
+      0.6968,
+      0.684,
+      0.6553
+    ],
+    "top_rerank_scores": [
+      5.4778,
+      4.6896,
+      4.1942,
+      3.384,
+      3.0862
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Aggressive resource cleanup or short inactivity timers can lead to premature release of UE context by the source eNB or MME, negatively impacting the retrieval process.",
+      "Aggressively tuning MT-RRE can result in increased signaling load, potentially hindering efficient context retrieval if timers are set too short."
+    ],
+    "latency_ms": 3753
+  },
+  "answer_agent": {
+    "tokens": 2308,
+    "latency_ms": 5427
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding the effects of aggressive network timers on UE context retrieval during the MT-RRE process, providing a detailed explanation supported by specific sections of the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3295,
+    "reasoning_ms": 3753,
+    "answer_ms": 5427,
+    "validation_ms": 3105,
+    "total_ms": 15584
+  }
+}

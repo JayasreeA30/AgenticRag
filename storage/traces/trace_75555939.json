@@ -1,0 +1,65 @@
+{
+  "query_id": "75555939",
+  "query": "Did the driver experienced a 5G force during the race ?",
+  "timestamp": "2026-05-14T11:18:20.998364",
+  "retriever_agent": {
+    "plan": {
+      "query": "Did the driver experienced a 5G force during the race ?",
+      "key_concepts": [
+        "driver",
+        "5G force",
+        "race"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4303,
+    "top_scores": [
+      0.2163,
+      0.2128,
+      0.2422,
+      0.2096,
+      0.2147
+    ],
+    "top_rerank_scores": [
+      -11.1074,
+      -11.1181,
+      -11.1931,
+      -11.1932,
+      -11.2084
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [],
+    "latency_ms": 1648
+  },
+  "answer_agent": {
+    "tokens": 2597,
+    "latency_ms": 1502
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 9,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the lack of information regarding the driver's experience with a 5G force in the provided context. It addresses the query and does not introduce unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 4303,
+    "reasoning_ms": 1648,
+    "answer_ms": 1502,
+    "validation_ms": 2128,
+    "total_ms": 9587
+  }
+}

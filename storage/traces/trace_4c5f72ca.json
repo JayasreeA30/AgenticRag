@@ -1,0 +1,68 @@
+{
+  "query_id": "4c5f72ca",
+  "query": "How do increasing L3 RRC procedure supervision timers potentially affect network performance in areas with marginal RF?\n",
+  "timestamp": "2026-05-12T10:34:37.473000",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do increasing L3 RRC procedure supervision timers potentially affect network performance in areas with marginal RF?",
+      "key_concepts": [
+        "L3 RRC procedure",
+        "supervision timers",
+        "network performance",
+        "marginal RF"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3502,
+    "top_scores": [
+      0.6729,
+      0.6453,
+      0.5947,
+      0.6,
+      0.6662
+    ],
+    "top_rerank_scores": [
+      7.6119,
+      5.2591,
+      4.6341,
+      4.5039,
+      4.0376
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Increasing L3 RRC procedure supervision timers can improve VoLTE retainability in areas with marginal RF by allowing more time for recovery from fluctuations.",
+      "Misconfigurations of L3 supervision timers can lead to increased VoLTE drop rates and high failure rates for RRC connection reconfigurations."
+    ],
+    "latency_ms": 2441
+  },
+  "answer_agent": {
+    "tokens": 3658,
+    "latency_ms": 6245
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information from the source context regarding L3 RRC procedure supervision timers' effects on network performance, addressing both positive and negative impacts, and provides a thorough conclusion."
+  },
+  "latency": {
+    "retrieval_ms": 3502,
+    "reasoning_ms": 2441,
+    "answer_ms": 6245,
+    "validation_ms": 2092,
+    "total_ms": 14286
+  }
+}

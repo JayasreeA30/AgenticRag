@@ -1,0 +1,70 @@
+{
+  "query_id": "664fd19f",
+  "query": "What features are employed to manage atmospheric ducting interference in TDD networks?\n",
+  "timestamp": "2026-05-12T11:14:41.396815",
+  "retriever_agent": {
+    "plan": {
+      "query": "What features are employed to manage atmospheric ducting interference in TDD networks?",
+      "key_concepts": [
+        "atmospheric ducting",
+        "interference management",
+        "TDD networks",
+        "features"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3350,
+    "top_scores": [
+      0.7773,
+      0.6953,
+      0.6969,
+      0.6823,
+      0.6354
+    ],
+    "top_rerank_scores": [
+      7.1108,
+      6.9084,
+      5.1448,
+      4.8259,
+      3.7084
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Nokia employs specific features for detecting and mitigating atmospheric ducting and remote UL interference in TDD networks.",
+      "Ericsson's Remote Interference Protection feature identifies remote interference in TDD networks, addressing atmospheric ducting specifically.",
+      "Proactive monitoring is crucial in areas prone to atmospheric ducting, relying on continuous monitoring of UL RSSI and VoLTE KPIs."
+    ],
+    "latency_ms": 4298
+  },
+  "answer_agent": {
+    "tokens": 3157,
+    "latency_ms": 10040
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the features and practices for managing atmospheric ducting interference in TDD networks as outlined in the source context, with no unsupported claims. It adequately addresses the query with a comprehensive response."
+  },
+  "latency": {
+    "retrieval_ms": 3350,
+    "reasoning_ms": 4298,
+    "answer_ms": 10040,
+    "validation_ms": 3136,
+    "total_ms": 20827
+  }
+}

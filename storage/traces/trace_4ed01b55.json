@@ -1,0 +1,66 @@
+{
+  "query_id": "4ed01b55",
+  "query": "What is the Mb interface and what protocols does it use?",
+  "timestamp": "2026-05-11T19:12:20.665421",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the Mb interface and what protocols does it use?",
+      "key_concepts": [
+        "Mb interface",
+        "protocols"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 6213,
+    "top_scores": [
+      0.6152,
+      0.4644,
+      0.4672,
+      0.5166,
+      0.4945
+    ],
+    "top_rerank_scores": [
+      8.0419,
+      0.9901,
+      -0.083,
+      -0.5417,
+      -0.7765
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Mb interface is the media bearer plane between UEs and network elements.",
+      "The protocol used for the Mb interface is based on symmetric RTP RTCP over UDP as defined in IETF RFC 3550, IETF RFC 768, and IETF RFC 4961."
+    ],
+    "latency_ms": 2799
+  },
+  "answer_agent": {
+    "tokens": 1235,
+    "latency_ms": 4373
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the information in the source context, covering the role of the Mb interface and the relevant protocols without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 6213,
+    "reasoning_ms": 2799,
+    "answer_ms": 4373,
+    "validation_ms": 4005,
+    "total_ms": 24064
+  }
+}

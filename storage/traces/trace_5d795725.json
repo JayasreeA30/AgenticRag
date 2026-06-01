@@ -1,0 +1,68 @@
+{
+  "query_id": "5d795725",
+  "query": "How do atmospheric ducting and high user load contribute to uplink interference issues?\n",
+  "timestamp": "2026-05-12T11:08:53.913619",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do atmospheric ducting and high user load contribute to uplink interference issues?",
+      "key_concepts": [
+        "atmospheric ducting",
+        "high user load",
+        "uplink interference"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3589,
+    "top_scores": [
+      0.6411,
+      0.6853,
+      0.6694,
+      0.6834,
+      0.6536
+    ],
+    "top_rerank_scores": [
+      4.7431,
+      2.4264,
+      2.3625,
+      1.7739,
+      1.32
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Atmospheric ducting can cause sustained high uplink RSSI levels across multiple cells.",
+      "Ducting leads to co-channel interference, creating unwanted signals on the uplink frequency from distant eNodeBs."
+    ],
+    "latency_ms": 3691
+  },
+  "answer_agent": {
+    "tokens": 2700,
+    "latency_ms": 7882
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, addressing atmospheric ducting and high user load's roles in uplink interference. All claims are well-supported, and the answer is comprehensive."
+  },
+  "latency": {
+    "retrieval_ms": 3589,
+    "reasoning_ms": 3691,
+    "answer_ms": 7882,
+    "validation_ms": 3254,
+    "total_ms": 18424
+  }
+}

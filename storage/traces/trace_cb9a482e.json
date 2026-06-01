@@ -1,0 +1,69 @@
+{
+  "query_id": "cb9a482e",
+  "query": "What parameters should be checked to ensure RoHC is functioning correctly for QCI 1?\n",
+  "timestamp": "2026-05-12T09:17:31.543202",
+  "retriever_agent": {
+    "plan": {
+      "query": "What parameters should be checked to ensure RoHC is functioning correctly for QCI 1?",
+      "key_concepts": [
+        "RoHC",
+        "QCI 1",
+        "parameters",
+        "functioning correctly"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3382,
+    "top_scores": [
+      0.5842,
+      0.6581,
+      0.5534,
+      0.5899,
+      0.6006
+    ],
+    "top_rerank_scores": [
+      6.4798,
+      6.0785,
+      5.103,
+      5.0986,
+      4.5539
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Verify RoHC Enablement: Ensure FeatureState CXC4010990 is ACTIVATED and rohcEnabled is true for QCI 1.",
+      "Both Ericsson and Nokia recommend enabling RoHC by default for QCI 1 and using the correct RoHC profiles."
+    ],
+    "latency_ms": 3952
+  },
+  "answer_agent": {
+    "tokens": 3965,
+    "latency_ms": 5926
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, covering all necessary parameters to ensure RoHC is functioning for QCI 1. There are no unsupported claims, and it addresses the query fully."
+  },
+  "latency": {
+    "retrieval_ms": 3382,
+    "reasoning_ms": 3952,
+    "answer_ms": 5926,
+    "validation_ms": 2651,
+    "total_ms": 15915
+  }
+}

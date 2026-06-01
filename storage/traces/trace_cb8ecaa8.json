@@ -1,0 +1,66 @@
+{
+  "query_id": "cb8ecaa8",
+  "query": "What does the VoLTE implementation require for a single MNO's domain?\n",
+  "timestamp": "2026-05-12T02:03:19.961154",
+  "retriever_agent": {
+    "plan": {
+      "query": "What does the VoLTE implementation require for a single MNO's domain?",
+      "key_concepts": [
+        "VoLTE implementation",
+        "MNO domain requirements"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3937,
+    "top_scores": [
+      0.6794,
+      0.6264,
+      0.5321,
+      0.5069,
+      0.5194
+    ],
+    "top_rerank_scores": [
+      6.7862,
+      6.5566,
+      -1.2367,
+      -5.2103,
+      -5.4855
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE deployments initially serve only a single MNO's subscribers without inter-operator capabilities.",
+      "The VoLTE architecture for a single PMN deployment involves specific interfaces and components that must be defined for successful implementation."
+    ],
+    "latency_ms": 2717
+  },
+  "answer_agent": {
+    "tokens": 1601,
+    "latency_ms": 4425
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the requirements for VoLTE implementation within a single MNO's domain as outlined in the source context. All claims are well-supported, and the response directly addresses the query while providing a comprehensive overview of the necessary components and considerations."
+  },
+  "latency": {
+    "retrieval_ms": 3937,
+    "reasoning_ms": 2717,
+    "answer_ms": 4425,
+    "validation_ms": 2537,
+    "total_ms": 13625
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "query_id": "ff87d98e",
+  "query": "Discuss the implications of not offering service centralisation in initial VoLTE IMS network deployments in the context of supplementary services.\n",
+  "timestamp": "2026-05-12T02:08:28.430865",
+  "retriever_agent": {
+    "plan": {
+      "query": "Discuss the implications of not offering service centralisation in initial VoLTE IMS network deployments in the context of supplementary services.",
+      "key_concepts": [
+        "service centralisation",
+        "VoLTE IMS network deployments",
+        "supplementary services",
+        "implications"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4106,
+    "top_scores": [
+      0.7579,
+      0.6019,
+      0.5682,
+      0.6154,
+      0.5718
+    ],
+    "top_rerank_scores": [
+      6.5484,
+      1.3139,
+      0.1587,
+      0.0897,
+      -1.4103
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "3GPP has standardised the principle for centralisation and continuity of services in IMS to provide consistency to the end user regardless of which access technology is utilised.",
+      "Initial deployments of VoLTE will likely be self-contained within a single MNO's domain, serving its own subscribers only, which highlights the importance of service centralisation in enhancing user experience."
+    ],
+    "latency_ms": 3843
+  },
+  "answer_agent": {
+    "tokens": 1922,
+    "latency_ms": 5015
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the implications of not offering service centralisation in VoLTE IMS network deployments regarding supplementary services, fully supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 4106,
+    "reasoning_ms": 3843,
+    "answer_ms": 5015,
+    "validation_ms": 1639,
+    "total_ms": 14606
+  }
+}

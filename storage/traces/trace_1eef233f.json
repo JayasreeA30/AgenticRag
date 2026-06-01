@@ -1,0 +1,69 @@
+{
+  "query_id": "1eef233f",
+  "query": "How do the normal and abnormal releases by the eNodeB and MME impact the overall E-RAB Retainability metric?\n",
+  "timestamp": "2026-05-12T10:39:14.073119",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the normal and abnormal releases by the eNodeB and MME impact the overall E-RAB Retainability metric?",
+      "key_concepts": [
+        "normal releases",
+        "abnormal releases",
+        "eNodeB",
+        "MME",
+        "E-RAB Retainability"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4656,
+    "top_scores": [
+      0.6005,
+      0.5555,
+      0.5164,
+      0.5485,
+      0.5451
+    ],
+    "top_rerank_scores": [
+      5.3062,
+      3.6689,
+      3.2071,
+      3.0433,
+      2.9062
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 highlights the impact of normal and MME-initiated releases on VoLTE calls, noting that the counter pmErabRelMmeQci 1 represents all MME-initiated releases.",
+      "Chunk 3 discusses the VoLTE Drop Rate, emphasizing that it measures the percentage of VoLTE calls dropped abnormally, which directly correlates with E-RAB retainability."
+    ],
+    "latency_ms": 3339
+  },
+  "answer_agent": {
+    "tokens": 3447,
+    "latency_ms": 7267
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately addresses the query regarding the impact of normal and abnormal releases on the E-RAB Retainability metric, providing detailed definitions, impacts, and supporting context from the sources."
+  },
+  "latency": {
+    "retrieval_ms": 4656,
+    "reasoning_ms": 3339,
+    "answer_ms": 7267,
+    "validation_ms": 1844,
+    "total_ms": 17110
+  }
+}

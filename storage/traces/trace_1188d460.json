@@ -1,0 +1,69 @@
+{
+  "query_id": "1188d460",
+  "query": "What are the recommendations made by GSMA and IETF regarding the handling of E.164 numbers and what additional functionality is aimed by using ENUM?\n",
+  "timestamp": "2026-05-12T02:23:57.118742",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the recommendations made by GSMA and IETF regarding the handling of E.164 numbers and what additional functionality is aimed by using ENUM?",
+      "key_concepts": [
+        "GSMA recommendations",
+        "IETF recommendations",
+        "E.164 numbers",
+        "ENUM functionality"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4185,
+    "top_scores": [
+      0.7265,
+      0.7713,
+      0.6375,
+      0.6895,
+      0.6227
+    ],
+    "top_rerank_scores": [
+      5.4378,
+      3.9718,
+      2.9522,
+      2.2009,
+      0.9246
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "GSMA and IETF recommend resolving E.164 numbers into routable addresses considering Number Portability.",
+      "ENUM is a technology for translating E.164 numbers into endpoint information, as standardized by IETF and specified further by GSMA in PRD IR.67."
+    ],
+    "latency_ms": 4364
+  },
+  "answer_agent": {
+    "tokens": 1497,
+    "latency_ms": 5217
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the recommendations made by GSMA and IETF regarding E.164 numbers and adequately describes the functionality of ENUM, supported by relevant context."
+  },
+  "latency": {
+    "retrieval_ms": 4185,
+    "reasoning_ms": 4364,
+    "answer_ms": 5217,
+    "validation_ms": 3381,
+    "total_ms": 17155
+  }
+}

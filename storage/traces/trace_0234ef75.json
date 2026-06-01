@@ -1,0 +1,68 @@
+{
+  "query_id": "0234ef75",
+  "query": "How do the RRC connection re-establishment procedures impact VoLTE services?\n",
+  "timestamp": "2026-05-12T12:42:30.615065",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do the RRC connection re-establishment procedures impact VoLTE services?",
+      "key_concepts": [
+        "RRC connection re-establishment",
+        "VoLTE services",
+        "impact"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3040,
+    "top_scores": [
+      0.7223,
+      0.7047,
+      0.7196,
+      0.7112,
+      0.7035
+    ],
+    "top_rerank_scores": [
+      6.655,
+      6.3004,
+      5.6888,
+      3.8006,
+      3.7633
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "MT-RRE plays a critical role in maintaining VoLTE call continuity and avoiding call drops.",
+      "The absence of effective MT-RRE can lead to increased VoLTE call drop rates and reduce overall RRC connection re-establishment success rates."
+    ],
+    "latency_ms": 3157
+  },
+  "answer_agent": {
+    "tokens": 2353,
+    "latency_ms": 7348
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding RRC connection re-establishment procedures and their impact on VoLTE services, addressing the query effectively without unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3040,
+    "reasoning_ms": 3157,
+    "answer_ms": 7348,
+    "validation_ms": 2788,
+    "total_ms": 16336
+  }
+}

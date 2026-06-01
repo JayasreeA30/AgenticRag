@@ -1,0 +1,71 @@
+{
+  "query_id": "a3db8a4d",
+  "query": "How do QOS parameters for QCI 1 affect uplink MCS handling and overall performance in Nokia systems?\n",
+  "timestamp": "2026-05-12T11:12:33.353365",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do QOS parameters for QCI 1 affect uplink MCS handling and overall performance in Nokia systems?",
+      "key_concepts": [
+        "QOS parameters",
+        "QCI 1",
+        "uplink MCS handling",
+        "overall performance",
+        "Nokia systems"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3424,
+    "top_scores": [
+      0.8094,
+      0.6757,
+      0.6306,
+      0.7122,
+      0.691
+    ],
+    "top_rerank_scores": [
+      6.0348,
+      4.6622,
+      4.584,
+      3.7967,
+      3.7756
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Nokia systems provide granular control over uplink QoS through parameters within LTE configuration settings, impacting MCS handling.",
+      "QCI-specific uplink scheduling enables prioritization of resource allocation based on Quality of Service class identifiers, directly affecting uplink MCS selection.",
+      "Decreasing the ulMcsUpperLimit for QCI 1 is recommended to optimize uplink MCS performance."
+    ],
+    "latency_ms": 3305
+  },
+  "answer_agent": {
+    "tokens": 3746,
+    "latency_ms": 5131
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, addressing the influence of QoS parameters for QCI 1 on uplink MCS handling and overall performance in Nokia systems. All claims are supported by the source material."
+  },
+  "latency": {
+    "retrieval_ms": 3424,
+    "reasoning_ms": 3305,
+    "answer_ms": 5131,
+    "validation_ms": 3473,
+    "total_ms": 15339
+  }
+}

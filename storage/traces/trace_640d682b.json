@@ -1,0 +1,69 @@
+{
+  "query_id": "640d682b",
+  "query": "How does the roaming scenario differ in terms of QoS parameters acquisition compared to the non-roaming case during the UE attach process?\n",
+  "timestamp": "2026-05-11T23:28:44.750891",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the roaming scenario differ in terms of QoS parameters acquisition compared to the non-roaming case during the UE attach process?",
+      "key_concepts": [
+        "roaming scenario",
+        "QoS parameters",
+        "UE attach process",
+        "non-roaming case"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 8078,
+    "top_scores": [
+      0.6767,
+      0.4877,
+      0.586,
+      0.5381,
+      0.5626
+    ],
+    "top_rerank_scores": [
+      4.3534,
+      -0.4675,
+      -1.7878,
+      -2.1603,
+      -3.0761
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Roaming VoLTE UE attaches to a foreign visited network and the MME validates the UE's permission to attach, which is a difference from the non-roaming case.",
+      "The roaming VoLTE UE initiates a SIP REGISTER to the P-CSCF located in the visited network during initial IMS registration, indicating different parameters for QoS acquisition."
+    ],
+    "latency_ms": 2960
+  },
+  "answer_agent": {
+    "tokens": 1999,
+    "latency_ms": 5418
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context regarding the differences in QoS parameters acquisition between roaming and non-roaming scenarios during UE attach. All claims are supported, and the answer provides a comprehensive overview of the processes involved."
+  },
+  "latency": {
+    "retrieval_ms": 8078,
+    "reasoning_ms": 2960,
+    "answer_ms": 5418,
+    "validation_ms": 2456,
+    "total_ms": 18922
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "56a16c12",
+  "query": "What is the relationship between LTE-Uu and the eNodeB?\n",
+  "timestamp": "2026-05-12T00:03:12.830687",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the relationship between LTE-Uu and the eNodeB?",
+      "key_concepts": [
+        "LTE-Uu",
+        "eNodeB",
+        "relationship"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3443,
+    "top_scores": [
+      0.7579,
+      0.5351,
+      0.5089,
+      0.5791,
+      0.5064
+    ],
+    "top_rerank_scores": [
+      6.4751,
+      0.3304,
+      -0.219,
+      -0.5983,
+      -0.942
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "LTE-Uu is the radio interface between the eNodeB and the User Equipment.",
+      "The eNodeB hosts various layers such as PHY, MAC, RLC, and PDCP which communicate with the User Equipment over the LTE-Uu interface."
+    ],
+    "latency_ms": 3911
+  },
+  "answer_agent": {
+    "tokens": 2318,
+    "latency_ms": 5667
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately captures the relationship between LTE-Uu and the eNodeB, supported by the context, and covers essential aspects of their interaction and functionality."
+  },
+  "latency": {
+    "retrieval_ms": 3443,
+    "reasoning_ms": 3911,
+    "answer_ms": 5667,
+    "validation_ms": 3349,
+    "total_ms": 16374
+  }
+}

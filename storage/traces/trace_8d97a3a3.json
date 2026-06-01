@@ -1,0 +1,67 @@
+{
+  "query_id": "8d97a3a3",
+  "query": "What role does the I-CSCF play in the registration process within an IMS network?\n",
+  "timestamp": "2026-05-12T00:18:42.809333",
+  "retriever_agent": {
+    "plan": {
+      "query": "What role does the I-CSCF play in the registration process within an IMS network?",
+      "key_concepts": [
+        "I-CSCF",
+        "registration process",
+        "IMS network"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3509,
+    "top_scores": [
+      0.7336,
+      0.5797,
+      0.5832,
+      0.6612,
+      0.6463
+    ],
+    "top_rerank_scores": [
+      8.1289,
+      4.7448,
+      3.8764,
+      3.8362,
+      3.3701
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The I-CSCF interrogates the HSS to determine which suitable S-CSCF to route the registration request.",
+      "The I-CSCF uses the User Authorization Request message to retrieve the S-CSCF name stored within the HSS and forwards the request to the relevant S-CSCF."
+    ],
+    "latency_ms": 4019
+  },
+  "answer_agent": {
+    "tokens": 2555,
+    "latency_ms": 4099
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately summarizes the role of the I-CSCF in the IMS registration process, referencing relevant sections of the context without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3509,
+    "reasoning_ms": 4019,
+    "answer_ms": 4099,
+    "validation_ms": 3379,
+    "total_ms": 15010
+  }
+}

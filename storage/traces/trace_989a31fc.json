@@ -1,0 +1,68 @@
+{
+  "query_id": "989a31fc",
+  "query": "How is the invocation of the PCRF dependent on the receipt of SDP messages, and what are the implications of invoking it once versus twice?\n",
+  "timestamp": "2026-05-12T01:15:54.337778",
+  "retriever_agent": {
+    "plan": {
+      "query": "How is the invocation of the PCRF dependent on the receipt of SDP messages, and what are the implications of invoking it once versus twice?",
+      "key_concepts": [
+        "PCRF invocation",
+        "SDP messages",
+        "implications of invocation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3480,
+    "top_scores": [
+      0.6094,
+      0.5707,
+      0.5797,
+      0.5688,
+      0.4975
+    ],
+    "top_rerank_scores": [
+      5.4561,
+      5.4518,
+      4.5334,
+      4.4803,
+      1.5121
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The PCRF is shown to be invoked only once in certain message sequences.",
+      "Double offer answer exchange scenarios indicate different sequences where PCRF could be invoked more than once."
+    ],
+    "latency_ms": 3599
+  },
+  "answer_agent": {
+    "tokens": 2593,
+    "latency_ms": 5463
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the dependencies of the PCRF invocation on SDP messages and explains the implications of invoking it once versus twice, fully supporting the claims with details from the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3480,
+    "reasoning_ms": 3599,
+    "answer_ms": 5463,
+    "validation_ms": 2601,
+    "total_ms": 15146
+  }
+}

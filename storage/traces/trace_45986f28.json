@@ -1,0 +1,86 @@
+{
+  "query_id": "45986f28",
+  "timestamp": "2026-05-07T14:35:47.077048",
+  "query": "Where is GTPv2-C used and why?",
+  "retriever_agent": {
+    "plan": {
+      "query": "Where is GTPv2-C used and why?",
+      "key_concepts": [
+        "GTPv2-C",
+        "usage",
+        "application",
+        "purpose"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3000,
+    "top_scores": [
+      0.428,
+      0.4257,
+      0.4132,
+      0.4355,
+      0.3984
+    ],
+    "top_rerank_scores": [
+      2.7791,
+      2.4491,
+      1.6399,
+      0.5487,
+      -2.9797
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      1,
+      2,
+      3
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "GTPv2-C is used on the S10 interface for MME relocation and information transfer.",
+      "GTPv2-C is used on the S11 interface for mobility and bearer management.",
+      "GTPv2-C is employed on the S5 interface for user plane tunnelling and tunnel management."
+    ],
+    "reasoning": "Chunks 1, 2, and 3 specifically detail the use of GTPv2-C in different interfaces related to mobile network communication, directly answering the query about its usage. The other chunks discuss protocols that do not utilize GTPv2-C or are irrelevant to the query.",
+    "latency_ms": 2430
+  },
+  "answer_agent": {
+    "answer_preview": "GTPv2-C (GPRS Tunnelling Protocol-Control plane) is utilized in several key interfaces within the VoLTE architecture for specific functions:\n\n- **S10 Interface**: \n  - **Usage**: Facilitates informati",
+    "tokens": 1457,
+    "latency_ms": 3765,
+    "sources": [
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.2.9 S10 Interface (MME MME)",
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.2.10 S11 Interface (MME SGW)",
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.2.6 S5 Interface (SGW PGW)",
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.2.5 X2 Interface (eNodeB eNodeB)",
+      "VoLTE Service Description and Implementation Guidelines 1 | 2.2.4 S1-U Interface (eNodeB SGW)"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the provided context regarding the usage of GTPv2-C in VoLTE architecture, covering key interfaces with proper explanations and supporting details.",
+    "latency_ms": 1850
+  },
+  "latency": {
+    "retrieval_ms": 3000,
+    "reasoning_ms": 2430,
+    "answer_ms": 3765,
+    "validation_ms": 1850,
+    "total_ms": 11060
+  },
+  "verdict": "PASS",
+  "total_ms": 11060
+}

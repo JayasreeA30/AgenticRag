@@ -1,0 +1,68 @@
+{
+  "query_id": "8c4f05a1",
+  "query": "Why is monitoring KPIs considered important in the context of UL RSSI and SS-HARQ tuning?\n",
+  "timestamp": "2026-05-12T09:24:38.977406",
+  "retriever_agent": {
+    "plan": {
+      "query": "Why is monitoring KPIs considered important in the context of UL RSSI and SS-HARQ tuning?",
+      "key_concepts": [
+        "monitoring KPIs",
+        "UL RSSI",
+        "SS-HARQ tuning"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3233,
+    "top_scores": [
+      0.6039,
+      0.6811,
+      0.6456,
+      0.5233,
+      0.5289
+    ],
+    "top_rerank_scores": [
+      5.838,
+      5.3049,
+      4.8803,
+      2.0544,
+      2.0539
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Monitoring KPIs is crucial for assessing the impact of UL RSSI and the effectiveness of mitigation efforts.",
+      "Tracking KPIs helps in diagnosing issues related to high UL RSSI and verifies the effectiveness of optimization actions.",
+      "Monitoring KPIs is essential to assess the impact of SS-HARQ tuning."
+    ],
+    "latency_ms": 3476
+  },
+  "answer_agent": {
+    "tokens": 1893,
+    "latency_ms": 4890
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 9,
+    "overall_score": 9.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, addressing the importance of monitoring KPIs in the context of UL RSSI and SS-HARQ tuning. All claims are supported by the provided context."
+  },
+  "latency": {
+    "retrieval_ms": 3233,
+    "reasoning_ms": 3476,
+    "answer_ms": 4890,
+    "validation_ms": 2916,
+    "total_ms": 14519
+  }
+}

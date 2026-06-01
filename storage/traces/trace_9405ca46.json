@@ -1,0 +1,69 @@
+{
+  "query_id": "9405ca46",
+  "query": "In the context of network performance, what confirmation methods can be used to validate antenna performance and identify issues such as inter-cell interference?\n",
+  "timestamp": "2026-05-12T08:50:24.285493",
+  "retriever_agent": {
+    "plan": {
+      "query": "In the context of network performance, what confirmation methods can be used to validate antenna performance and identify issues such as inter-cell interference?",
+      "key_concepts": [
+        "network performance",
+        "confirmation methods",
+        "validate antenna performance",
+        "inter-cell interference"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4212,
+    "top_scores": [
+      0.5543,
+      0.4608,
+      0.5266,
+      0.4901,
+      0.4805
+    ],
+    "top_rerank_scores": [
+      3.7648,
+      2.8583,
+      0.022,
+      -1.219,
+      -1.7461
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Antenna misconfigurations can lead to interference issues and coverage patterns that require validation.",
+      "Confirmation methods for issues include drive tests for SINR, spectrum analyzer measurements to detect interference, and PM counters for noise rises."
+    ],
+    "latency_ms": 2636
+  },
+  "answer_agent": {
+    "tokens": 2291,
+    "latency_ms": 4197
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context and includes relevant confirmation methods for validating antenna performance and identifying inter-cell interference issues."
+  },
+  "latency": {
+    "retrieval_ms": 4212,
+    "reasoning_ms": 2636,
+    "answer_ms": 4197,
+    "validation_ms": 2635,
+    "total_ms": 13684
+  }
+}

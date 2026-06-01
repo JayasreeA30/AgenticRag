@@ -1,0 +1,82 @@
+{
+  "query_id": "4c321c68",
+  "timestamp": "2026-05-05T17:33:24.839602",
+  "query": "What is VoLTE Retainability?",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is VoLTE Retainability?",
+      "key_concepts": [
+        "VoLTE",
+        "Retainability"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 7678,
+    "top_scores": [
+      0.5997,
+      0.593,
+      0.6099,
+      0.5763,
+      0.5902
+    ],
+    "top_rerank_scores": [
+      6.715,
+      5.2159,
+      3.0326,
+      3.0138,
+      2.9757
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      1,
+      2,
+      3
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE Retainability measures the percentage of VolTE calls that are completed normally after being successfully connected.",
+      "TTI Bundling enhances VoLTE retainability by maintaining an active call without abnormal termination."
+    ],
+    "reasoning": "Chunks 1, 2, and 3 directly address the concept of VoLTE retainability with explanations and factors influencing it, while chunks 4 and 5 focus on practices rather than core definitions or explanations.",
+    "latency_ms": 3280
+  },
+  "answer_agent": {
+    "answer_preview": "VoLTE Retainability refers to the ability of a network to maintain VoLTE calls without abnormal terminations after they have been successfully connected. Here are the key points regarding VoLTE Retain",
+    "tokens": 1811,
+    "latency_ms": 4275,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 1. VoLTE Retainability: The Basics",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.3. Impact of TTI Bundling on VoLTE Retainability",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.12 Optimization Strategies",
+      "VOLTE Retainability - for RAG - V3 1 1 | 6.17 Best Practices for Implementing and Managing Service Specific HARQ",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.17 Best Practices"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the context provided, addressing the definition, importance, calculation, and enhancements of VoLTE Retainability without any unsupported claims.",
+    "latency_ms": 1636
+  },
+  "latency": {
+    "retrieval_ms": 7678,
+    "reasoning_ms": 3280,
+    "answer_ms": 4275,
+    "validation_ms": 1636,
+    "total_ms": 25413
+  },
+  "verdict": "PASS",
+  "total_ms": 25413
+}

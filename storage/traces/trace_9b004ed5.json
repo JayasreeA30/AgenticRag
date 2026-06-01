@@ -1,0 +1,67 @@
+{
+  "query_id": "9b004ed5",
+  "query": "What is the significance of the term APN in telecommunications?\n",
+  "timestamp": "2026-05-12T01:35:02.614655",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the significance of the term APN in telecommunications?",
+      "key_concepts": [
+        "APN",
+        "telecommunications",
+        "significance"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3211,
+    "top_scores": [
+      0.4163,
+      0.398,
+      0.4002,
+      0.4067,
+      0.4008
+    ],
+    "top_rerank_scores": [
+      -4.3605,
+      -4.5449,
+      -8.1557,
+      -9.1695,
+      -9.7556
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The term APN refers to the Access Point Name, which is critical in mobile networks for network access and service provisioning.",
+      "In VoLTE transactions, the IMS APN is a key element for setting the default point of attachment for multimedia services."
+    ],
+    "latency_ms": 3192
+  },
+  "answer_agent": {
+    "tokens": 1270,
+    "latency_ms": 4197
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 8.5,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately summarizes the significance of the APN in telecommunications and its role in VoLTE, supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3211,
+    "reasoning_ms": 3192,
+    "answer_ms": 4197,
+    "validation_ms": 3279,
+    "total_ms": 13882
+  }
+}

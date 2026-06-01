@@ -1,0 +1,99 @@
+{
+  "query_id": "f9bbabc7",
+  "timestamp": "2026-05-04T14:35:38.804858",
+  "query": "Explain the concept of default bearer and its role in VoLTE.",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the concept of default bearer and its role in VoLTE.",
+      "key_concepts": [
+        "default bearer",
+        "VoLTE",
+        "EPS bearer",
+        "IMS APN",
+        "SIP signaling",
+        "QCI 5",
+        "dedicated bearer",
+        "QCI 1",
+        "PDN connectivity",
+        "always-on IP connectivity"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 57573,
+    "top_scores": [
+      0.5846,
+      0.548,
+      0.5353,
+      0.5299,
+      0.5285
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      131,
+      133,
+      141,
+      143,
+      338,
+      122
+    ],
+    "filtered_count": 6,
+    "key_facts": [
+      "In VoLTE, IMS signaling is sent over the default bearer, while a dedicated bearer is dynamically established for the voice (RTP) traffic.",
+      "During call establishment, the UE uses the default bearer for IMS signaling and sets up a new dedicated bearer for voice.",
+      "During call reception, the network establishes a dedicated bearer for voice, with IMS signaling remaining on the default bearer.",
+      "During call clearing, the dedicated bearer used for voice is removed, while IMS signaling continues over the default bearer.",
+      "A dedicated bearer is linked to its parent default bearer using the Linked EPS Bearer Identity; the UE binds the TFT and QoS parameters to the dedicated bearer.",
+      "Message sequences explicitly show 'IMS signaling via default bearer' and 'VoLTE voice traffic via dedicated bearer.'",
+      "The same pattern applies in roaming scenarios: IMS signaling uses the default bearer and the voice dedicated bearer is removed at call end."
+    ],
+    "reasoning": "Chunks 122, 133, 141, 143, and 338 explicitly state that IMS signaling goes over the default bearer and that a separate dedicated bearer is established and removed for voice; chunk 131 explains the linkage between dedicated and default bearers (Linked EPS Bearer Identity, TFT/QoS). Chunks 267 and 266 focus only on dedicated bearer release without detailing the default bearer’s role, chunk 138 centers on PGW/PCRF procedures for dedicated bearers, and chunk 193 is largely garbled, so they were filtered out.",
+    "latency_ms": 59398
+  },
+  "answer_agent": {
+    "answer_preview": "- Concept: In VoLTE, the default bearer is the EPS bearer used to carry IMS signaling (e.g., SIP). It provides persistent signaling connectivity, while the voice media is carried on a separate, dynami",
+    "tokens": 0,
+    "latency_ms": 49348,
+    "sources": [
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.3.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.5.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.4.1 General",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.3.3 Detailed Description",
+      "VoLTE Service Description and Implementation Guidelines 1 | 3.2.5.2 Message Sequence",
+      "VoLTE Service Description and Implementation Guidelines 1 | 5.2.5.1 General"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "FAIL",
+    "overall_score": 6.8,
+    "faithfulness_score": 6,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "hallucinations": [
+      "Default bearer explicitly identified as an EPS bearer",
+      "Example of IMS signaling as SIP",
+      "Claim of 'persistent' signaling connectivity",
+      "Linkage via Linked EPS Bearer Identity",
+      "UE binding TFT and QoS parameters to the dedicated bearer",
+      "Roaming consistency claim and citation to section 5.2.5.1",
+      "Citations to section 3.2.3.3 and message sequence evidence not present in provided context"
+    ],
+    "feedback": "The core points are correct and supported: IMS signaling uses the default bearer and a dedicated bearer is established for voice during call setup and removed at release (3.2.3.1, 3.2.4.1, 3.2.5.1). However, several details are not supported by the provided context, including references to EPS/SIP, persistence, Linked EPS Bearer Identity, TFT/QoS binding, message sequence evidence, and roaming behavior. Remove these unsupported specifics to align with the source.",
+    "latency_ms": 45470
+  },
+  "latency": {
+    "retrieval_ms": 57573,
+    "reasoning_ms": 59398,
+    "llm_ms": 49348,
+    "validation_ms": 45470,
+    "total_ms": 244491
+  },
+  "verdict": "FAIL",
+  "total_ms": 244491
+}

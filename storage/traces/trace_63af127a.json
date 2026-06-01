@@ -1,0 +1,67 @@
+{
+  "query_id": "63af127a",
+  "query": "What is the primary function of Service Specific HARQ (SS-HARQ) in relation to VoLTE services?\n",
+  "timestamp": "2026-05-12T11:49:00.178195",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the primary function of Service Specific HARQ (SS-HARQ) in relation to VoLTE services?",
+      "key_concepts": [
+        "Service Specific HARQ",
+        "VoLTE services",
+        "primary function"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2967,
+    "top_scores": [
+      0.5801,
+      0.6263,
+      0.5932,
+      0.5946,
+      0.5937
+    ],
+    "top_rerank_scores": [
+      4.9394,
+      3.0856,
+      2.4686,
+      2.2108,
+      2.0147
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "SS-HARQ significantly improves VoLTE retainability by reducing call drops caused by Radio Link Failures.",
+      "Misconfiguration of SS-HARQ can lead to suboptimal VoLTE performance, meaning the benefits may not materialize."
+    ],
+    "latency_ms": 3828
+  },
+  "answer_agent": {
+    "tokens": 3427,
+    "latency_ms": 7573
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the claims made in the context regarding SS-HARQ's role in enhancing VoLTE services, with specific references to key performance indicators and potential misconfigurations. It is relevant and sufficiently detailed."
+  },
+  "latency": {
+    "retrieval_ms": 2967,
+    "reasoning_ms": 3828,
+    "answer_ms": 7573,
+    "validation_ms": 3074,
+    "total_ms": 17449
+  }
+}

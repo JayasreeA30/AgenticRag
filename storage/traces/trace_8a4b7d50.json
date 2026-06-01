@@ -1,0 +1,68 @@
+{
+  "query_id": "8a4b7d50",
+  "query": "How does TTI Bundling contribute to reducing call drops for VoLTE calls?\n",
+  "timestamp": "2026-05-12T11:19:55.103974",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does TTI Bundling contribute to reducing call drops for VoLTE calls?",
+      "key_concepts": [
+        "TTI Bundling",
+        "call drops",
+        "VoLTE calls"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3265,
+    "top_scores": [
+      0.7621,
+      0.6866,
+      0.7182,
+      0.7841,
+      0.7483
+    ],
+    "top_rerank_scores": [
+      8.3637,
+      7.7167,
+      7.4056,
+      6.993,
+      4.6923
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling enhances uplink robustness and reliability, improving the coverage and allowing users in poor radio conditions to maintain their connections.",
+      "TTI Bundling is beneficial for users at the cell edge, helping to reduce call drops due to weak uplink signals by improving the Signal-to-Interference-plus-Noise Ratio (SINR).",
+      "TTI Bundling plays a significant role in enhancing VoLTE retainability, which helps maintain active VoLTE calls without abnormal terminations."
+    ],
+    "latency_ms": 4318
+  },
+  "answer_agent": {
+    "tokens": 1943,
+    "latency_ms": 4790
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided and addresses the query about how TTI Bundling reduces call drops for VoLTE calls, providing comprehensive details on its mechanisms."
+  },
+  "latency": {
+    "retrieval_ms": 3265,
+    "reasoning_ms": 4318,
+    "answer_ms": 4790,
+    "validation_ms": 3071,
+    "total_ms": 15449
+  }
+}

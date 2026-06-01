@@ -1,0 +1,69 @@
+{
+  "query_id": "d1fed1ef",
+  "query": "What must a VoLTE UE do before performing an LTE Detach if it is not moving to another access technology that supports Voice over IMS?\n",
+  "timestamp": "2026-05-11T23:17:04.010830",
+  "retriever_agent": {
+    "plan": {
+      "query": "What must a VoLTE UE do before performing an LTE Detach if it is not moving to another access technology that supports Voice over IMS?",
+      "key_concepts": [
+        "VoLTE UE",
+        "LTE Detach",
+        "access technology",
+        "Voice over IMS"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5598,
+    "top_scores": [
+      0.7266,
+      0.8231,
+      0.6976,
+      0.6148,
+      0.6114
+    ],
+    "top_rerank_scores": [
+      10.0446,
+      8.798,
+      4.1858,
+      3.4036,
+      3.0768
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "A VoLTE UE shall automatically deregister from IMS before performing an LTE Detach, if the UE is not moving to another access technology that supports Voice over IMS.",
+      "This automatic deregistration ensures that any terminating services can be routed accordingly."
+    ],
+    "latency_ms": 2695
+  },
+  "answer_agent": {
+    "tokens": 1644,
+    "latency_ms": 2916
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 8.7,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the source context, addressing the query directly and presenting all necessary details regarding the LTE Detach process for a VoLTE UE."
+  },
+  "latency": {
+    "retrieval_ms": 5598,
+    "reasoning_ms": 2695,
+    "answer_ms": 2916,
+    "validation_ms": 1988,
+    "total_ms": 13201
+  }
+}

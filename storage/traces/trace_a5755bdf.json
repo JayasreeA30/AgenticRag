@@ -1,0 +1,66 @@
+{
+  "query_id": "a5755bdf",
+  "query": "What is IMS-AKA?",
+  "timestamp": "2026-05-11T21:58:46.938268",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is IMS-AKA?",
+      "key_concepts": [
+        "IMS-AKA",
+        "authentication",
+        "VoLTE"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5497,
+    "top_scores": [
+      0.6346,
+      0.4793,
+      0.4723,
+      0.5007,
+      0.5331
+    ],
+    "top_rerank_scores": [
+      6.4425,
+      3.0258,
+      1.3902,
+      1.008,
+      0.6219
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "IMS is the control infrastructure for supporting next generation IP Multimedia Services."
+    ],
+    "latency_ms": 1811
+  },
+  "answer_agent": {
+    "tokens": 2217,
+    "latency_ms": 4501
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately describes IMS-AKA based on the context provided, detailing its purpose, process, and relevant standards without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 5497,
+    "reasoning_ms": 1811,
+    "answer_ms": 4501,
+    "validation_ms": 2258,
+    "total_ms": 19988
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "a37702db",
+  "query": "What is the purpose of TTI Bundling in the transmission of VoLTE packets?\n",
+  "timestamp": "2026-05-12T12:27:06.639624",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the purpose of TTI Bundling in the transmission of VoLTE packets?",
+      "key_concepts": [
+        "TTI Bundling",
+        "VoLTE packets",
+        "transmission purpose"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3184,
+    "top_scores": [
+      0.7156,
+      0.6663,
+      0.7376,
+      0.71,
+      0.698
+    ],
+    "top_rerank_scores": [
+      8.6961,
+      7.3077,
+      7.1048,
+      6.9809,
+      6.319
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling enhances uplink robustness and reliability for VoLTE, especially under poor radio conditions.",
+      "TTI Bundling improves the Signal-to-Interference-plus-Noise Ratio (SINR) at the eNB receiver, reducing packet loss and call degradation."
+    ],
+    "latency_ms": 4334
+  },
+  "answer_agent": {
+    "tokens": 1705,
+    "latency_ms": 4987
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context on TTI Bundling, addressing its purpose and benefits in VoLTE packet transmission. All claims are supported by the context provided."
+  },
+  "latency": {
+    "retrieval_ms": 3184,
+    "reasoning_ms": 4334,
+    "answer_ms": 4987,
+    "validation_ms": 2931,
+    "total_ms": 15439
+  }
+}

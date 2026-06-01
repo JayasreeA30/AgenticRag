@@ -1,0 +1,66 @@
+{
+  "query_id": "8a1b6545",
+  "query": "Describe the interworking described in the 3GPP TS 29.235 standard.\n",
+  "timestamp": "2026-05-12T01:37:35.091703",
+  "retriever_agent": {
+    "plan": {
+      "query": "Describe the interworking described in the 3GPP TS 29.235 standard.",
+      "key_concepts": [
+        "interworking",
+        "3GPP TS 29.235"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4143,
+    "top_scores": [
+      0.5872,
+      0.5862,
+      0.5895,
+      0.5657,
+      0.5911
+    ],
+    "top_rerank_scores": [
+      5.3457,
+      3.6352,
+      3.1789,
+      0.7476,
+      0.0555
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Interworking of VoLTE services within the IMS domain and CS voice calls follows 3GPP specifications, including TS 29.235.",
+      "The procedures for Circuit-Switched and IMS interworking are defined by 3GPP standards."
+    ],
+    "latency_ms": 3756
+  },
+  "answer_agent": {
+    "tokens": 2227,
+    "latency_ms": 6625
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the interworking described in the 3GPP TS 29.235 standard, is relevant to the query, and provides a comprehensive overview of the components and procedures involved."
+  },
+  "latency": {
+    "retrieval_ms": 4143,
+    "reasoning_ms": 3756,
+    "answer_ms": 6625,
+    "validation_ms": 3759,
+    "total_ms": 18287
+  }
+}

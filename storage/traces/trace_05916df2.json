@@ -1,0 +1,67 @@
+{
+  "query_id": "05916df2",
+  "query": "What are some potential causes of persistent poor radio conditions in a specific sector?\n",
+  "timestamp": "2026-05-12T12:07:15.046416",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are some potential causes of persistent poor radio conditions in a specific sector?",
+      "key_concepts": [
+        "persistent poor radio conditions",
+        "sector",
+        "causes"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2985,
+    "top_scores": [
+      0.4869,
+      0.6187,
+      0.5374,
+      0.4877,
+      0.5873
+    ],
+    "top_rerank_scores": [
+      1.724,
+      1.6214,
+      -0.2664,
+      -2.1248,
+      -2.1575
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "External interference from non-cellular sources can adversely impact radio conditions.",
+      "Poor radio conditions can lead to increased handovers and signaling strain on the network."
+    ],
+    "latency_ms": 3712
+  },
+  "answer_agent": {
+    "tokens": 2681,
+    "latency_ms": 5306
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 9,
+    "overall_score": 9.0,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the potential causes of poor radio conditions as outlined in the source context, with all claims supported by the provided sections. It fully addresses the query and includes comprehensive details for each cause."
+  },
+  "latency": {
+    "retrieval_ms": 2985,
+    "reasoning_ms": 3712,
+    "answer_ms": 5306,
+    "validation_ms": 2711,
+    "total_ms": 14718
+  }
+}

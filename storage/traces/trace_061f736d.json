@@ -1,0 +1,69 @@
+{
+  "query_id": "061f736d",
+  "query": "What recommendations are made to isolate the impact of conflicting SON features?\n",
+  "timestamp": "2026-05-12T12:36:06.810373",
+  "retriever_agent": {
+    "plan": {
+      "query": "What recommendations are made to isolate the impact of conflicting SON features?",
+      "key_concepts": [
+        "recommendations",
+        "isolate",
+        "impact",
+        "conflicting SON features"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3998,
+    "top_scores": [
+      0.4485,
+      0.2326,
+      0.2233,
+      0.2653,
+      0.2011
+    ],
+    "top_rerank_scores": [
+      4.7971,
+      -6.9468,
+      -8.2792,
+      -8.7585,
+      -8.8198
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 discusses the potential overload of signaling when SON features conflict, emphasizing the need to review active SON and ANR features to isolate their impacts.",
+      "Chunk 3 highlights the importance of understanding and configuring interactions between different mobility features to prioritize them effectively and minimize negative impacts."
+    ],
+    "latency_ms": 3987
+  },
+  "answer_agent": {
+    "tokens": 1645,
+    "latency_ms": 6312
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the recommendations from the source context regarding the isolation of conflicting SON features. Each claim is supported, and the answer addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3998,
+    "reasoning_ms": 3987,
+    "answer_ms": 6312,
+    "validation_ms": 2641,
+    "total_ms": 16943
+  }
+}

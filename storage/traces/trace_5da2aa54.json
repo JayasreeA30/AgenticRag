@@ -1,0 +1,77 @@
+{
+  "query_id": "5da2aa54",
+  "timestamp": "2026-05-03T08:51:15.876324",
+  "query": "What causes abnormal E-RAB releases in VoLTE?",
+  "retriever_agent": {
+    "plan": {
+      "query": "What causes abnormal E-RAB releases in VoLTE?",
+      "key_concepts": [
+        "abnormal E-RAB releases",
+        "VoLTE",
+        "causes"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 4898,
+    "top_scores": [
+      0.6617,
+      0.5832,
+      0.5765,
+      0.5622,
+      0.5596
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      1,
+      3,
+      9,
+      7
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "Increased VoLTE Call Drop Rate is a primary symptom indicating abnormal E-RAB releases.",
+      "Abnormal E-RAB releases can be caused by issues at the radio interface, such as 'UE Lost' or Radio Link Failure.",
+      "E-RAB releases may be initiated by the eNodeB or the MME, and specific counters like pmErabRelAbnormalEnbQci1 track these occurrences."
+    ],
+    "reasoning": "The retained chunks provide direct references to symptoms and causes of abnormal E-RAB releases in VoLTE. They highlight the connection between abnormal drops, underlying network issues, and specific counters that monitor these events.",
+    "latency_ms": 3728
+  },
+  "answer_agent": {
+    "answer_preview": "Abnormal E-RAB (Evolved Radio Access Bearer) releases in VoLTE (Voice over LTE) can primarily be attributed to the following factors:\n\n- **Increased Call Drop Rate**: A noticeable increase in the VoLT",
+    "tokens": 0,
+    "latency_ms": 3879,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 14.8.1 Increased VoLTE Call Drop Rate",
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.11 Probable Root Causes and Confirmation Methods",
+      "VOLTE Retainability - for RAG - V3 1 1 | 15.15.1. Ericsson",
+      "VOLTE Retainability - for RAG - V3 1 1 | 10.15.1 Ericsson",
+      "VOLTE Retainability - for RAG - V3 1 1 | 12.15.1 Ericsson"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the causes of abnormal E-RAB releases in VoLTE as described in the source context. Each claim is supported by the relevant sections, and the answer addresses the query effectively.",
+    "latency_ms": 1941
+  },
+  "latency": {
+    "retrieval_ms": 4898,
+    "reasoning_ms": 3728,
+    "llm_ms": 3879,
+    "validation_ms": 1941,
+    "total_ms": 19217
+  },
+  "verdict": "PASS",
+  "total_ms": 19217
+}

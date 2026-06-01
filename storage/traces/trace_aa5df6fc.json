@@ -1,0 +1,68 @@
+{
+  "query_id": "aa5df6fc",
+  "query": "What is the purpose of translating E.164 numbers to SIP URIs in IMS networks?\n",
+  "timestamp": "2026-05-12T02:09:58.737505",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the purpose of translating E.164 numbers to SIP URIs in IMS networks?",
+      "key_concepts": [
+        "E.164 numbers",
+        "SIP URIs",
+        "IMS networks",
+        "translation purpose"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3743,
+    "top_scores": [
+      0.7257,
+      0.6993,
+      0.6937,
+      0.549,
+      0.6043
+    ],
+    "top_rerank_scores": [
+      8.071,
+      6.8057,
+      6.6486,
+      4.3047,
+      3.696
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Translation of E.164 numbers to SIP URIs enables message routing of IMS sessions through DNS.",
+      "Number Resolution is necessary to direct traffic to the correct network and address, correcting for number portability."
+    ],
+    "latency_ms": 2989
+  },
+  "answer_agent": {
+    "tokens": 1694,
+    "latency_ms": 5014
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the purpose of translating E.164 numbers to SIP URIs in IMS networks, supports claims with context references, and comprehensively addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 3743,
+    "reasoning_ms": 2989,
+    "answer_ms": 5014,
+    "validation_ms": 2253,
+    "total_ms": 14006
+  }
+}

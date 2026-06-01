@@ -1,0 +1,68 @@
+{
+  "query_id": "3caf6a85",
+  "query": "How can the functionality of MT-RRE impact the success of RRC Connection Reestablishment?\n",
+  "timestamp": "2026-05-12T10:49:37.057268",
+  "retriever_agent": {
+    "plan": {
+      "query": "How can the functionality of MT-RRE impact the success of RRC Connection Reestablishment?",
+      "key_concepts": [
+        "MT-RRE",
+        "RRC Connection Reestablishment",
+        "functionality",
+        "impact"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3411,
+    "top_scores": [
+      0.691,
+      0.6541,
+      0.7166,
+      0.6436,
+      0.7059
+    ],
+    "top_rerank_scores": [
+      5.8909,
+      4.5574,
+      4.377,
+      3.4508,
+      2.8125
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "MT-RRE increases the probability of successful RRC connection re-establishment, particularly when the UE connects to a cell without an X2 link to the source eNB.",
+      "Absence or misconfiguration of MT-RRE can lead to a decreased Drop Avoidance Rate, adversely affecting VoLTE call continuity."
+    ],
+    "latency_ms": 3467
+  },
+  "answer_agent": {
+    "tokens": 2186,
+    "latency_ms": 5222
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context's claims about the impact of MT-RRE on RRC Connection Reestablishment, addressing how it increases success rates and supports VoLTE continuity, with no unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3411,
+    "reasoning_ms": 3467,
+    "answer_ms": 5222,
+    "validation_ms": 3282,
+    "total_ms": 15385
+  }
+}

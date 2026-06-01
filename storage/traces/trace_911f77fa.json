@@ -1,0 +1,68 @@
+{
+  "query_id": "911f77fa",
+  "query": "What are the implications of UE non-response and network congestion on the RRC procedures?\n",
+  "timestamp": "2026-05-12T10:50:34.071908",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the implications of UE non-response and network congestion on the RRC procedures?",
+      "key_concepts": [
+        "UE non-response",
+        "network congestion",
+        "RRC procedures"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3540,
+    "top_scores": [
+      0.5734,
+      0.5538,
+      0.6138,
+      0.5893,
+      0.5667
+    ],
+    "top_rerank_scores": [
+      3.3203,
+      2.7673,
+      2.3223,
+      2.1426,
+      1.8122
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Poor UL coverage can lead to non-response of the UE, causing RRC messages to not be successfully decoded, which affects procedures such as handovers.",
+      "If both UE and eNB are under high load, handling additional RRC messages can delay critical RRC procedures, impacting overall network performance."
+    ],
+    "latency_ms": 3675
+  },
+  "answer_agent": {
+    "tokens": 2258,
+    "latency_ms": 5423
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately addresses the implications of UE non-response and network congestion on RRC procedures, supported by relevant context from the source. It effectively explains the impacts on VoLTE services and highlights critical points without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3540,
+    "reasoning_ms": 3675,
+    "answer_ms": 5423,
+    "validation_ms": 3277,
+    "total_ms": 15919
+  }
+}

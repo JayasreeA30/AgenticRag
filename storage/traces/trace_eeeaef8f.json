@@ -1,0 +1,68 @@
+{
+  "query_id": "eeeaef8f",
+  "query": "v",
+  "timestamp": "2026-05-12T01:24:25.045986",
+  "retriever_agent": {
+    "plan": {
+      "query": "v",
+      "key_concepts": [
+        "VoLTE",
+        "service",
+        "implementation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3154,
+    "top_scores": [
+      0.2841,
+      0.2951,
+      0.2882,
+      0.2856,
+      0.3177
+    ],
+    "top_rerank_scores": [
+      2.1389,
+      1.0908,
+      -2.2839,
+      -3.1813,
+      -7.5556
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 discusses message sequences relevant to VoLTE.",
+      "Chunk 2 addresses security aspects related to VoLTE implementation."
+    ],
+    "latency_ms": 3466
+  },
+  "answer_agent": {
+    "tokens": 924,
+    "latency_ms": 3700
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately summarizes relevant sections of the VoLTE guidelines, supporting the claims made with proper references. It addresses the query appropriately."
+  },
+  "latency": {
+    "retrieval_ms": 3154,
+    "reasoning_ms": 3466,
+    "answer_ms": 3700,
+    "validation_ms": 3164,
+    "total_ms": 13493
+  }
+}

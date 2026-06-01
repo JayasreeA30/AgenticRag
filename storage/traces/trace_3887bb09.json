@@ -1,0 +1,68 @@
+{
+  "query_id": "3887bb09",
+  "query": "How are \"RAN\" and \"RAT\" related to the overall operation of telecommunications, including their specific meanings?\n",
+  "timestamp": "2026-05-12T00:27:33.540990",
+  "retriever_agent": {
+    "plan": {
+      "query": "How are \"RAN\" and \"RAT\" related to the overall operation of telecommunications, including their specific meanings?",
+      "key_concepts": [
+        "RAN",
+        "RAT",
+        "telecommunications",
+        "meanings"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3909,
+    "top_scores": [
+      0.3433,
+      0.3811,
+      0.3538,
+      0.3544,
+      0.3686
+    ],
+    "top_rerank_scores": [
+      -9.1084,
+      -10.2156,
+      -10.2553,
+      -10.4793,
+      -10.8522
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [],
+    "latency_ms": 2886
+  },
+  "answer_agent": {
+    "tokens": 1245,
+    "latency_ms": 5013
+  },
+  "validation_agent": {
+    "is_faithful": false,
+    "hallucinations": [
+      "The answer provides detailed definitions and explanations of RAN and RAT, which are not found in the provided context."
+    ],
+    "faithfulness_score": 5,
+    "relevance_score": 6,
+    "completeness_score": 7,
+    "overall_score": 6.0,
+    "verdict": "FAIL",
+    "feedback": "The answer contains unsupported claims and does not align with the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3909,
+    "reasoning_ms": 2886,
+    "answer_ms": 5013,
+    "validation_ms": 2928,
+    "total_ms": 14743
+  }
+}

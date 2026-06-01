@@ -1,0 +1,67 @@
+{
+  "query_id": "e15eb912",
+  "query": "How does the Cx interface support IMS registration?",
+  "timestamp": "2026-05-11T14:10:01.006488",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the Cx interface support IMS registration?",
+      "key_concepts": [
+        "Cx interface",
+        "IMS registration",
+        "support"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 6217,
+    "top_scores": [
+      0.622,
+      0.4847,
+      0.4557,
+      0.4812,
+      0.5686
+    ],
+    "top_rerank_scores": [
+      8.2938,
+      1.4617,
+      0.0653,
+      0.0104,
+      -0.459
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The Cx interface enables IMS registration and passing of subscriber data to the S-CSCF using the Diameter protocol.",
+      "The I-CSCF interrogates the HSS to determine which suitable S-CSCF to route the request for IMS registration."
+    ],
+    "latency_ms": 2123
+  },
+  "answer_agent": {
+    "tokens": 1703,
+    "latency_ms": 4170
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately represents the context regarding the Cx interface and its role in IMS registration, properly cites sources, and provides a complete overview."
+  },
+  "latency": {
+    "retrieval_ms": 6217,
+    "reasoning_ms": 2123,
+    "answer_ms": 4170,
+    "validation_ms": 1950,
+    "total_ms": 21888
+  }
+}

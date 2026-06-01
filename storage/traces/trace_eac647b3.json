@@ -1,0 +1,67 @@
+{
+  "query_id": "eac647b3",
+  "query": "What role does TTI Bundling play in the context of RRC procedures?\n",
+  "timestamp": "2026-05-12T13:07:11.922074",
+  "retriever_agent": {
+    "plan": {
+      "query": "What role does TTI Bundling play in the context of RRC procedures?",
+      "key_concepts": [
+        "TTI Bundling",
+        "RRC procedures"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3931,
+    "top_scores": [
+      0.695,
+      0.7065,
+      0.6412,
+      0.5164,
+      0.626
+    ],
+    "top_rerank_scores": [
+      5.8405,
+      5.6877,
+      4.4467,
+      4.1616,
+      4.1507
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling is applicable during RRC connection re-establishment procedures, aiding UEs in challenging UL conditions.",
+      "TTI Bundling can be activated immediately after an RRC connection re-establishment, which is crucial for UEs trying to recover from dropped calls."
+    ],
+    "latency_ms": 3615
+  },
+  "answer_agent": {
+    "tokens": 1874,
+    "latency_ms": 5834
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the role of TTI Bundling in RRC procedures as supported by the source context. All claims are substantiated and appropriately addressed."
+  },
+  "latency": {
+    "retrieval_ms": 3931,
+    "reasoning_ms": 3615,
+    "answer_ms": 5834,
+    "validation_ms": 2284,
+    "total_ms": 15669
+  }
+}

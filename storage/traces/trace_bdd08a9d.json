@@ -1,0 +1,70 @@
+{
+  "query_id": "bdd08a9d",
+  "query": "How does the support for wildcard PSIs in HSS relate to the need for proper SIP request routing in dial-in conferencing?\n",
+  "timestamp": "2026-05-12T00:31:31.491651",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the support for wildcard PSIs in HSS relate to the need for proper SIP request routing in dial-in conferencing?",
+      "key_concepts": [
+        "wildcard PSIs",
+        "HSS",
+        "SIP request routing",
+        "dial-in conferencing"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4507,
+    "top_scores": [
+      0.6618,
+      0.5346,
+      0.5422,
+      0.5391,
+      0.526
+    ],
+    "top_rerank_scores": [
+      1.2482,
+      -3.9478,
+      -4.8697,
+      -5.1411,
+      -5.1958
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Support for wildcard PSIs in HSS is mentioned, which may impact SIP request routing decisions."
+    ],
+    "latency_ms": 3643
+  },
+  "answer_agent": {
+    "tokens": 2919,
+    "latency_ms": 5859
+  },
+  "validation_agent": {
+    "is_faithful": false,
+    "hallucinations": [
+      "The generated answer states that wildcard PSIs enhance SIP request routing for dial-in conferencing, but the source context does not provide specific information that directly connects wildcard PSIs to dial-in conferencing scenarios."
+    ],
+    "faithfulness_score": 5,
+    "relevance_score": 7,
+    "completeness_score": 6,
+    "overall_score": 6,
+    "verdict": "FAIL",
+    "feedback": "The answer makes unsupported claims regarding the relationship between wildcard PSIs and dial-in conferencing, leading to a low faithfulness score."
+  },
+  "latency": {
+    "retrieval_ms": 4507,
+    "reasoning_ms": 3643,
+    "answer_ms": 5859,
+    "validation_ms": 2910,
+    "total_ms": 16923
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "query_id": "da0fac46",
+  "query": "How are user identities generated in IMS?",
+  "timestamp": "2026-05-11T22:11:01.831496",
+  "retriever_agent": {
+    "plan": {
+      "query": "How are user identities generated in IMS?",
+      "key_concepts": [
+        "user identities",
+        "IMS",
+        "generation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 6102,
+    "top_scores": [
+      0.67,
+      0.64,
+      0.462,
+      0.5282,
+      0.4683
+    ],
+    "top_rerank_scores": [
+      1.9008,
+      1.4902,
+      -0.6905,
+      -0.6954,
+      -2.4203
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The IMS Public User Identity can be represented as an Alphanumeric SIP-URI or MSISDN formatted as a SIP-URI.",
+      "The IMS Private User Identity can be represented as a NAI, which includes a username and realm, and there are specific identifiers for the network access type."
+    ],
+    "latency_ms": 3555
+  },
+  "answer_agent": {
+    "tokens": 2874,
+    "latency_ms": 3787
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context about how user identities are generated in IMS, specifically mentioning the formats for public and private user identities and their derivation during the registration process."
+  },
+  "latency": {
+    "retrieval_ms": 6102,
+    "reasoning_ms": 3555,
+    "answer_ms": 3787,
+    "validation_ms": 1924,
+    "total_ms": 15376
+  }
+}

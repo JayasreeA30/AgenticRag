@@ -1,0 +1,68 @@
+{
+  "query_id": "56744716",
+  "query": "What is the scope of interworking in relation to a single operator's VoLTE network and its circuit-switched (CS) network?\n",
+  "timestamp": "2026-05-12T00:24:59.222765",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the scope of interworking in relation to a single operator's VoLTE network and its circuit-switched (CS) network?",
+      "key_concepts": [
+        "interworking",
+        "VoLTE network",
+        "circuit-switched network"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3880,
+    "top_scores": [
+      0.7086,
+      0.486,
+      0.5571,
+      0.5618,
+      0.5626
+    ],
+    "top_rerank_scores": [
+      6.7796,
+      6.1088,
+      3.728,
+      2.5198,
+      0.0229
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The implementation of VoLTE is likely to be self-contained within a single operator's domain, with interworking between the VoLTE network and the circuit-switched network included in the scope.",
+      "Interworking of VoLTE services within the IMS domain is specified according to 3GPP specifications, detailing how VoLTE services and CS voice calls interoperate for a single operator."
+    ],
+    "latency_ms": 4221
+  },
+  "answer_agent": {
+    "tokens": 1847,
+    "latency_ms": 5231
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided regarding the interworking of VoLTE and CS networks, detailing key aspects and technical components, thus addressing the query effectively."
+  },
+  "latency": {
+    "retrieval_ms": 3880,
+    "reasoning_ms": 4221,
+    "answer_ms": 5231,
+    "validation_ms": 3851,
+    "total_ms": 24104
+  }
+}

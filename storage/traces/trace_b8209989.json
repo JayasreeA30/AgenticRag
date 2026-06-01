@@ -1,0 +1,67 @@
+{
+  "query_id": "b8209989",
+  "query": "Why is monitoring specific KPIs important in relation to uplink performance?\n",
+  "timestamp": "2026-05-12T12:10:29.582575",
+  "retriever_agent": {
+    "plan": {
+      "query": "Why is monitoring specific KPIs important in relation to uplink performance?",
+      "key_concepts": [
+        "monitoring KPIs",
+        "uplink performance"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3988,
+    "top_scores": [
+      0.6723,
+      0.5382,
+      0.6926,
+      0.5634,
+      0.6511
+    ],
+    "top_rerank_scores": [
+      8.8362,
+      6.1753,
+      3.7313,
+      2.6773,
+      2.5592
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Monitoring specific KPIs is essential to assess baseline performance and identify issues related to Uplink Target PSD RX.",
+      "Monitoring KPIs helps diagnose issues related to high UL RSSI and verifies the effectiveness of optimization actions."
+    ],
+    "latency_ms": 3659
+  },
+  "answer_agent": {
+    "tokens": 1200,
+    "latency_ms": 5326
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context, covering the significance of monitoring KPIs for uplink performance in several aspects, without introducing any unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3988,
+    "reasoning_ms": 3659,
+    "answer_ms": 5326,
+    "validation_ms": 3583,
+    "total_ms": 16560
+  }
+}

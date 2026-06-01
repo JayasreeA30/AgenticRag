@@ -1,0 +1,68 @@
+{
+  "query_id": "89c3ce91",
+  "query": "What is the role of MGCF and BGCF in VoLTE?",
+  "timestamp": "2026-05-11T20:26:33.534820",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the role of MGCF and BGCF in VoLTE?",
+      "key_concepts": [
+        "MGCF",
+        "BGCF",
+        "VoLTE",
+        "role"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5987,
+    "top_scores": [
+      0.5336,
+      0.5316,
+      0.5084,
+      0.53,
+      0.539
+    ],
+    "top_rerank_scores": [
+      4.9058,
+      4.3124,
+      4.058,
+      3.6256,
+      2.7435
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The BGCF determines the target MGCF for calls originating on VoLTE that need to break out to the CS network.",
+      "The MGCF is responsible for handling calls entering the VoLTE domain from the CS network and routes them to the appropriate components."
+    ],
+    "latency_ms": 2944
+  },
+  "answer_agent": {
+    "tokens": 2224,
+    "latency_ms": 7046
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the roles of MGCF and BGCF in VoLTE and provides sufficient details supported by the source context."
+  },
+  "latency": {
+    "retrieval_ms": 5987,
+    "reasoning_ms": 2944,
+    "answer_ms": 7046,
+    "validation_ms": 2133,
+    "total_ms": 22228
+  }
+}

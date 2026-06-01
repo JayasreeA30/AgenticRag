@@ -1,0 +1,68 @@
+{
+  "query_id": "ea7ee98f",
+  "query": "v",
+  "timestamp": "2026-05-12T11:13:34.044360",
+  "retriever_agent": {
+    "plan": {
+      "query": "v",
+      "key_concepts": [
+        "VoLTE",
+        "service",
+        "guidelines"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2521,
+    "top_scores": [
+      0.2841,
+      0.2951,
+      0.2882,
+      0.2856,
+      0.3177
+    ],
+    "top_rerank_scores": [
+      2.1389,
+      1.0908,
+      -2.2839,
+      -3.1813,
+      -7.5556
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 discusses message sequence relevant to VoLTE.",
+      "Chunk 2 addresses security in VoLTE context."
+    ],
+    "latency_ms": 3327
+  },
+  "answer_agent": {
+    "tokens": 1004,
+    "latency_ms": 5003
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer correctly summarizes key points from the source context without introducing unsupported claims, addressing the query adequately and providing relevant sections."
+  },
+  "latency": {
+    "retrieval_ms": 2521,
+    "reasoning_ms": 3327,
+    "answer_ms": 5003,
+    "validation_ms": 2662,
+    "total_ms": 13526
+  }
+}

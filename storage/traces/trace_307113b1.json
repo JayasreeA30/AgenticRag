@@ -1,0 +1,67 @@
+{
+  "query_id": "307113b1",
+  "query": "What factors should be reviewed for effective SCell management to prevent unnecessary configurations?\n",
+  "timestamp": "2026-05-12T11:37:38.353032",
+  "retriever_agent": {
+    "plan": {
+      "query": "What factors should be reviewed for effective SCell management to prevent unnecessary configurations?",
+      "key_concepts": [
+        "SCell management",
+        "effective management",
+        "prevent unnecessary configurations"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3393,
+    "top_scores": [
+      0.5216,
+      0.5237,
+      0.392,
+      0.4822,
+      0.4651
+    ],
+    "top_rerank_scores": [
+      0.7352,
+      -0.7042,
+      -0.7401,
+      -1.0321,
+      -1.6086
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 emphasizes the importance of properly configured timers to avoid aggressive SCell management that can lead to service issues.",
+      "Chunk 2 discusses potential problems related to SCell configurations, specifically mentioning how having too many SCells can lead to conflicts in SCell activations and affects deactivation logic."
+    ],
+    "latency_ms": 3339
+  },
+  "answer_agent": {
+    "tokens": 3581,
+    "latency_ms": 5800
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the factors mentioned in the source context for effective SCell management in VoLTE, without any unsupported claims, and it comprehensively addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 3393,
+    "reasoning_ms": 3339,
+    "answer_ms": 5800,
+    "validation_ms": 2702,
+    "total_ms": 15240
+  }
+}

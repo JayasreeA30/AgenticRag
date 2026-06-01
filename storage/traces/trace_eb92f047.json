@@ -1,0 +1,68 @@
+{
+  "query_id": "eb92f047",
+  "query": "v",
+  "timestamp": "2026-05-12T11:41:07.103591",
+  "retriever_agent": {
+    "plan": {
+      "query": "v",
+      "key_concepts": [
+        "VoLTE",
+        "service",
+        "implementation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2747,
+    "top_scores": [
+      0.2841,
+      0.2951,
+      0.2882,
+      0.2856,
+      0.3177
+    ],
+    "top_rerank_scores": [
+      2.1389,
+      1.0908,
+      -2.2839,
+      -3.1813,
+      -7.5556
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 discusses message sequences relevant to VoLTE.",
+      "Chunk 2 addresses security aspects in the context of VoLTE."
+    ],
+    "latency_ms": 2906
+  },
+  "answer_agent": {
+    "tokens": 938,
+    "latency_ms": 4092
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 9,
+    "verdict": "PASS",
+    "feedback": "The answer accurately summarizes relevant sections related to VoLTE based on the context provided. Although it starts by addressing the lack of specificity in the query, it still offers pertinent details about message sequences and security measures. Adding a sentence about the importance of these elements in VoLTE could enhance completeness."
+  },
+  "latency": {
+    "retrieval_ms": 2747,
+    "reasoning_ms": 2906,
+    "answer_ms": 4092,
+    "validation_ms": 3242,
+    "total_ms": 12992
+  }
+}

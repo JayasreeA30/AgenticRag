@@ -1,0 +1,69 @@
+{
+  "query_id": "beb6c83f",
+  "query": "Explain how the 3GPP specifications related to RRC procedures and VoLTE charging are interconnected in ensuring service reliability.\n",
+  "timestamp": "2026-05-12T12:44:05.814468",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain how the 3GPP specifications related to RRC procedures and VoLTE charging are interconnected in ensuring service reliability.",
+      "key_concepts": [
+        "3GPP specifications",
+        "RRC procedures",
+        "VoLTE charging",
+        "service reliability"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3706,
+    "top_scores": [
+      0.6415,
+      0.6671,
+      0.5869,
+      0.5689,
+      0.5883
+    ],
+    "top_rerank_scores": [
+      4.8183,
+      4.7465,
+      4.4574,
+      3.6643,
+      3.4512
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "3GPP TS 36.331 defines core RRC procedures which are vital for ensuring service reliability in VoLTE.",
+      "Key RRC procedures such as Connection Re-establishment and DRX configuration are crucial for VoLTE retainability."
+    ],
+    "latency_ms": 3003
+  },
+  "answer_agent": {
+    "tokens": 3818,
+    "latency_ms": 7352
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer effectively addresses the query by accurately explaining the interconnection between RRC procedures and VoLTE charging based on the relevant 3GPP specifications. It covers key points, backed by appropriate sources, without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3706,
+    "reasoning_ms": 3003,
+    "answer_ms": 7352,
+    "validation_ms": 2773,
+    "total_ms": 16837
+  }
+}

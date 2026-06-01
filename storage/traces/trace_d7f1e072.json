@@ -1,0 +1,69 @@
+{
+  "query_id": "d7f1e072",
+  "query": "What are the primary methods to analyze VoLTE call quality issues as mentioned in the provided content?\n",
+  "timestamp": "2026-05-12T09:04:38.178227",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the primary methods to analyze VoLTE call quality issues as mentioned in the provided content?",
+      "key_concepts": [
+        "VoLTE",
+        "call quality",
+        "analysis methods"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3632,
+    "top_scores": [
+      0.6696,
+      0.5871,
+      0.6081,
+      0.6469,
+      0.588
+    ],
+    "top_rerank_scores": [
+      4.6596,
+      2.663,
+      2.0585,
+      0.9935,
+      0.6164
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "KPI monitoring, counter analysis, trace analysis, and parameter audits are essential methods to detect VoLTE call quality issues.",
+      "Tracking and categorizing customer complaints related to VoLTE issues can help identify problem areas.",
+      "Call Detail Record (CDR) analysis is crucial for examining reasons for dropped VoLTE calls, including radio link failures."
+    ],
+    "latency_ms": 3955
+  },
+  "answer_agent": {
+    "tokens": 3807,
+    "latency_ms": 5109
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the primary methods for analyzing VoLTE call quality issues as detailed in the source context. Each method mentioned is supported by specific sections of the context, confirming the claims made in the answer are valid and complete."
+  },
+  "latency": {
+    "retrieval_ms": 3632,
+    "reasoning_ms": 3955,
+    "answer_ms": 5109,
+    "validation_ms": 3092,
+    "total_ms": 15792
+  }
+}

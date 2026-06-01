@@ -1,0 +1,69 @@
+{
+  "query_id": "efbefc63",
+  "query": "How do cell-specific parameters in Nokia systems relate to uplink power control, particularly for VoLTE?\n",
+  "timestamp": "2026-05-12T10:25:01.286592",
+  "retriever_agent": {
+    "plan": {
+      "query": "How do cell-specific parameters in Nokia systems relate to uplink power control, particularly for VoLTE?",
+      "key_concepts": [
+        "cell-specific parameters",
+        "Nokia systems",
+        "uplink power control",
+        "VoLTE"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4984,
+    "top_scores": [
+      0.7376,
+      0.7125,
+      0.8252,
+      0.6375,
+      0.6509
+    ],
+    "top_rerank_scores": [
+      5.8908,
+      5.6447,
+      5.5814,
+      4.917,
+      4.6209
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The adjustment of uplink power control for VoLTE UEs is made by modifying parameters related to the POP USCH,c (j) component of the UL power control formula.",
+      "Nokia systems use cell-specific nominal power levels and QCI-specific offsets for uplink power control, impacting VoLTE performance."
+    ],
+    "latency_ms": 2848
+  },
+  "answer_agent": {
+    "tokens": 2715,
+    "latency_ms": 8586
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately reflects the source context regarding cell-specific parameters affecting uplink power control for VoLTE in Nokia systems. All claims are supported and relevant to the query."
+  },
+  "latency": {
+    "retrieval_ms": 4984,
+    "reasoning_ms": 2848,
+    "answer_ms": 8586,
+    "validation_ms": 2127,
+    "total_ms": 18567
+  }
+}

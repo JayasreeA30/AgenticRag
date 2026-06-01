@@ -1,0 +1,67 @@
+{
+  "query_id": "6269d12c",
+  "query": "What role does the ENUM database play in the process of routing calls to destination parties?\n",
+  "timestamp": "2026-05-12T01:27:19.874214",
+  "retriever_agent": {
+    "plan": {
+      "query": "What role does the ENUM database play in the process of routing calls to destination parties?",
+      "key_concepts": [
+        "ENUM database",
+        "routing calls",
+        "destination parties"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3640,
+    "top_scores": [
+      0.7835,
+      0.6933,
+      0.6014,
+      0.6753,
+      0.5936
+    ],
+    "top_rerank_scores": [
+      5.5481,
+      2.767,
+      2.5932,
+      2.325,
+      1.9596
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "The ENUM database is utilized during the setup of person-to-person sessions to facilitate call routing.",
+      "There is uncertainty in routing traffic to E.164 numbers without ENUM due to the coexistence of IMS and legacy technologies."
+    ],
+    "latency_ms": 3675
+  },
+  "answer_agent": {
+    "tokens": 1903,
+    "latency_ms": 5523
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the role of the ENUM database in routing calls, supported by relevant context. It addresses the query thoroughly and discusses key functions without unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3640,
+    "reasoning_ms": 3675,
+    "answer_ms": 5523,
+    "validation_ms": 3190,
+    "total_ms": 16033
+  }
+}

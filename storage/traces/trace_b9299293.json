@@ -1,0 +1,69 @@
+{
+  "query_id": "b9299293",
+  "query": "How does the prioritization of QCI 1 for conversational voice impact the management of SCells in VoLTE-optimized carrier aggregation?\n",
+  "timestamp": "2026-05-12T12:31:30.320755",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the prioritization of QCI 1 for conversational voice impact the management of SCells in VoLTE-optimized carrier aggregation?",
+      "key_concepts": [
+        "QCI 1",
+        "conversational voice",
+        "management of SCells",
+        "VoLTE-optimized carrier aggregation"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3760,
+    "top_scores": [
+      0.601,
+      0.7042,
+      0.6281,
+      0.6278,
+      0.6464
+    ],
+    "top_rerank_scores": [
+      3.3308,
+      2.7319,
+      2.6905,
+      2.6197,
+      2.2382
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 explains the role of 3GPP specifications in managing SCells, which are crucial for understanding the prioritization of QCI 1 in VoLTE.",
+      "Chunk 3 discusses the impact of unmanaged Carrier Aggregation on VoLTE retainability, which is relevant when considering QCI 1's prioritization for conversational voice."
+    ],
+    "latency_ms": 3864
+  },
+  "answer_agent": {
+    "tokens": 3361,
+    "latency_ms": 6705
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the claims supported by the source context regarding the prioritization of QCI 1 for conversational voice and its impact on SCell management in VoLTE. All points made are relevant and substantiated by the provided sources."
+  },
+  "latency": {
+    "retrieval_ms": 3760,
+    "reasoning_ms": 3864,
+    "answer_ms": 6705,
+    "validation_ms": 2892,
+    "total_ms": 17223
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "178a4acb",
+  "query": "In what ways does TTI Bundling enhance the effective cell range for services like VoLTE?\n",
+  "timestamp": "2026-05-12T11:20:57.097448",
+  "retriever_agent": {
+    "plan": {
+      "query": "In what ways does TTI Bundling enhance the effective cell range for services like VoLTE?",
+      "key_concepts": [
+        "TTI Bundling",
+        "effective cell range",
+        "VoLTE services"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 2886,
+    "top_scores": [
+      0.7613,
+      0.7626,
+      0.6972,
+      0.7226,
+      0.6592
+    ],
+    "top_rerank_scores": [
+      8.7796,
+      6.0666,
+      4.8101,
+      4.7131,
+      4.5186
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "TTI Bundling enhances uplink link robustness and reliability, improving coverage and extending the effective cell range for VoLTE services.",
+      "It is particularly beneficial for users at the cell edge, where low signal conditions make uplink transmissions more error-prone."
+    ],
+    "latency_ms": 3584
+  },
+  "answer_agent": {
+    "tokens": 2173,
+    "latency_ms": 6371
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 9,
+    "overall_score": 9,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the claims made in the source context regarding TTI Bundling's benefits for VoLTE, fully addressing the query with comprehensive details."
+  },
+  "latency": {
+    "retrieval_ms": 2886,
+    "reasoning_ms": 3584,
+    "answer_ms": 6371,
+    "validation_ms": 2869,
+    "total_ms": 15713
+  }
+}

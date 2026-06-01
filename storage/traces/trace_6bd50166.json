@@ -1,0 +1,68 @@
+{
+  "query_id": "6bd50166",
+  "query": "What is an alternative to Single Radio Voice Call Continuity (SRVCC) for maintaining VoLTE service, and what does GSMA recommend about it?\n",
+  "timestamp": "2026-05-11T23:34:29.393516",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is an alternative to Single Radio Voice Call Continuity (SRVCC) for maintaining VoLTE service, and what does GSMA recommend about it?",
+      "key_concepts": [
+        "alternative to SRVCC",
+        "maintaining VoLTE service",
+        "GSMA recommendations"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 5469,
+    "top_scores": [
+      0.6602,
+      0.6164,
+      0.6126,
+      0.6186,
+      0.6072
+    ],
+    "top_rerank_scores": [
+      5.3267,
+      3.9416,
+      2.2462,
+      1.845,
+      1.511
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "PS Handover is an alternative to SRVCC for maintaining VoLTE service in the IMS domain, as defined by GSMA PRD IR.58.",
+      "PS Handover aims to provide mobility from LTE and maintain VoLTE service continuity."
+    ],
+    "latency_ms": 3138
+  },
+  "answer_agent": {
+    "tokens": 2083,
+    "latency_ms": 3176
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes PS Handover as an alternative to SRVCC, aligns with GSMA recommendations, and addresses the query thoroughly."
+  },
+  "latency": {
+    "retrieval_ms": 5469,
+    "reasoning_ms": 3138,
+    "answer_ms": 3176,
+    "validation_ms": 1739,
+    "total_ms": 13531
+  }
+}

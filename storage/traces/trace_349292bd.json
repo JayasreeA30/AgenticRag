@@ -1,0 +1,68 @@
+{
+  "query_id": "349292bd",
+  "query": "Describe the process and significance of signaling messages that take place when QOS preconditions are not met at either side during a voice call establishment.\n",
+  "timestamp": "2026-05-12T02:02:08.229096",
+  "retriever_agent": {
+    "plan": {
+      "query": "Describe the process and significance of signaling messages that take place when QOS preconditions are not met at either side during a voice call establishment.",
+      "key_concepts": [
+        "signaling messages",
+        "QOS preconditions",
+        "voice call establishment"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4501,
+    "top_scores": [
+      0.6916,
+      0.601,
+      0.5804,
+      0.5503,
+      0.5656
+    ],
+    "top_rerank_scores": [
+      4.1322,
+      3.6404,
+      2.9321,
+      2.1183,
+      -4.9277
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "A 200 OK (UPDATE) response indicates that QOS preconditions are satisfied at the terminating side and the media stream is active.",
+      "The MGCF sends a SIP INVITE indicating that QOS preconditions are desired but not yet met at the originating side."
+    ],
+    "latency_ms": 3188
+  },
+  "answer_agent": {
+    "tokens": 3655,
+    "latency_ms": 9998
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately describes the signaling process and significance related to QoS preconditions based on the provided context. All claims are supported, and the answer adequately addresses the query."
+  },
+  "latency": {
+    "retrieval_ms": 4501,
+    "reasoning_ms": 3188,
+    "answer_ms": 9998,
+    "validation_ms": 2500,
+    "total_ms": 20240
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "query_id": "84151163",
+  "query": "What are some common sources of external interference that can impact uplink (UL) RSSI?\n",
+  "timestamp": "2026-05-12T03:08:01.908119",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are some common sources of external interference that can impact uplink (UL) RSSI?",
+      "key_concepts": [
+        "external interference",
+        "uplink RSSI"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3554,
+    "top_scores": [
+      0.6933,
+      0.6924,
+      0.7234,
+      0.6803,
+      0.7044
+    ],
+    "top_rerank_scores": [
+      5.5888,
+      4.8782,
+      4.5726,
+      4.1881,
+      4.0743
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Illegal or malfunctioning repeaters and boosters can cause high UL RSSI by radiating noise into the macro network's uplink band.",
+      "Common sources of external interference include faulty cable TV amplifiers, industrial RF heating equipment, illegal signal boosters, and jamming devices."
+    ],
+    "latency_ms": 4029
+  },
+  "answer_agent": {
+    "tokens": 2861,
+    "latency_ms": 6010
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the context provided, addressing the query comprehensively with supported claims. All listed sources of interference are backed by the context sections specified."
+  },
+  "latency": {
+    "retrieval_ms": 3554,
+    "reasoning_ms": 4029,
+    "answer_ms": 6010,
+    "validation_ms": 3383,
+    "total_ms": 16982
+  }
+}

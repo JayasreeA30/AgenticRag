@@ -1,0 +1,68 @@
+{
+  "query_id": "e6fd4ee5",
+  "query": "What processes occur regarding bearer establishment when a VoLTE UE is performing a call over the IMS network?\n",
+  "timestamp": "2026-05-11T23:23:11.045905",
+  "retriever_agent": {
+    "plan": {
+      "query": "What processes occur regarding bearer establishment when a VoLTE UE is performing a call over the IMS network?",
+      "key_concepts": [
+        "bearer establishment",
+        "VoLTE UE",
+        "IMS network",
+        "call processes"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 8286,
+    "top_scores": [
+      0.8008,
+      0.7668,
+      0.7401,
+      0.6858,
+      0.7546
+    ],
+    "top_rerank_scores": [
+      6.8022,
+      5.7738,
+      5.5317,
+      5.5259,
+      5.2773
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "A VoLTE UE performs call establishment using the IMS network, with IMS Signalling sent over the default bearer and a new dedicated bearer established for voice traffic."
+    ],
+    "latency_ms": 3236
+  },
+  "answer_agent": {
+    "tokens": 1206,
+    "latency_ms": 2974
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the processes related to bearer establishment in VoLTE as described in the source context, and all claims are supported by the provided sections."
+  },
+  "latency": {
+    "retrieval_ms": 8286,
+    "reasoning_ms": 3236,
+    "answer_ms": 2974,
+    "validation_ms": 2126,
+    "total_ms": 16651
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "9e968d9f",
+  "query": "What are the consequences of aggressive UL power control in serving cells?\n",
+  "timestamp": "2026-05-12T11:59:51.460604",
+  "retriever_agent": {
+    "plan": {
+      "query": "What are the consequences of aggressive UL power control in serving cells?",
+      "key_concepts": [
+        "aggressive UL power control",
+        "serving cells",
+        "consequences"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3571,
+    "top_scores": [
+      0.6644,
+      0.5692,
+      0.5713,
+      0.5327,
+      0.5159
+    ],
+    "top_rerank_scores": [
+      7.1279,
+      5.6547,
+      5.5219,
+      4.3521,
+      3.6623
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Aggressive UL Power Control can increase interference to neighboring cells as UEs transmit at higher power.",
+      "Incorrect uplink power control parameters can lead to UEs either transmitting insufficiently or too aggressively, impacting performance."
+    ],
+    "latency_ms": 2925
+  },
+  "answer_agent": {
+    "tokens": 3397,
+    "latency_ms": 6367
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the consequences of aggressive UL power control as outlined in the source context, with claims supported by relevant sections. It addresses the query comprehensively."
+  },
+  "latency": {
+    "retrieval_ms": 3571,
+    "reasoning_ms": 2925,
+    "answer_ms": 6367,
+    "validation_ms": 2627,
+    "total_ms": 15493
+  }
+}

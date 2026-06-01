@@ -1,0 +1,68 @@
+{
+  "query_id": "560e0059",
+  "query": "Explain the interactions between the uplink link adaptation parameters and their specific influence on the performance of QCI 1 bearers.\n",
+  "timestamp": "2026-05-12T11:13:42.913485",
+  "retriever_agent": {
+    "plan": {
+      "query": "Explain the interactions between the uplink link adaptation parameters and their specific influence on the performance of QCI 1 bearers.",
+      "key_concepts": [
+        "uplink link adaptation parameters",
+        "performance",
+        "QCI 1 bearers"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3340,
+    "top_scores": [
+      0.7507,
+      0.6046,
+      0.6119,
+      0.604,
+      0.6389
+    ],
+    "top_rerank_scores": [
+      5.4577,
+      4.9256,
+      4.7199,
+      3.8098,
+      3.2608
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Optimizing uplink link adaptation for VoLTE involves tuning specific parameters that control MCS selection and resource allocation for QCI 1 bearers.",
+      "Nokia systems provide granular control over UL QoS and link adaptation, allowing for QCI-Specific MCS Control and differentiated scheduling based on QCI."
+    ],
+    "latency_ms": 4080
+  },
+  "answer_agent": {
+    "tokens": 3066,
+    "latency_ms": 7543
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the interactions between uplink link adaptation parameters and their influence on the performance of QCI 1 bearers, supported by the provided context. It provides detailed and relevant information without introducing unsupported claims."
+  },
+  "latency": {
+    "retrieval_ms": 3340,
+    "reasoning_ms": 4080,
+    "answer_ms": 7543,
+    "validation_ms": 3105,
+    "total_ms": 18072
+  }
+}

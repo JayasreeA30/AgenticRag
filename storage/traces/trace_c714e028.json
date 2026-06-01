@@ -1,0 +1,68 @@
+{
+  "query_id": "c714e028",
+  "query": "What might indicate a software bug in the eNB affecting handovers?\n",
+  "timestamp": "2026-05-12T10:51:41.544330",
+  "retriever_agent": {
+    "plan": {
+      "query": "What might indicate a software bug in the eNB affecting handovers?",
+      "key_concepts": [
+        "software bug",
+        "eNB",
+        "handover indicators"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3198,
+    "top_scores": [
+      0.4379,
+      0.4506,
+      0.3579,
+      0.3903,
+      0.4353
+    ],
+    "top_rerank_scores": [
+      2.4404,
+      1.0486,
+      -0.1683,
+      -0.8699,
+      -3.4303
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Check for any known issues or bugs related to the security feature in the current eNB software release, as they may indicate a software bug affecting handovers.",
+      "Consider upgrading to a newer or stable release if the current eNB software has known issues."
+    ],
+    "latency_ms": 3508
+  },
+  "answer_agent": {
+    "tokens": 2755,
+    "latency_ms": 4604
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the indicators of software bugs in the eNB affecting handovers as supported by the provided context. All claims are substantiated by the source material, making the answer relevant and comprehensive."
+  },
+  "latency": {
+    "retrieval_ms": 3198,
+    "reasoning_ms": 3508,
+    "answer_ms": 4604,
+    "validation_ms": 2871,
+    "total_ms": 14187
+  }
+}

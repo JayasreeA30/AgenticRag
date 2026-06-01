@@ -1,0 +1,68 @@
+{
+  "query_id": "22572f3e",
+  "query": "In the context of analyzing VoLTE activity, how should HARQ retransmission distribution counters be correlated, and what is the significance of TTI bundling?\n",
+  "timestamp": "2026-05-12T09:23:30.569308",
+  "retriever_agent": {
+    "plan": {
+      "query": "In the context of analyzing VoLTE activity, how should HARQ retransmission distribution counters be correlated, and what is the significance of TTI bundling?",
+      "key_concepts": [
+        "HARQ retransmission distribution counters",
+        "TTI bundling",
+        "VoLTE activity analysis"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3881,
+    "top_scores": [
+      0.622,
+      0.6102,
+      0.7389,
+      0.6308,
+      0.6569
+    ],
+    "top_rerank_scores": [
+      3.715,
+      2.8239,
+      2.6751,
+      1.3934,
+      0.7373
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "HARQ retransmission distribution counters are vendor-specific and include macHarqDlRetxDist for downlink and macHarqUlRetxDist for uplink.",
+      "TTI Bundling affects HARQ settings, particularly related to maxHARQ retransmissions and can optimize performance for VoLTE users."
+    ],
+    "latency_ms": 3231
+  },
+  "answer_agent": {
+    "tokens": 3284,
+    "latency_ms": 6750
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 10,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 9,
+    "verdict": "PASS",
+    "feedback": "The generated answer aligns well with the source context, addressing the query on HARQ retransmission distribution counters and TTI bundling accurately. All claims are supported, and the explanation is thorough, although a bit more detail on specific methodologies for analysis could enhance completeness."
+  },
+  "latency": {
+    "retrieval_ms": 3881,
+    "reasoning_ms": 3231,
+    "answer_ms": 6750,
+    "validation_ms": 2702,
+    "total_ms": 16567
+  }
+}

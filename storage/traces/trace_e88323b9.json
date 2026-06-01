@@ -1,0 +1,72 @@
+{
+  "query_id": "e88323b9",
+  "query": "What is the typical range for the T311 timer and what is its significance in the RRC connection re-establishment process?\n",
+  "timestamp": "2026-05-12T02:47:43.807417",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is the typical range for the T311 timer and what is its significance in the RRC connection re-establishment process?",
+      "key_concepts": [
+        "T311 timer",
+        "RRC connection re-establishment",
+        "typical range",
+        "significance"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 4028,
+    "top_scores": [
+      0.6746,
+      0.7292,
+      0.6655,
+      0.667,
+      0.6298
+    ],
+    "top_rerank_scores": [
+      6.2931,
+      5.3961,
+      5.328,
+      4.9272,
+      4.0223
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "T311 is started by the UE upon initiating the RRC connection re-establishment procedure.",
+      "If the UE does not receive an RRCConnectionReestablishment message within the T311 timer, it will proceed to re-establish the connection."
+    ],
+    "latency_ms": 3865
+  },
+  "answer_agent": {
+    "tokens": 3686,
+    "latency_ms": 5122
+  },
+  "validation_agent": {
+    "is_faithful": false,
+    "hallucinations": [
+      "The mention of T304 in the source context is unrelated to T311, which is the main subject of the query.",
+      "The context does not contain details about specific common values like 3000 ms, 5000 ms, 10000 ms, or 15000 ms as stated in the generated answer."
+    ],
+    "faithfulness_score": 5,
+    "relevance_score": 7,
+    "completeness_score": 8,
+    "overall_score": 6.7,
+    "verdict": "FAIL",
+    "feedback": "The generated answer contains unsupported claims regarding specific timer values and introduces unrelated information about T304, leading to a lack of faithfulness."
+  },
+  "latency": {
+    "retrieval_ms": 4028,
+    "reasoning_ms": 3865,
+    "answer_ms": 5122,
+    "validation_ms": 3586,
+    "total_ms": 16605
+  }
+}

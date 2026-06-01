@@ -1,0 +1,67 @@
+{
+  "query_id": "690d50e3",
+  "query": "What steps should be taken to confirm the status of the S1 link when issues arise with UE context retrieval?\n",
+  "timestamp": "2026-05-12T10:45:36.789151",
+  "retriever_agent": {
+    "plan": {
+      "query": "What steps should be taken to confirm the status of the S1 link when issues arise with UE context retrieval?",
+      "key_concepts": [
+        "S1 link status",
+        "UE context retrieval",
+        "troubleshooting steps"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3385,
+    "top_scores": [
+      0.7134,
+      0.5238,
+      0.626,
+      0.4904,
+      0.5291
+    ],
+    "top_rerank_scores": [
+      3.8978,
+      3.3103,
+      2.5948,
+      1.6266,
+      1.3661
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Check S1 link status alarms and operational state; verify S1 IP path and SCTP connectivity to the MME.",
+      "Analyze S1AP message failures in traces related to context retrieval or UE state queries."
+    ],
+    "latency_ms": 3117
+  },
+  "answer_agent": {
+    "tokens": 1814,
+    "latency_ms": 3170
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the steps outlined in the source context for confirming the S1 link status, is relevant to the query, and is complete in its explanations."
+  },
+  "latency": {
+    "retrieval_ms": 3385,
+    "reasoning_ms": 3117,
+    "answer_ms": 3170,
+    "validation_ms": 1583,
+    "total_ms": 11260
+  }
+}

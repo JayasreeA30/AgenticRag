@@ -1,0 +1,74 @@
+{
+  "query_id": "17e55f55",
+  "timestamp": "2026-05-04T18:13:26.208677",
+  "query": "What is VoLTE Retainability?",
+  "retriever_agent": {
+    "plan": {
+      "query": "What is VoLTE Retainability?",
+      "key_concepts": [
+        "VoLTE",
+        "retainability"
+      ],
+      "collections": [
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "chunk_count": 15,
+    "latency_ms": 40347,
+    "top_scores": [
+      0.7058,
+      0.6558,
+      0.6489,
+      0.6417,
+      0.627
+    ]
+  },
+  "reasoning_agent": {
+    "relevant_chunk_ids": [
+      8,
+      10,
+      6
+    ],
+    "filtered_count": 5,
+    "key_facts": [
+      "VoLTE Retainability measures the percentage of VoLTE calls that are completed normally without being dropped due to network issues.",
+      "TTI Bundling enhances VoLTE retainability by maintaining an active VoLTE call without abnormal termination."
+    ],
+    "reasoning": "Chunks 8 and 10 directly define VoLTE Retainability and its significance. Chunk 6 discusses optimization strategies to improve retainability, contributing to a comprehensive understanding of the concept.",
+    "latency_ms": 27376
+  },
+  "answer_agent": {
+    "answer_preview": "VoLTE Retainability refers to the ability to complete VoLTE calls without them being dropped due to network issues. Specifically, it measures the percentage of VoLTE calls that are successfully comple",
+    "tokens": 0,
+    "latency_ms": 28762,
+    "sources": [
+      "VOLTE Retainability - for RAG - V3 1 1 | 7.13 Recommended Fixes (Solutions)",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.5.2.3. ttiBundlingHyst (or ulQualHystTtiBundling):",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.12.1.5. Review ttiBundlingAfterHO and ttiBundlingAfterReest:",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.11. Probable Root Causes and Confirmation Methods",
+      "VOLTE Retainability - for RAG - V3 1 1 | 5.9. Possible Issues Related to TTI Bundling"
+    ]
+  },
+  "validation_agent": {
+    "verdict": "PASS",
+    "overall_score": 8.3,
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "hallucinations": [],
+    "feedback": "The generated answer accurately reflects the concepts of VoLTE retainability as outlined in the source context, providing relevant details and supporting claims without introducing unsupported information.",
+    "latency_ms": 28631
+  },
+  "latency": {
+    "retrieval_ms": 40347,
+    "reasoning_ms": 27376,
+    "llm_ms": 28762,
+    "validation_ms": 28631,
+    "total_ms": 155678
+  },
+  "verdict": "PASS",
+  "total_ms": 155678
+}

@@ -1,0 +1,68 @@
+{
+  "query_id": "9000f989",
+  "query": "How can Uplink Power Control features help manage interference in uplink communications?\n",
+  "timestamp": "2026-05-12T10:27:02.001525",
+  "retriever_agent": {
+    "plan": {
+      "query": "How can Uplink Power Control features help manage interference in uplink communications?",
+      "key_concepts": [
+        "Uplink Power Control",
+        "interference",
+        "uplink communications"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1",
+        "volte_retainability_for_rag_v3_1_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3637,
+    "top_scores": [
+      0.7153,
+      0.6376,
+      0.6361,
+      0.7071,
+      0.6839
+    ],
+    "top_rerank_scores": [
+      6.1809,
+      5.8942,
+      5.8327,
+      5.5772,
+      5.5033
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 discusses Dynamic UL ICIC and SINR Based Closed Loop Power Control which help in coordinating resource allocation to mitigate interference.",
+      "Chunk 2 covers UL ICIC coordination of resource usage between cells which helps to reduce interference at cell edges."
+    ],
+    "latency_ms": 2581
+  },
+  "answer_agent": {
+    "tokens": 3017,
+    "latency_ms": 5936
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 8,
+    "completeness_score": 8,
+    "overall_score": 8.3,
+    "verdict": "PASS",
+    "feedback": "The answer accurately describes how Uplink Power Control features manage interference, supported by claims from the source context."
+  },
+  "latency": {
+    "retrieval_ms": 3637,
+    "reasoning_ms": 2581,
+    "answer_ms": 5936,
+    "validation_ms": 1635,
+    "total_ms": 13793
+  }
+}

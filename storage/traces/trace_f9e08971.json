@@ -1,0 +1,67 @@
+{
+  "query_id": "f9e08971",
+  "query": "How does the VoLTE architecture incorporate interconnect deployment, and what interfaces are included?",
+  "timestamp": "2026-05-12T01:24:48.992255",
+  "retriever_agent": {
+    "plan": {
+      "query": "How does the VoLTE architecture incorporate interconnect deployment, and what interfaces are included?",
+      "key_concepts": [
+        "VoLTE architecture",
+        "interconnect deployment",
+        "interfaces"
+      ],
+      "collections": [
+        "volte_service_description_and_implementation_guidelines_1"
+      ],
+      "search_type": "semantic",
+      "top_k": 5,
+      "filters": {}
+    },
+    "candidate_count": 15,
+    "reranked_count": 5,
+    "latency_ms": 3233,
+    "top_scores": [
+      0.8171,
+      0.7064,
+      0.629,
+      0.657,
+      0.6213
+    ],
+    "top_rerank_scores": [
+      5.7471,
+      5.4068,
+      5.3833,
+      4.9415,
+      4.5206
+    ]
+  },
+  "reasoning_agent": {
+    "filtered_count": 5,
+    "key_facts": [
+      "Chunk 1 provides a detailed depiction of the VoLTE architecture for interconnect deployment, including key interfaces such as S1-M and IP service provider network.",
+      "Chunk 2 outlines that the document contains a section dedicated to VoLTE architecture and the interfaces required for deployment."
+    ],
+    "latency_ms": 3713
+  },
+  "answer_agent": {
+    "tokens": 1952,
+    "latency_ms": 5531
+  },
+  "validation_agent": {
+    "is_faithful": true,
+    "hallucinations": [],
+    "faithfulness_score": 9,
+    "relevance_score": 9,
+    "completeness_score": 8,
+    "overall_score": 8.7,
+    "verdict": "PASS",
+    "feedback": "The generated answer accurately reflects the VoLTE architecture and its interconnect deployment, with all claims supported by the provided context. It addresses the query thoroughly and includes relevant interfaces and components."
+  },
+  "latency": {
+    "retrieval_ms": 3233,
+    "reasoning_ms": 3713,
+    "answer_ms": 5531,
+    "validation_ms": 3128,
+    "total_ms": 15608
+  }
+}
